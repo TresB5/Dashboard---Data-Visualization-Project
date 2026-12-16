@@ -1,0 +1,543 @@
+[
+  {
+    "label": "Before fix: typed search",
+    "count": "Showing 0–0 of 0 local matches · 5 counties before search · 16 global counties",
+    "error": false,
+    "focus": "record-search",
+    "height": 936,
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "query": "zz",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records A support: N/A = N/A / N/A × 100. Undecided: N/A; turnout: N/A. Summaries use all 0 matches, not just this page. A-eligible counties: 0; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=preferences&dquery=zz&dsort=county%3Aasc",
+    "width": 1363
+  },
+  {
+    "label": "Before fix: Back after typing",
+    "count": "Showing 0–0 of 0 local matches · 5 counties before search · 16 global counties",
+    "error": false,
+    "focus": "",
+    "height": 936,
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "query": "z",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records A support: N/A = N/A / N/A × 100. Undecided: N/A; turnout: N/A. Summaries use all 0 matches, not just this page. A-eligible counties: 0; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=preferences&dquery=z&dsort=county%3Aasc",
+    "width": 1363
+  },
+  {
+    "label": "Retest: search one result",
+    "count": "Showing 1–1 of 1 local matches · 5 counties before search · 16 global counties",
+    "error": false,
+    "focus": "record-search",
+    "height": 936,
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "query": "mi-syn-02",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records A support: 47.20% = 15,854.555161 / 33,590.870911 × 100. Undecided: 13.71%; turnout: 73.31%. Summaries use all 1 matches, not just this page. A-eligible counties: 1; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=preferences&dquery=mi-syn-02&dsort=county%3Aasc",
+    "width": 1363
+  },
+  {
+    "label": "Retest: one Back leaves typed search",
+    "error": false,
+    "focus": "segment-suburban",
+    "height": 936,
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "url": "https://dashboard-semantic-model.vercel.app/preferences.html?period=2028-10-01&psort=undecided&tsort=change&state=MI",
+    "width": 1363
+  },
+  {
+    "label": "A re-entry retains search",
+    "count": "Showing 0–0 of 0 local matches · 5 counties before search · 16 global counties",
+    "error": false,
+    "focus": "",
+    "height": 936,
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "query": "z",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records A support: N/A = N/A / N/A × 100. Undecided: N/A; turnout: N/A. Summaries use all 0 matches, not just this page. A-eligible counties: 0; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=preferences&dquery=z&dsort=county%3Aasc",
+    "width": 1363
+  },
+  {
+    "label": "A local reset keeps global scope",
+    "count": "Showing 1–16 of 16 local matches · 16 counties before search · 16 global counties",
+    "error": false,
+    "focus": "reset-local",
+    "height": 936,
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "query": "",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records A support: 45.14% = 674,522.008718 / 1,494,149.334147 × 100. Undecided: 10.46%; turnout: 66.55%. Summaries use all 16 matches, not just this page. A-eligible counties: 16; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&returnView=preferences",
+    "width": 1363
+  },
+  {
+    "label": "A keyboard entity opened",
+    "count": "Showing 1–5 of 5 local matches · 5 counties before search · 16 global counties",
+    "error": false,
+    "focus": "entity-heading",
+    "height": 936,
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "query": "",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records A support: 45.33% = 261,793.634963 / 577,550.853243 × 100. Undecided: 12.01%; turnout: 68.52%. Summaries use all 5 matches, not just this page. A-eligible counties: 5; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=preferences&county=MI-SYN-02&dsort=a%3Aasc",
+    "width": 1363
+  },
+  {
+    "label": "Final: Back returns diagnostic after search",
+    "error": false,
+    "focus": "segment-suburban",
+    "height": 936,
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "url": "https://dashboard-semantic-model.vercel.app/preferences.html?period=2028-10-01&psort=undecided&tsort=change&state=MI",
+    "width": 1363
+  },
+  {
+    "label": "Final: restored diagnostic link uses latest query",
+    "count": "Showing 1–1 of 1 local matches · 5 counties before search · 16 global counties",
+    "error": false,
+    "focus": "",
+    "height": 936,
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "query": "mi-syn-02",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records A support: 47.20% = 15,854.555161 / 33,590.870911 × 100. Undecided: 13.71%; turnout: 73.31%. Summaries use all 1 matches, not just this page. A-eligible counties: 1; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=preferences&county=MI-SYN-02&dquery=mi-syn-02&dsort=a%3Aasc",
+    "width": 1363
+  },
+  {
+    "label": "Final: A explorer and entity",
+    "count": "Showing 1–5 of 5 local matches · 5 counties before search · 16 global counties",
+    "error": false,
+    "focus": "entity-heading",
+    "height": 936,
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "query": "",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records A support: 45.33% = 261,793.634963 / 577,550.853243 × 100. Undecided: 12.01%; turnout: 68.52%. Summaries use all 5 matches, not just this page. A-eligible counties: 5; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=preferences&county=MI-SYN-02&dsort=a%3Aasc",
+    "width": 1363
+  },
+  {
+    "label": "Final: Escape focus",
+    "focus": "record-MI-SYN-02"
+  },
+  {
+    "label": "Keyboard Tab focus visible",
+    "outline": "solid",
+    "text": "Close entity panel",
+    "width": "3px"
+  },
+  {
+    "label": "Final: A breadcrumb return",
+    "error": false,
+    "focus": "segment-suburban",
+    "height": 936,
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "url": "https://dashboard-semantic-model.vercel.app/preferences.html?period=2028-10-01&psort=undecided&tsort=change&state=MI#segment-suburban",
+    "width": 1363
+  },
+  {
+    "label": "Final: B drillthrough",
+    "count": "Showing 1–5 of 5 local matches · 5 counties before search · 16 global counties",
+    "error": false,
+    "focus": "entity-heading",
+    "height": 936,
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "query": "",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records contribution: -0.204200 pp · Global eligible denominator: 2,245,040. Local selection never changes these contribution weights.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=turnout&county=MI-SYN-02",
+    "width": 1363
+  },
+  {
+    "label": "Final: B return rank and focus",
+    "error": false,
+    "focus": "county-MI-SYN-02",
+    "height": 936,
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "url": "https://dashboard-semantic-model.vercel.app/turnout.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban#county-MI-SYN-02",
+    "width": 1363
+  },
+  {
+    "label": "Global Suburban changes every KPI",
+    "error": false,
+    "focus": "",
+    "height": 936,
+    "kpis": [
+      "45.3%",
+      "12.0%",
+      "68.5%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "settlement": "suburban",
+    "state": "MI",
+    "url": "https://dashboard-semantic-model.vercel.app/turnout.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&settlement=suburban",
+    "width": 1363
+  },
+  {
+    "label": "September no earlier comparison",
+    "error": false,
+    "focus": "period",
+    "height": 936,
+    "kpis": [
+      "44.9%",
+      "13.7%",
+      "69.1%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-09-01",
+    "settlement": "suburban",
+    "state": "MI",
+    "url": "https://dashboard-semantic-model.vercel.app/turnout.html?period=2028-09-01&psort=undecided&tsort=change&state=MI&settlement=suburban",
+    "width": 1363
+  },
+  {
+    "label": "Unsupported date empty state",
+    "error": false,
+    "focus": "period",
+    "height": 936,
+    "kpis": [],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-11-01",
+    "settlement": "suburban",
+    "state": "MI",
+    "url": "https://dashboard-semantic-model.vercel.app/turnout.html?period=2028-11-01&psort=undecided&tsort=change&state=MI&settlement=suburban",
+    "width": 1363
+  },
+  {
+    "label": "Unsupported date recovery",
+    "error": false,
+    "focus": "period",
+    "height": 936,
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "url": "https://dashboard-semantic-model.vercel.app/turnout.html?period=2028-10-01&psort=undecided&tsort=change&state=MI",
+    "width": 1363
+  },
+  {
+    "label": "No-match recovery state",
+    "count": "Showing 0–0 of 0 local matches · 16 counties before search · 16 global counties",
+    "error": false,
+    "focus": "record-search",
+    "height": 936,
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "query": "NO-MATCH",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records contribution: N/A · Global eligible denominator: 2,245,040. Local selection never changes these contribution weights.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&returnView=turnout&county=MI-SYN-02&dquery=NO-MATCH",
+    "width": 1363
+  },
+  {
+    "label": "No-match recovered without global reset",
+    "count": "Showing 1–16 of 16 local matches · 16 counties before search · 16 global counties",
+    "error": false,
+    "focus": "record-search",
+    "height": 936,
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "query": "",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records contribution: +0.373525 pp · Global eligible denominator: 2,245,040. Local selection never changes these contribution weights.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&returnView=turnout",
+    "width": 1363
+  },
+  {
+    "label": "Global reset default overview",
+    "error": false,
+    "focus": "",
+    "height": 936,
+    "kpis": [
+      "45.8%",
+      "10.0%",
+      "64.7%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude",
+    "width": 1363
+  },
+  {
+    "label": "Map keyboard state selection",
+    "error": false,
+    "focus": "",
+    "height": 936,
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI",
+    "width": 1363
+  },
+  {
+    "label": "Explicit unknown global settlement",
+    "error": false,
+    "focus": "",
+    "height": 936,
+    "kpis": [],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "settlement": "unknown",
+    "state": "MI",
+    "url": "https://dashboard-semantic-model.vercel.app/preferences.html?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI&settlement=unknown",
+    "width": 1363
+  },
+  {
+    "label": "Pagination page one",
+    "count": "Showing 1–25 of 64 local matches · 64 counties before search · 64 global counties",
+    "error": false,
+    "focus": "reset-local",
+    "height": 936,
+    "kpis": [
+      "45.8%",
+      "10.0%",
+      "64.7%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "query": "",
+    "settlement": "",
+    "state": "",
+    "summary": "Matching records A support: 45.76% = 2,769,681.459036 / 6,052,941.813612 × 100. Undecided: 9.96%; turnout: 64.75%. Summaries use all 64 matches, not just this page. A-eligible counties: 64; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=a_delta&tsort=magnitude&returnView=preferences",
+    "width": 1363
+  },
+  {
+    "label": "Pagination page two",
+    "count": "Showing 26–50 of 64 local matches · 64 counties before search · 64 global counties",
+    "error": false,
+    "focus": "result-count",
+    "height": 936,
+    "kpis": [
+      "45.8%",
+      "10.0%",
+      "64.7%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "query": "",
+    "settlement": "",
+    "state": "",
+    "summary": "Matching records A support: 45.76% = 2,769,681.459036 / 6,052,941.813612 × 100. Undecided: 9.96%; turnout: 64.75%. Summaries use all 64 matches, not just this page. A-eligible counties: 64; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=a_delta&tsort=magnitude&returnView=preferences&dpage=2",
+    "width": 1363
+  },
+  {
+    "label": "Pagination page three",
+    "count": "Showing 51–64 of 64 local matches · 64 counties before search · 64 global counties",
+    "error": false,
+    "focus": "result-count",
+    "height": 936,
+    "kpis": [
+      "45.8%",
+      "10.0%",
+      "64.7%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "query": "",
+    "settlement": "",
+    "state": "",
+    "summary": "Matching records A support: 45.76% = 2,769,681.459036 / 6,052,941.813612 × 100. Undecided: 9.96%; turnout: 64.75%. Summaries use all 64 matches, not just this page. A-eligible counties: 64; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=a_delta&tsort=magnitude&returnView=preferences&dpage=3",
+    "width": 1363
+  },
+  {
+    "label": "Pagination browser Back",
+    "count": "Showing 26–50 of 64 local matches · 64 counties before search · 64 global counties",
+    "error": false,
+    "focus": "",
+    "height": 936,
+    "kpis": [
+      "45.8%",
+      "10.0%",
+      "64.7%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "query": "",
+    "settlement": "",
+    "state": "",
+    "summary": "Matching records A support: 45.76% = 2,769,681.459036 / 6,052,941.813612 × 100. Undecided: 9.96%; turnout: 64.75%. Summaries use all 64 matches, not just this page. A-eligible counties: 64; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=a_delta&tsort=magnitude&returnView=preferences&dpage=2",
+    "width": 1363
+  },
+  {
+    "label": "Unknown record message",
+    "message": "Record unavailable\n\nUnknown county ID “NOT-A-COUNTY”. No record exists in the approved export.\n\nDismiss selection"
+  },
+  {
+    "label": "Outside-scope record message",
+    "message": "Record unavailable\n\nCounty “MI-SYN-01” is outside this selection. The global/local filters have not been widened.\n\nDismiss selection"
+  },
+  {
+    "label": "Final overview context",
+    "error": false,
+    "focus": "",
+    "height": 936,
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "loading": false,
+    "overflow": false,
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI",
+    "width": 1363
+  }
+]

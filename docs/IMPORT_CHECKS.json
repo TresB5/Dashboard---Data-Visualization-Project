@@ -1,0 +1,18 @@
+{
+  "sourceHashesChecked": 51,
+  "modelComparisons": 120,
+  "records": 128,
+  "contract": "1.1.0",
+  "pendingSource": [
+    "api/explain-metric.mjs",
+    "api/kpi-alert.mjs",
+    "api/send-brief.js"
+  ],
+  "browserOrApiTestsRun": false,
+  "credential_scan": {
+    "type": "common credential/private-key pattern scan",
+    "matches": 0,
+    "limitation": "Pattern scan, not an exhaustive secret audit"
+  },
+  "current_client_syntax_files_checked": 12
+}

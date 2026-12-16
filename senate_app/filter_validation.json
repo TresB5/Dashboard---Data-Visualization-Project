@@ -1,0 +1,84 @@
+{
+  "scope": "Michigan; suburban; same fixed October cohort",
+  "coverage": [
+    {
+      "rows": 112,
+      "counties": 112,
+      "snapshot_date": "2028-09-01"
+    },
+    {
+      "rows": 112,
+      "counties": 112,
+      "snapshot_date": "2028-10-01"
+    }
+  ],
+  "checked_at": "2026-12-01T19:45:07.121069+00:00",
+  "comparison": [
+    {
+      "records": 5,
+      "numerator": 261231.5129557572,
+      "difference": 0,
+      "denominator": 582135.221472,
+      "model_value": 44.87471352363828,
+      "source_value": 44.87471352363828,
+      "snapshot_date": "2028-09-01",
+      "model_numerator": 261231.5129557572,
+      "model_denominator": 582135.221472,
+      "numerator_difference": 0,
+      "denominator_difference": 0
+    },
+    {
+      "records": 5,
+      "numerator": 261793.6349631974,
+      "difference": 0,
+      "denominator": 577550.853243,
+      "model_value": 45.328239668109326,
+      "source_value": 45.328239668109326,
+      "snapshot_date": "2028-10-01",
+      "model_numerator": 261793.6349631974,
+      "model_denominator": 577550.853243,
+      "numerator_difference": 0,
+      "denominator_difference": 0
+    }
+  ],
+  "empty_model": [
+    {
+      "kpi": "candidate_a_support",
+      "unit": "%",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "source_records": 0,
+      "excluded_missing_records": 0
+    },
+    {
+      "kpi": "undecided_share",
+      "unit": "%",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "source_records": 0,
+      "excluded_missing_records": 0
+    },
+    {
+      "kpi": "expected_turnout",
+      "unit": "%",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "source_records": 0,
+      "excluded_missing_records": 0
+    },
+    {
+      "kpi": "polling_margin",
+      "unit": "pp",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "source_records": 0,
+      "excluded_missing_records": 0
+    }
+  ],
+  "empty_source_rows": 0,
+  "county_keys_missing_either_snapshot": 0
+}

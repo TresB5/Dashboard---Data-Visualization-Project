@@ -1,0 +1,9 @@
+#kpi-alert{margin:1rem 0;padding:1rem 1.25rem;border:1px solid #b9c6db;border-left:4px solid #834013;border-radius:.6rem;background:#fff;color:#16243a}
+#kpi-alert h2,#kpi-alert h3{margin:.35rem 0}
+#kpi-alert p{margin:.3rem 0 .65rem}
+#kpi-alert .kpi-alert-email{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f7fb;border:1px solid #dce3ef;border-radius:.4rem;padding:.75rem}
+#kpi-alert label{display:block;font-weight:600}
+#kpi-alert input{width:min(100%,24rem);margin:.3rem 0;padding:.45rem;font:inherit}
+.kpi-alert-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin:.45rem 0}
+.kpi-alert-actions button{padding:.45rem .8rem;font:inherit}
+#kpi-alert [hidden]{display:none}

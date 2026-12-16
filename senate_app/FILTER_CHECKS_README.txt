@@ -1,0 +1,6 @@
+Filter and empty-state update — contract v1.1.0
+Date input selects one polling snapshot. Dates without source records show a helpful no-data state with available-date and reset actions. September has no prior snapshot, so comparisons show N/A. October compares with September under identical filters. Both snapshots contain all 112 fictional counties; they are point-in-time estimates, not monthly totals, and no partial-period scaling applies.
+State and settlement apply consistently to all values. Other qualifying states remain gray navigation shapes without polling values while filtered out. URLs preserve all three filters.
+Independent source/model comparison: Michigan suburban, October 1 2028. Numerator 261793.6349631973980000, denominator 577550.853243000000, support 45.3282396681093250%, difference 0. Same five county keys in September. Zero orphan date keys.
+No-record case: November 1 2028 / Michigan / suburban. Raw source rows 0; model numerator, denominator and all metric values NULL. Browser verified zero KPI cards and zero map paths, recovery, and reset.
+Use filter_validation.sql to repeat the database proof. filter_validation.json and filter_ui_verification.json hold observed results. Main interface uses contract v1.1.0; core senate_v1_kpis formulas are unchanged. Data is still a versioned model export with its original export timestamp.

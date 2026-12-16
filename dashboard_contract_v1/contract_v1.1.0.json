@@ -1,0 +1,653 @@
+{
+  "contract_id": "dashboard-senate-semantic",
+  "version": "1.1.0",
+  "status": "validated",
+  "verified_at_utc": "2026-12-01T19:45:07.121069+00:00",
+  "project_id": "xxkieydujoqrxmxmrszv",
+  "provenance": "Fully synthetic numerical data, candidates and county units; state names are labels. No forecasts or causal claims.",
+  "dates": [
+    "2028-09-01",
+    "2028-10-01"
+  ],
+  "cohort_anchor": "2028-10-01",
+  "cohort_rule": "Full-state absolute unrounded expected-ballot-weighted polling margin <=5pp, evaluated before state/date/settlement filters. Frozen anchor in version 1.0.0.",
+  "cohort_states": [
+    "MI",
+    "NV",
+    "PA",
+    "WI"
+  ],
+  "facts": [
+    {
+      "table": "senate_polling_snapshots",
+      "grain": "one county/date",
+      "pk": [
+        "county_id",
+        "snapshot_date"
+      ],
+      "rows": 224
+    },
+    {
+      "table": "senate_simulation_results",
+      "grain": "one county/date/scenario",
+      "pk": [
+        "county_id",
+        "snapshot_date",
+        "scenario_id"
+      ],
+      "rows": 1120
+    }
+  ],
+  "dimensions": [
+    {
+      "table": "senate_states",
+      "grain": "one state label",
+      "key": [
+        "state_id"
+      ],
+      "rows": 7
+    },
+    {
+      "table": "senate_counties",
+      "grain": "one fictional county",
+      "key": [
+        "county_id"
+      ],
+      "rows": 112,
+      "attributes": [
+        "state_id",
+        "settlement_type",
+        "eligible_voters"
+      ]
+    },
+    {
+      "table": "senate_v1_dim_date",
+      "grain": "one distinct snapshot date",
+      "logical_key": [
+        "snapshot_date"
+      ],
+      "rows": 2,
+      "type": "SQL view; no physical PK/FK"
+    },
+    {
+      "table": "senate_scenarios",
+      "grain": "one scenario",
+      "key": [
+        "scenario_id"
+      ],
+      "rows": 5
+    }
+  ],
+  "relationships": [
+    {
+      "from": "senate_states.state_id",
+      "to": "senate_counties.state_id",
+      "cardinality": "1:N",
+      "physical_fk": true
+    },
+    {
+      "from": "senate_counties.county_id",
+      "to": "senate_polling_snapshots.county_id",
+      "cardinality": "1:N",
+      "physical_fk": true
+    },
+    {
+      "from": "senate_counties.county_id",
+      "to": "senate_simulation_results.county_id",
+      "cardinality": "1:N",
+      "physical_fk": false
+    },
+    {
+      "from": "senate_v1_dim_date.snapshot_date",
+      "to": "each fact.snapshot_date",
+      "cardinality": "1:N",
+      "physical_fk": false
+    },
+    {
+      "from": "senate_scenarios.scenario_id",
+      "to": "senate_simulation_results.scenario_id",
+      "cardinality": "1:N",
+      "physical_fk": true
+    }
+  ],
+  "filter_direction": "Single direction from dimensions to facts. State via county. Scenario filters simulation only. No fact-to-fact analytical filtering.",
+  "fact_to_fact_rule": "Existing composite simulation -> polling FK is integrity only. Never aggregate a raw fact join. If needed, choose one scenario, aggregate independently to common state/date/segment grain, then join unique aggregates 1:1. No bridge.",
+  "implementation": {
+    "date": "public.senate_v1_dim_date",
+    "polling": "public.senate_v1_polling",
+    "simulation": "public.senate_v1_simulation",
+    "cohort": "public.senate_v1_cohort",
+    "kpis": "public.senate_v1_kpis(date,text[],text[],text,boolean)",
+    "security": "security_invoker views and function; authenticated read/execute; anonymous access not granted"
+  },
+  "kpis": [
+    {
+      "id": "candidate_a_support",
+      "meaning": "Candidate A support among all preferences, including undecided.",
+      "numerator": "sum(w * support_a_pct / 100)",
+      "denominator": "sum(w)",
+      "unit": "%",
+      "required": [
+        "eligible_voters",
+        "expected_turnout_pct",
+        "support_a_pct"
+      ]
+    },
+    {
+      "id": "undecided_share",
+      "meaning": "Undecided share among all preferences.",
+      "numerator": "sum(w * undecided_pct / 100)",
+      "denominator": "sum(w)",
+      "unit": "%",
+      "required": [
+        "eligible_voters",
+        "expected_turnout_pct",
+        "undecided_pct"
+      ]
+    },
+    {
+      "id": "expected_turnout",
+      "meaning": "Expected ballots as a share of eligible voters.",
+      "numerator": "sum(w)",
+      "denominator": "sum(eligible_voters)",
+      "unit": "%",
+      "required": [
+        "eligible_voters",
+        "expected_turnout_pct"
+      ]
+    },
+    {
+      "id": "polling_margin",
+      "meaning": "Polling support A minus B with undecided included in the electorate denominator.",
+      "numerator": "sum(w * (support_a_pct - support_b_pct) / 100)",
+      "denominator": "sum(w)",
+      "unit": "pp",
+      "required": [
+        "eligible_voters",
+        "expected_turnout_pct",
+        "support_a_pct",
+        "support_b_pct"
+      ]
+    },
+    {
+      "id": "scenario_margin",
+      "meaning": "Expected vote share gap A minus B in one selected scenario.",
+      "numerator": "sum(votes_a - votes_b)",
+      "denominator": "sum(expected_ballots)",
+      "unit": "pp",
+      "required": [
+        "votes_a",
+        "votes_b",
+        "expected_ballots"
+      ]
+    }
+  ],
+  "weight": "w = eligible_voters * expected_turnout_pct / 100. Sample size is not an electorate weight.",
+  "formula": "For every KPI: value = 100 * numerator / NULLIF(denominator,0).",
+  "aggregation": "Sum components across eligible counties, then divide. All five KPI values are non-additive. Votes and expected ballots sum only within one date/scenario; eligible_voters sum over distinct counties only.",
+  "period": "One selected date. Default October 1, 2028 versus latest earlier available snapshot September 1, 2028. September has no prior: N/A comparison. Dates without records show an empty state, with no KPI values, chart marks or implied ties. Snapshots are point-in-time estimates, not month-to-date or monthly totals; no partial-month scaling.",
+  "eligibility": "Fixed full-state October cohort MI/NV/PA/WI. Date/state/settlement controls apply to all displayed values. Other qualifying state outlines may remain clickable as navigation, with no values or candidate fills while filtered out. Audit source data remains retained. Unsupported dates have no data; they are not silently replaced.",
+  "missing_policy": "Exclude a row from both components of that KPI if any required input is missing, and return excluded_missing_records. Current required base inputs are NOT NULL. Empty selections or zero aggregate denominator produce NULL displayed N/A. Zero turnout is valid and produces 0% turnout when electorate >0. Unknown scenario yields N/A only for scenario KPI; application must select a scenario key from dimension.",
+  "intentional_exclusions": {
+    "cohort": "AZ, GA, NC excluded by full-state anchor threshold, retained in raw and audit views. Excludes 96/224 polling and 480/1120 simulation records across both dates.",
+    "example": "MI suburban October subset uses 5 county records. Other dates/states/settlements excluded by explicit filters. No deletion, imputation or deduplication."
+  },
+  "discrepancies_and_resolution": [
+    "Raw fact join multiplies polling records fivefold; independently query facts or pre-aggregate before joining.",
+    "Legacy summary views lack NULLIF protection. All later dashboard KPI calculations must use senate_v1_kpis or its exact component semantics. Legacy views retained for provenance, not the contract KPI interface.",
+    "Date dimension is now implemented as a security-invoker SQL view; logical uniqueness verified, no physical date constraint added."
+  ],
+  "validation_summary": {
+    "integrity_checks": 16,
+    "integrity_failures": 0,
+    "kpi_comparisons": 378,
+    "kpi_comparison_failures": 0,
+    "max_component_difference": 0,
+    "example": {
+      "rate_delta": 0,
+      "model_value": 45.328239668109326,
+      "direct_value": 45.328239668109326,
+      "model_records": 5,
+      "direct_records": 5,
+      "model_numerator": 261793.6349631974,
+      "numerator_delta": 0,
+      "direct_numerator": 261793.6349631974,
+      "denominator_delta": 0,
+      "model_denominator": 577550.853243,
+      "direct_denominator": 577550.853243
+    },
+    "poll_rows_before_after": [
+      224,
+      224
+    ],
+    "sim_rows_before_after": [
+      1120,
+      1120
+    ],
+    "zero_and_empty_tests": "passed; zero fixture rolled back; 0 zero-turnout rows after rollback",
+    "security_advisor_findings": 0,
+    "base_validated_at_utc": "2026-11-11T00:04:13.226375+00:00",
+    "filtered_source_check": {
+      "scope": "Michigan; suburban; same fixed October cohort",
+      "coverage": [
+        {
+          "rows": 112,
+          "counties": 112,
+          "snapshot_date": "2028-09-01"
+        },
+        {
+          "rows": 112,
+          "counties": 112,
+          "snapshot_date": "2028-10-01"
+        }
+      ],
+      "checked_at": "2026-12-01T19:45:07.121069+00:00",
+      "comparison": [
+        {
+          "records": 5,
+          "numerator": 261231.5129557572,
+          "difference": 0,
+          "denominator": 582135.221472,
+          "model_value": 44.87471352363828,
+          "source_value": 44.87471352363828,
+          "snapshot_date": "2028-09-01",
+          "model_numerator": 261231.5129557572,
+          "model_denominator": 582135.221472,
+          "numerator_difference": 0,
+          "denominator_difference": 0
+        },
+        {
+          "records": 5,
+          "numerator": 261793.6349631974,
+          "difference": 0,
+          "denominator": 577550.853243,
+          "model_value": 45.328239668109326,
+          "source_value": 45.328239668109326,
+          "snapshot_date": "2028-10-01",
+          "model_numerator": 261793.6349631974,
+          "model_denominator": 577550.853243,
+          "numerator_difference": 0,
+          "denominator_difference": 0
+        }
+      ],
+      "empty_model": [
+        {
+          "kpi": "candidate_a_support",
+          "unit": "%",
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "source_records": 0,
+          "excluded_missing_records": 0
+        },
+        {
+          "kpi": "undecided_share",
+          "unit": "%",
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "source_records": 0,
+          "excluded_missing_records": 0
+        },
+        {
+          "kpi": "expected_turnout",
+          "unit": "%",
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "source_records": 0,
+          "excluded_missing_records": 0
+        },
+        {
+          "kpi": "polling_margin",
+          "unit": "pp",
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "source_records": 0,
+          "excluded_missing_records": 0
+        }
+      ],
+      "empty_source_rows": 0,
+      "county_keys_missing_either_snapshot": 0
+    },
+    "ui_checks": {
+      "passed": true,
+      "cases": [
+        "October MI suburban: 45.3% support, 5 matched counties, one in-scope map shape",
+        "September MI suburban: 44.9% support and N/A prior comparisons",
+        "November MI suburban: zero records, no KPI values or map marks, helpful recovery",
+        "Use October recovery preserves state and settlement",
+        "Keyboard state switch preserves period and settlement, one-state scope",
+        "Reset restores October, all four states, all settlements"
+      ],
+      "evidence_file": "filter_ui_verification.json"
+    }
+  },
+  "source_fingerprints": {
+    "states": "07aff528c330e480d1e63f140c058b85",
+    "polling": "68d2a9cd14f755d3bd237b0138f1be42",
+    "counties": "ba6adf75dfcc74bd76ce21fec2819b57",
+    "scenarios": "8867f71d8b88b9bc3cb6f90304267e59",
+    "simulations": "f37f2780e69ed81b2b34c8448ae4b42c"
+  },
+  "dictionary": [
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "senate_counties",
+      "column_name": "county_id",
+      "description": "Stable fictional county identifier, not FIPS.",
+      "is_nullable": "NO",
+      "numeric_scale": null,
+      "numeric_precision": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "senate_counties",
+      "column_name": "state_id",
+      "description": "State abbreviation label; FK in counties; not a claim of an actual scheduled race.",
+      "is_nullable": "NO",
+      "numeric_scale": null,
+      "numeric_precision": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "senate_counties",
+      "column_name": "county_name",
+      "description": "Fictional county display label.",
+      "is_nullable": "NO",
+      "numeric_scale": null,
+      "numeric_precision": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "senate_counties",
+      "column_name": "settlement_type",
+      "description": "Synthetic urban/suburban/rural segmentation; no demographic inference.",
+      "is_nullable": "NO",
+      "numeric_scale": null,
+      "numeric_precision": null
+    },
+    {
+      "udt_name": "int4",
+      "data_type": "integer",
+      "table_name": "senate_counties",
+      "column_name": "eligible_voters",
+      "description": "Synthetic eligible voter population; constant across snapshots.",
+      "is_nullable": "NO",
+      "numeric_scale": 0,
+      "numeric_precision": 32
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "senate_data_documentation",
+      "column_name": "item_key",
+      "description": "Unique documentation section identifier.",
+      "is_nullable": "NO",
+      "numeric_scale": null,
+      "numeric_precision": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "senate_data_documentation",
+      "column_name": "content",
+      "description": "Provenance, assumptions, SQL or scope documentation.",
+      "is_nullable": "NO",
+      "numeric_scale": null,
+      "numeric_precision": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "senate_polling_snapshots",
+      "column_name": "county_id",
+      "description": "Stable fictional county identifier, not FIPS.",
+      "is_nullable": "NO",
+      "numeric_scale": null,
+      "numeric_precision": null
+    },
+    {
+      "udt_name": "date",
+      "data_type": "date",
+      "table_name": "senate_polling_snapshots",
+      "column_name": "snapshot_date",
+      "description": "Synthetic as-of date, not collection timestamp.",
+      "is_nullable": "NO",
+      "numeric_scale": null,
+      "numeric_precision": null
+    },
+    {
+      "udt_name": "int4",
+      "data_type": "integer",
+      "table_name": "senate_polling_snapshots",
+      "column_name": "sample_size",
+      "description": "Synthetic nominal poll sample count.",
+      "is_nullable": "NO",
+      "numeric_scale": 0,
+      "numeric_precision": 32
+    },
+    {
+      "udt_name": "numeric",
+      "data_type": "numeric",
+      "table_name": "senate_polling_snapshots",
+      "column_name": "design_effect",
+      "description": "Assumed variance inflation; effective n=sample_size/design_effect.",
+      "is_nullable": "NO",
+      "numeric_scale": 3,
+      "numeric_precision": 6
+    },
+    {
+      "udt_name": "numeric",
+      "data_type": "numeric",
+      "table_name": "senate_polling_snapshots",
+      "column_name": "support_a_pct",
+      "description": "Candidate A support, percent of all preferences including undecided.",
+      "is_nullable": "NO",
+      "numeric_scale": 4,
+      "numeric_precision": 7
+    },
+    {
+      "udt_name": "numeric",
+      "data_type": "numeric",
+      "table_name": "senate_polling_snapshots",
+      "column_name": "support_b_pct",
+      "description": "Candidate B support, residual percent of all preferences.",
+      "is_nullable": "NO",
+      "numeric_scale": 4,
+      "numeric_precision": 7
+    },
+    {
+      "udt_name": "numeric",
+      "data_type": "numeric",
+      "table_name": "senate_polling_snapshots",
+      "column_name": "undecided_pct",
+      "description": "Undecided share, percent; shares sum to 100.",
+      "is_nullable": "NO",
+      "numeric_scale": 4,
+      "numeric_precision": 7
+    },
+    {
+      "udt_name": "numeric",
+      "data_type": "numeric",
+      "table_name": "senate_polling_snapshots",
+      "column_name": "expected_turnout_pct",
+      "description": "Expected turnout as percent of synthetic eligible voters.",
+      "is_nullable": "NO",
+      "numeric_scale": 4,
+      "numeric_precision": 7
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "senate_quality_checks",
+      "column_name": "check_name",
+      "description": "Unique verification check identifier.",
+      "is_nullable": "NO",
+      "numeric_scale": null,
+      "numeric_precision": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "senate_quality_checks",
+      "column_name": "failure_count",
+      "description": "Number of failing rows or duplicate-key groups; zero passes.",
+      "is_nullable": "NO",
+      "numeric_scale": 0,
+      "numeric_precision": 64
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "senate_quality_checks",
+      "column_name": "checked_at",
+      "description": "Database verification timestamp with timezone.",
+      "is_nullable": "NO",
+      "numeric_scale": null,
+      "numeric_precision": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "senate_quality_checks",
+      "column_name": "treatment",
+      "description": "Treatment or prevention applied after verification.",
+      "is_nullable": "NO",
+      "numeric_scale": null,
+      "numeric_precision": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "senate_scenarios",
+      "column_name": "scenario_id",
+      "description": "Stable scenario key.",
+      "is_nullable": "NO",
+      "numeric_scale": null,
+      "numeric_precision": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "senate_scenarios",
+      "column_name": "scenario_name",
+      "description": "Neutral assumption label.",
+      "is_nullable": "NO",
+      "numeric_scale": null,
+      "numeric_precision": null
+    },
+    {
+      "udt_name": "numeric",
+      "data_type": "numeric",
+      "table_name": "senate_scenarios",
+      "column_name": "turnout_delta_pp",
+      "description": "Additive turnout change in percentage points.",
+      "is_nullable": "NO",
+      "numeric_scale": 2,
+      "numeric_precision": 6
+    },
+    {
+      "udt_name": "numeric",
+      "data_type": "numeric",
+      "table_name": "senate_scenarios",
+      "column_name": "undecided_to_a_share",
+      "description": "Fraction 0..1 of undecided allocated to A; B receives remainder.",
+      "is_nullable": "NO",
+      "numeric_scale": 4,
+      "numeric_precision": 6
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "senate_simulation_results",
+      "column_name": "county_id",
+      "description": "Stable fictional county identifier, not FIPS.",
+      "is_nullable": "NO",
+      "numeric_scale": null,
+      "numeric_precision": null
+    },
+    {
+      "udt_name": "date",
+      "data_type": "date",
+      "table_name": "senate_simulation_results",
+      "column_name": "snapshot_date",
+      "description": "Synthetic as-of date, not collection timestamp.",
+      "is_nullable": "NO",
+      "numeric_scale": null,
+      "numeric_precision": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "senate_simulation_results",
+      "column_name": "scenario_id",
+      "description": "Stable scenario key.",
+      "is_nullable": "NO",
+      "numeric_scale": null,
+      "numeric_precision": null
+    },
+    {
+      "udt_name": "numeric",
+      "data_type": "numeric",
+      "table_name": "senate_simulation_results",
+      "column_name": "expected_ballots",
+      "description": "Fractional expected ballots after turnout assumption.",
+      "is_nullable": "NO",
+      "numeric_scale": 6,
+      "numeric_precision": 18
+    },
+    {
+      "udt_name": "numeric",
+      "data_type": "numeric",
+      "table_name": "senate_simulation_results",
+      "column_name": "votes_a",
+      "description": "Fractional expected votes for A, rounded to 6 decimal places.",
+      "is_nullable": "NO",
+      "numeric_scale": 6,
+      "numeric_precision": 18
+    },
+    {
+      "udt_name": "numeric",
+      "data_type": "numeric",
+      "table_name": "senate_simulation_results",
+      "column_name": "votes_b",
+      "description": "Fractional expected votes for B, ballots minus A.",
+      "is_nullable": "NO",
+      "numeric_scale": 6,
+      "numeric_precision": 18
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "senate_states",
+      "column_name": "state_id",
+      "description": "State abbreviation label; FK in counties; not a claim of an actual scheduled race.",
+      "is_nullable": "NO",
+      "numeric_scale": null,
+      "numeric_precision": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "senate_states",
+      "column_name": "state_name",
+      "description": "Recognizable state label only.",
+      "is_nullable": "NO",
+      "numeric_scale": null,
+      "numeric_precision": null
+    }
+  ],
+  "future_prompt_context": "Use Dashboard semantic contract v1.1.0 (Supabase senate_data_documentation item model_contract_v1_1_0). Preserve existing KPI formulas, fixed October cohort, common period/state/settlement scope and no-record/N/A behavior. Use senate_v1_kpis; do not raw-join facts. Revalidate and version semantic or filter changes.",
+  "previous_version": "1.0.0",
+  "change_log": [
+    "Added one-snapshot date control, with an explicit empty state for unobserved dates.",
+    "Enforced one shared period/state/settlement scope across KPI cards, map values, labels and detail panel.",
+    "Added first-snapshot N/A comparison behavior and documented point-in-time coverage. Existing KPI formulas, grains and October cohort anchor unchanged."
+  ]
+}

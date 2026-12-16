@@ -1,0 +1,339 @@
+[
+  {
+    "step": "1 Overview MI/all/October",
+    "focus": "",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "overflow": false,
+    "period": "2028-10-01",
+    "records": 0,
+    "scope": "Active filters: October 1, 2028 · Michigan · All settlement types · vs September 1, 2028",
+    "settlement": "",
+    "state": "MI",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI",
+    "viewport": 1363
+  },
+  {
+    "step": "2 Preferences ranked undecided",
+    "focus": "",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "localInspection": "",
+    "overflow": false,
+    "period": "2028-10-01",
+    "prefSort": "undecided",
+    "records": 0,
+    "scope": "Global filters: Michigan · Oct 1, 2028 · All settlement types · vs Sep 1, 2028",
+    "settlement": "",
+    "state": "MI",
+    "turnoutSort": "magnitude",
+    "url": "https://dashboard-semantic-model.vercel.app/preferences.html?period=2028-10-01&psort=undecided&tsort=magnitude&state=MI",
+    "viewport": 1363
+  },
+  {
+    "step": "3 Preference path records: local Suburban",
+    "focus": "",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "localInspection": "suburban",
+    "overflow": false,
+    "period": "2028-10-01",
+    "prefSort": "undecided",
+    "records": 5,
+    "scope": "Global filters: Michigan · Oct 1, 2028 · All settlement types · vs Sep 1, 2028",
+    "settlement": "",
+    "state": "MI",
+    "turnoutSort": "magnitude",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=magnitude&state=MI&inspect=suburban&returnView=preferences",
+    "viewport": 1363
+  },
+  {
+    "step": "4 Back restores Preferences rank and focus",
+    "focus": "segment-suburban",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "localInspection": "",
+    "overflow": false,
+    "period": "2028-10-01",
+    "prefSort": "undecided",
+    "records": 0,
+    "scope": "Global filters: Michigan · Oct 1, 2028 · All settlement types · vs Sep 1, 2028",
+    "settlement": "",
+    "state": "MI",
+    "turnoutSort": "magnitude",
+    "url": "https://dashboard-semantic-model.vercel.app/preferences.html?period=2028-10-01&psort=undecided&tsort=magnitude&state=MI#segment-suburban",
+    "viewport": 1363
+  },
+  {
+    "step": "5 Overview retains preference rank in URL",
+    "focus": "",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "overflow": false,
+    "period": "2028-10-01",
+    "records": 0,
+    "scope": "Active filters: October 1, 2028 · Michigan · All settlement types · vs September 1, 2028",
+    "settlement": "",
+    "state": "MI",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=undecided&tsort=magnitude&state=MI",
+    "viewport": 1363
+  },
+  {
+    "step": "6 Turnout drivers same globals",
+    "focus": "",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "localInspection": "",
+    "overflow": false,
+    "period": "2028-10-01",
+    "prefSort": "undecided",
+    "records": 0,
+    "scope": "Global filters: Michigan · Oct 1, 2028 · All settlement types · vs Sep 1, 2028",
+    "settlement": "",
+    "state": "MI",
+    "turnoutSort": "magnitude",
+    "url": "https://dashboard-semantic-model.vercel.app/turnout.html?period=2028-10-01&psort=undecided&tsort=magnitude&state=MI",
+    "viewport": 1363
+  },
+  {
+    "step": "7 Turnout local Suburban, signed ranking",
+    "focus": "",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "localInspection": "suburban",
+    "overflow": false,
+    "period": "2028-10-01",
+    "prefSort": "undecided",
+    "records": 0,
+    "scope": "Global filters: Michigan · Oct 1, 2028 · All settlement types · vs Sep 1, 2028",
+    "settlement": "",
+    "state": "MI",
+    "turnoutSort": "change",
+    "url": "https://dashboard-semantic-model.vercel.app/turnout.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban",
+    "viewport": 1363
+  },
+  {
+    "step": "8 Turnout path: county MI-SYN-02, local Suburban",
+    "focus": "",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "localInspection": "suburban",
+    "overflow": false,
+    "period": "2028-10-01",
+    "prefSort": "undecided",
+    "records": 5,
+    "scope": "Global filters: Michigan · Oct 1, 2028 · All settlement types · vs Sep 1, 2028",
+    "settlement": "",
+    "state": "MI",
+    "turnoutSort": "change",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=turnout&county=MI-SYN-02",
+    "viewport": 1363
+  },
+  {
+    "step": "9 Back restores Turnout slice, rank and county focus",
+    "focus": "county-MI-SYN-02",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "localInspection": "suburban",
+    "overflow": false,
+    "period": "2028-10-01",
+    "prefSort": "undecided",
+    "records": 0,
+    "scope": "Global filters: Michigan · Oct 1, 2028 · All settlement types · vs Sep 1, 2028",
+    "settlement": "",
+    "state": "MI",
+    "turnoutSort": "change",
+    "url": "https://dashboard-semantic-model.vercel.app/turnout.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban#county-MI-SYN-02",
+    "viewport": 1363
+  },
+  {
+    "step": "10 Local reset preserves globals",
+    "focus": "reset-local",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "localInspection": "",
+    "overflow": false,
+    "period": "2028-10-01",
+    "prefSort": "undecided",
+    "records": 0,
+    "scope": "Global filters: Michigan · Oct 1, 2028 · All settlement types · vs Sep 1, 2028",
+    "settlement": "",
+    "state": "MI",
+    "turnoutSort": "magnitude",
+    "url": "https://dashboard-semantic-model.vercel.app/turnout.html?period=2028-10-01&psort=undecided&tsort=magnitude&state=MI",
+    "viewport": 1363
+  },
+  {
+    "step": "11 Global Suburban changes every KPI",
+    "focus": "reset-local",
+    "kpis": [
+      "45.3%",
+      "12.0%",
+      "68.5%"
+    ],
+    "localInspection": "",
+    "overflow": false,
+    "period": "2028-10-01",
+    "prefSort": "undecided",
+    "records": 0,
+    "scope": "Global filters: Michigan · Oct 1, 2028 · Suburban · vs Sep 1, 2028",
+    "settlement": "suburban",
+    "state": "MI",
+    "turnoutSort": "magnitude",
+    "url": "https://dashboard-semantic-model.vercel.app/turnout.html?period=2028-10-01&psort=undecided&tsort=magnitude&state=MI&settlement=suburban",
+    "viewport": 1363
+  },
+  {
+    "step": "12 Unknown global selection has no records",
+    "focus": "reset-local",
+    "kpis": [],
+    "localInspection": "",
+    "overflow": false,
+    "period": "2028-10-01",
+    "prefSort": "undecided",
+    "records": 0,
+    "scope": "Global filters: Michigan · Oct 1, 2028 · Unknown / unclassified · vs Sep 1, 2028",
+    "settlement": "unknown",
+    "state": "MI",
+    "turnoutSort": "magnitude",
+    "url": "https://dashboard-semantic-model.vercel.app/turnout.html?period=2028-10-01&psort=undecided&tsort=magnitude&state=MI&settlement=unknown",
+    "viewport": 1363
+  },
+  {
+    "step": "13 Unknown retained on overview",
+    "focus": "",
+    "kpis": [],
+    "overflow": false,
+    "period": "2028-10-01",
+    "records": 0,
+    "scope": "Active filters: October 1, 2028 · Michigan · unknown · vs September 1, 2028",
+    "settlement": "unknown",
+    "state": "MI",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=undecided&tsort=magnitude&state=MI&settlement=unknown",
+    "viewport": 1363
+  },
+  {
+    "step": "14 Global reset defaults",
+    "focus": "period",
+    "kpis": [
+      "45.8%",
+      "10.0%",
+      "64.7%"
+    ],
+    "overflow": false,
+    "period": "2028-10-01",
+    "records": 0,
+    "scope": "Active filters: October 1, 2028 · All four qualifying states · All settlement types · vs September 1, 2028",
+    "settlement": "",
+    "state": "",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude",
+    "viewport": 1363
+  },
+  {
+    "step": "15 Final build: associated local control, globals unchanged",
+    "focus": "",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "localInspection": "suburban",
+    "overflow": false,
+    "period": "2028-10-01",
+    "prefSort": "a_delta",
+    "records": 0,
+    "scope": "Global filters: Michigan · Oct 1, 2028 · All settlement types · vs Sep 1, 2028",
+    "settlement": "",
+    "state": "MI",
+    "turnoutSort": "magnitude",
+    "url": "https://dashboard-semantic-model.vercel.app/turnout.html?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI&inspect=suburban",
+    "viewport": 1363
+  },
+  {
+    "step": "16 September/Suburban Turnout no prior",
+    "focus": "period",
+    "kpis": [
+      "44.9%",
+      "13.7%",
+      "69.1%"
+    ],
+    "localInspection": "",
+    "overflow": false,
+    "period": "2028-09-01",
+    "prefSort": "a_delta",
+    "records": 0,
+    "scope": "Global filters: Michigan · Sep 1, 2028 · Suburban · No prior snapshot",
+    "settlement": "suburban",
+    "state": "MI",
+    "turnoutSort": "magnitude",
+    "url": "https://dashboard-semantic-model.vercel.app/turnout.html?period=2028-09-01&psort=a_delta&tsort=magnitude&state=MI&settlement=suburban",
+    "viewport": 1363
+  },
+  {
+    "step": "17 September/Suburban retained on Preferences",
+    "focus": "",
+    "kpis": [
+      "44.9%",
+      "13.7%",
+      "69.1%"
+    ],
+    "localInspection": "",
+    "overflow": false,
+    "period": "2028-09-01",
+    "prefSort": "a_delta",
+    "records": 0,
+    "scope": "Global filters: Michigan · Sep 1, 2028 · Suburban · No prior snapshot",
+    "settlement": "suburban",
+    "state": "MI",
+    "turnoutSort": "magnitude",
+    "url": "https://dashboard-semantic-model.vercel.app/preferences.html?period=2028-09-01&psort=a_delta&tsort=magnitude&state=MI&settlement=suburban",
+    "viewport": 1363
+  },
+  {
+    "step": "18 Global reset from diagnostic returns overview defaults",
+    "focus": "",
+    "kpis": [
+      "45.8%",
+      "10.0%",
+      "64.7%"
+    ],
+    "overflow": false,
+    "period": "2028-10-01",
+    "records": 0,
+    "scope": "Active filters: October 1, 2028 · All four qualifying states · All settlement types · vs September 1, 2028",
+    "settlement": "",
+    "state": "",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude",
+    "viewport": 1363
+  }
+]

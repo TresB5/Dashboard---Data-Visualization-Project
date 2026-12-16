@@ -1,0 +1,124 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dashboard Validation — Contract v1.0.0</title><style>body{margin:0;background:#f3f7fa;color:#183347;font:16px/1.5 system-ui}main{max-width:1260px;margin:30px auto;padding:0 26px}h1{font-size:32px;margin:8px 0}h2{font-size:25px;margin:6px 0 16px}.eyebrow{text-transform:uppercase;color:#446d83;font-size:12px;font-weight:700;letter-spacing:2px}section{background:white;padding:26px;border:1px solid #d2dfe7;border-radius:10px;margin:24px 0}table{width:100%;border-collapse:collapse;font-size:16px}th,td{text-align:left;padding:12px;border:1px solid #c9d8e2}th{background:#edf4f8}.pass{background:#e5f4ed;border-left:4px solid #378673;padding:14px;margin:18px 0}.small{font-size:14px;color:#425f72}svg{width:100%;display:block;height:auto}.foot{display:grid;grid-template-columns:1fr 1fr;gap:20px;font-size:13px;border-top:1px solid #d7e0e7;padding-top:12px}.context{font-size:15px}nav a{margin-right:20px;color:#175d83}code{font-size:13px;overflow-wrap:anywhere}</style><main><header><div class="eyebrow">Dashboard — Data Vis / Validation evidence</div><h1>Model proven before dashboard design</h1><nav><a href="#calculation">Calculation output</a><a href="#final-model">Final model</a><a href="#context">Context summary</a></nav></header><section id="calculation"><div class="eyebrow">Contract v1.0.0 · Supabase calculation output</div><h2>Source and model reconcile exactly</h2><p><strong>KPI:</strong> Candidate A polling support<br><strong>Identical filters:</strong> October 1, 2028 · Michigan · suburban counties · competitive cohort enabled</p><table><tr><th>Component</th><th>Source value</th><th>Model value</th><th>Difference</th></tr><tr><td>County records</td><td>5</td><td>5</td><td>0</td></tr><tr><td>Numerator: modeled A preferences</td><td>261,793.6349631974</td><td>261,793.6349631974</td><td>0</td></tr><tr><td>Denominator: expected ballots</td><td>577,550.853243</td><td>577,550.853243</td><td>0</td></tr><tr><td>Candidate A support</td><td>45.3282396681%</td><td>45.3282396681%</td><td>0 pp</td></tr></table><p class="small">Weight = eligible voters × expected turnout / 100. Numerator = Σ(weight × A support / 100). Denominator = Σ(weight). KPI = 100 × numerator / denominator. Values displayed rounded; exact PostgreSQL numeric deltas are zero.</p><div class="pass"><strong>378 KPI comparisons passed · 16 integrity checks passed · 0 discrepancies</strong><br>Dimension joins preserve 224 polling rows and 1,120 simulation rows. Dimension keys are unique; unmatched keys are zero.</div><p class="small">Source: independent raw-table SQL. Model: public.senate_v1_kpis. Recorded validation: November 10, 2026, 7:04 p.m. America/New_York. All election figures and county units are synthetic.</p></section><section id="final-model"><div class="eyebrow">Final implemented model · Contract v1.0.0</div><h2>Shared dimensions, separate facts</h2><p class="small">Arrows: single-direction filters, dimension → fact (1:N). Solid = physical foreign key; dashed = logical lookup.</p><svg width="946pt" height="540pt"
+ viewBox="0.00 0.00 945.50 540.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 522)">
+<title>Model</title>
+<!-- states -->
+<g id="node1" class="node">
+<title>states</title>
+<polygon fill="#ffffff" stroke="transparent" points="659.5,-402 659.5,-504 885.5,-504 885.5,-402 659.5,-402"/>
+<polygon fill="#e7f1f8" stroke="transparent" points="660.5,-467 660.5,-503 884.5,-503 884.5,-467 660.5,-467"/>
+<text text-anchor="start" x="672.5" y="-482.6" font-family="DejaVu Sans" font-weight="bold" font-size="13.00">DIMENSION · senate_states</text>
+<text text-anchor="start" x="671.5" y="-445.6" font-family="DejaVu Sans" font-size="13.00">Grain: one state label · 7 rows</text>
+<text text-anchor="start" x="671.5" y="-431.6" font-family="DejaVu Sans" font-size="13.00">PK: state_id</text>
+<text text-anchor="start" x="699.5" y="-417.6" font-family="DejaVu Sans" font-size="13.00">Attribute: state_name</text>
+<polygon fill="none" stroke="#b8cbd9" points="659.5,-402 659.5,-504 885.5,-504 885.5,-402 659.5,-402"/>
+</g>
+<!-- county -->
+<g id="node2" class="node">
+<title>county</title>
+<polygon fill="#ffffff" stroke="transparent" points="635.5,-210 635.5,-340 909.5,-340 909.5,-210 635.5,-210"/>
+<polygon fill="#e7f1f8" stroke="transparent" points="636.5,-303 636.5,-339 908.5,-339 908.5,-303 636.5,-303"/>
+<text text-anchor="start" x="664" y="-318.6" font-family="DejaVu Sans" font-weight="bold" font-size="13.00">DIMENSION · senate_counties</text>
+<text text-anchor="start" x="647.5" y="-281.6" font-family="DejaVu Sans" font-size="13.00">Grain: one fictional county · 112 rows</text>
+<text text-anchor="start" x="647.5" y="-267.6" font-family="DejaVu Sans" font-size="13.00">PK: county_id</text>
+<text text-anchor="start" x="647.5" y="-253.6" font-family="DejaVu Sans" font-size="13.00">FK: state_id → senate_states</text>
+<text text-anchor="start" x="647.5" y="-239.6" font-family="DejaVu Sans" font-size="13.00">Segments: state, settlement_type</text>
+<text text-anchor="start" x="679" y="-225.6" font-family="DejaVu Sans" font-size="13.00">Attribute: eligible_voters (E)</text>
+<polygon fill="none" stroke="#b8cbd9" points="635.5,-210 635.5,-340 909.5,-340 909.5,-210 635.5,-210"/>
+</g>
+<!-- states&#45;&gt;county -->
+<g id="edge1" class="edge">
+<title>states&#45;&gt;county</title>
+<path fill="none" stroke="#53718b" d="M772.5,-401.57C772.5,-385.01 772.5,-366.26 772.5,-348.4"/>
+<polygon fill="#53718b" stroke="#53718b" points="775.3,-348.27 772.5,-340.27 769.7,-348.27 775.3,-348.27"/>
+<text text-anchor="middle" x="816" y="-368.2" font-family="DejaVu Sans" font-size="11.00" fill="#284862">1 → N · state_id</text>
+</g>
+<!-- polls -->
+<g id="node5" class="node">
+<title>polls</title>
+<polygon fill="#ffffff" stroke="transparent" points="565,0 565,-148 856,-148 856,0 565,0"/>
+<polygon fill="#dff4ed" stroke="transparent" points="566.5,-109 566.5,-147 855.5,-147 855.5,-109 566.5,-109"/>
+<text text-anchor="start" x="592.5" y="-125.6" font-family="DejaVu Sans" font-weight="bold" font-size="13.00">FACT · senate_polling_snapshots</text>
+<text text-anchor="start" x="578.5" y="-86.6" font-family="DejaVu Sans" font-size="13.00">Grain: one county × date · 224 rows</text>
+<text text-anchor="start" x="578.5" y="-72.6" font-family="DejaVu Sans" font-size="13.00">PK: (county_id, snapshot_date)</text>
+<text text-anchor="start" x="578.5" y="-58.6" font-family="DejaVu Sans" font-size="13.00">Physical FK: county_id → counties</text>
+<text text-anchor="start" x="578.5" y="-44.6" font-family="DejaVu Sans" font-size="13.00">Logical date key: snapshot_date</text>
+<text text-anchor="start" x="578.5" y="-30.6" font-family="DejaVu Sans" font-size="13.00">Measures: support A/B %, undecided %,</text>
+<text text-anchor="start" x="584.5" y="-16.6" font-family="DejaVu Sans" font-size="13.00">turnout %, sample_size, design_effect</text>
+<polygon fill="none" stroke="#409b8d" points="565,0 565,-148 856,-148 856,0 565,0"/>
+</g>
+<!-- county&#45;&gt;polls -->
+<g id="edge2" class="edge">
+<title>county&#45;&gt;polls</title>
+<path fill="none" stroke="#53718b" d="M752.54,-209.94C747.18,-192.74 741.32,-173.92 735.71,-155.93"/>
+<polygon fill="#53718b" stroke="#53718b" points="738.38,-155.09 733.33,-148.28 733.04,-156.75 738.38,-155.09"/>
+<text text-anchor="middle" x="790.5" y="-176.2" font-family="DejaVu Sans" font-size="11.00" fill="#284862">1 → N · county_id</text>
+</g>
+<!-- sim -->
+<g id="node6" class="node">
+<title>sim</title>
+<polygon fill="#ffffff" stroke="transparent" points="116.5,-7 116.5,-141 446.5,-141 446.5,-7 116.5,-7"/>
+<polygon fill="#dff4ed" stroke="transparent" points="117.5,-102 117.5,-140 445.5,-140 445.5,-102 117.5,-102"/>
+<text text-anchor="start" x="161" y="-118.6" font-family="DejaVu Sans" font-weight="bold" font-size="13.00">FACT · senate_simulation_results</text>
+<text text-anchor="start" x="129.5" y="-79.6" font-family="DejaVu Sans" font-size="13.00">Grain: county × date × scenario · 1,120 rows</text>
+<text text-anchor="start" x="129.5" y="-65.6" font-family="DejaVu Sans" font-size="13.00">PK: (county_id, snapshot_date, scenario_id)</text>
+<text text-anchor="start" x="129.5" y="-51.6" font-family="DejaVu Sans" font-size="13.00">Physical FK: scenario_id → scenarios</text>
+<text text-anchor="start" x="129.5" y="-37.6" font-family="DejaVu Sans" font-size="13.00">Logical keys: county_id, snapshot_date</text>
+<text text-anchor="start" x="129.5" y="-23.6" font-family="DejaVu Sans" font-size="13.00">Measures: expected_ballots, votes_a, votes_b</text>
+<polygon fill="none" stroke="#409b8d" points="116.5,-7 116.5,-141 446.5,-141 446.5,-7 116.5,-7"/>
+</g>
+<!-- county&#45;&gt;sim -->
+<g id="edge3" class="edge">
+<title>county&#45;&gt;sim</title>
+<path fill="none" stroke="#53718b" stroke-dasharray="5,2" d="M651.9,-209.89C614.31,-189.91 582.5,-173 582.5,-173 582.5,-173 521.44,-153.12 454.31,-131.27"/>
+<polygon fill="#53718b" stroke="#53718b" points="455,-128.55 446.53,-128.73 453.27,-133.87 455,-128.55"/>
+<text text-anchor="middle" x="649.5" y="-176.2" font-family="DejaVu Sans" font-size="11.00" fill="#284862">1 → N · county_id</text>
+</g>
+<!-- dates -->
+<g id="node3" class="node">
+<title>dates</title>
+<polygon fill="#ffffff" stroke="transparent" points="308.5,-217 308.5,-333 580.5,-333 580.5,-217 308.5,-217"/>
+<polygon fill="#e7f1f8" stroke="transparent" points="309.5,-296 309.5,-332 579.5,-332 579.5,-296 309.5,-296"/>
+<text text-anchor="start" x="321.5" y="-311.6" font-family="DejaVu Sans" font-weight="bold" font-size="13.00">DIMENSION · senate_v1_dim_date</text>
+<text text-anchor="start" x="320.5" y="-274.6" font-family="DejaVu Sans" font-size="13.00">Grain: one snapshot date · 2 rows</text>
+<text text-anchor="start" x="320.5" y="-260.6" font-family="DejaVu Sans" font-size="13.00">Logical PK: snapshot_date</text>
+<text text-anchor="start" x="320.5" y="-246.6" font-family="DejaVu Sans" font-size="13.00">2028&#45;09&#45;01 / 2028&#45;10&#45;01</text>
+<text text-anchor="start" x="320.5" y="-232.6" font-family="DejaVu Sans" font-size="13.00">SQL view: distinct union of fact dates</text>
+<polygon fill="none" stroke="#b8cbd9" points="308.5,-217 308.5,-333 580.5,-333 580.5,-217 308.5,-217"/>
+</g>
+<!-- dates&#45;&gt;polls -->
+<g id="edge4" class="edge">
+<title>dates&#45;&gt;polls</title>
+<path fill="none" stroke="#53718b" stroke-dasharray="5,2" d="M448.47,-216.71C450.05,-193.92 451.5,-173 451.5,-173 451.5,-173 501.26,-154.17 557.16,-133.02"/>
+<polygon fill="#53718b" stroke="#53718b" points="558.23,-135.61 564.72,-130.16 556.25,-130.37 558.23,-135.61"/>
+<text text-anchor="middle" x="513.5" y="-176.2" font-family="DejaVu Sans" font-size="11.00" fill="#284862">1 → N · snapshot_date</text>
+</g>
+<!-- dates&#45;&gt;sim -->
+<g id="edge5" class="edge">
+<title>dates&#45;&gt;sim</title>
+<path fill="none" stroke="#53718b" stroke-dasharray="5,2" d="M336.04,-216.88C303.12,-199.55 275.5,-185 275.5,-185 275.5,-185 275.5,-173 275.5,-173 275.5,-173 276.11,-163.07 276.94,-149.52"/>
+<polygon fill="#53718b" stroke="#53718b" points="279.75,-149.34 277.45,-141.18 274.16,-149 279.75,-149.34"/>
+<text text-anchor="middle" x="337.5" y="-176.2" font-family="DejaVu Sans" font-size="11.00" fill="#284862">1 → N · snapshot_date</text>
+</g>
+<!-- scenarios -->
+<g id="node4" class="node">
+<title>scenarios</title>
+<polygon fill="#ffffff" stroke="transparent" points="0,-217 0,-333 249,-333 249,-217 0,-217"/>
+<polygon fill="#e7f1f8" stroke="transparent" points="1.5,-296 1.5,-332 248.5,-332 248.5,-296 1.5,-296"/>
+<text text-anchor="start" x="12.5" y="-311.6" font-family="DejaVu Sans" font-weight="bold" font-size="13.00">DIMENSION · senate_scenarios</text>
+<text text-anchor="start" x="12.5" y="-274.6" font-family="DejaVu Sans" font-size="13.00">Grain: one scenario · 5 rows</text>
+<text text-anchor="start" x="12.5" y="-260.6" font-family="DejaVu Sans" font-size="13.00">PK: scenario_id</text>
+<text text-anchor="start" x="12.5" y="-246.6" font-family="DejaVu Sans" font-size="13.00">turnout_delta_pp</text>
+<text text-anchor="start" x="32" y="-232.6" font-family="DejaVu Sans" font-size="13.00">undecided_to_a_share</text>
+<polygon fill="none" stroke="#b8cbd9" points="0,-217 0,-333 249,-333 249,-217 0,-217"/>
+</g>
+<!-- scenarios&#45;&gt;sim -->
+<g id="edge6" class="edge">
+<title>scenarios&#45;&gt;sim</title>
+<path fill="none" stroke="#53718b" d="M120.65,-216.88C119.48,-199.55 118.5,-185 118.5,-185 118.5,-185 118.5,-173 118.5,-173 118.5,-173 138.42,-161.02 164.34,-145.44"/>
+<polygon fill="#53718b" stroke="#53718b" points="166.01,-147.7 171.42,-141.18 163.12,-142.9 166.01,-147.7"/>
+<text text-anchor="middle" x="171" y="-176.2" font-family="DejaVu Sans" font-size="11.00" fill="#284862">1 → N · scenario_id</text>
+</g>
+</g>
+</svg>
+<div class="foot"><p><strong>Implementation:</strong> senate_v1_dim_date is a SQL view with a verified unique date key. Enriched views: senate_v1_polling and senate_v1_simulation. KPI interface: senate_v1_kpis.</p><p><strong>Join safeguard:</strong> the simulation → polling composite FK enforces integrity only. It is excluded from analytical joins. Select one scenario and pre-aggregate independently before a 1:1 fact comparison.</p></div></section><section id="context"><div class="eyebrow">Approved scope and validated rules</div><h2>Context summary to carry forward</h2><p class="context">Use Dashboard semantic contract v1.0.0 for the hypothetical 2028 Senate Polling and Scenario Dashboard. All numerical data, candidates and county units are synthetic; state names are labels. Compare September 1 and October 1, 2028, using the same qualifying cohort: Michigan, Nevada, Pennsylvania and Wisconsin, selected by full-state absolute unrounded polling margins of 5 percentage points or less on October 1. Polling grain is county/date; simulation grain is county/date/scenario. State, county/settlement type, date and scenario dimensions filter toward facts only; scenario filters simulation only. Use senate_v1_kpis for Candidate A support, undecided share, expected turnout, polling margin and scenario margin. Aggregate numerators and denominators before dividing; never sum rates or snapshot/scenario totals. Return N/A for zero denominators or empty selections and report missing-input exclusions. Keep facts separate, or filter one scenario and pre-aggregate independently before a 1:1 comparison join. Validation passed 378 KPI comparisons and 16 integrity checks with zero discrepancies. Revalidate and increment the contract version if definitions, grain, eligibility or filters change.</p><p><a href="contract.html">Complete versioned contract</a></p></section></main></html>

@@ -1,0 +1,23 @@
+[
+  {
+    "priority": "P1",
+    "issue": "Local reset could run before source data arrived, throw on data.states and alter inspection context.",
+    "evidence": "Actual shared controller in isolated DOM with pending fetch: reset enabled, Cannot read properties of undefined (reading states); inspect dropped.",
+    "fix": "Disable local controls during loading/error; guard local reset; synchronise requested control values before fetch.",
+    "retest": "Pending/rejected/resolved fetch sequence passed; reset disabled and guarded, no exception, inspect preserved, retry recovered correct September/Michigan scope."
+  },
+  {
+    "priority": "P2",
+    "issue": "Every search keystroke created browser history; Back changed zz to z instead of leaving detail.",
+    "evidence": "Observed directly in production desktop browser before fix.",
+    "fix": "Search edits replace current entry; discrete selection/sort/page changes retain history entries.",
+    "retest": "Typed mi-syn-02; one Back returned to Preferences with unchanged global KPIs and correct row focus."
+  },
+  {
+    "priority": "P2",
+    "issue": "Browser-restored diagnostic page reused stale detail query z rather than the latest mi-syn-02.",
+    "evidence": "Observed during first retest; stale saved href on restored page.",
+    "fix": "Refresh the rendered context/links on persisted pageshow and restore focus.",
+    "retest": "Repeat browser Back and re-entry now yields latest mi-syn-02 query and one matching county."
+  }
+]

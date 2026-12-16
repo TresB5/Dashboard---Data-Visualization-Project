@@ -1,0 +1,30 @@
+{
+  "ui_version": "1.2.0",
+  "semantic_contract": "1.1.0",
+  "deployment": "dpl_G2am6bcXkFHsoynbEXZMgQ6shFBC",
+  "production_ready": true,
+  "scope": "Preferences view and county records",
+  "browser_viewport": [
+    1363,
+    936
+  ],
+  "executed": [
+    "Default MI October values 45.1%, 10.5%, 66.6%; descending support change order Urban, Rural, Suburban",
+    "Rank by undecided changes order to Suburban, Rural, Urban",
+    "Keyboard Enter on Suburban opens five paired county records, parent settlement filter unchanged",
+    "Expanded MI-SYN-02 displays September and October source inputs and components",
+    "Back restores undecided sort, MI/all settlement scope and focus on Suburban",
+    "MI suburban filter shows 45.3%, 12.0%, 68.5%, one segment",
+    "Unknown filter: empty state, zero chart markers and hidden KPI content",
+    "September: all three comparison deltas N/A; no prior markers, six current markers",
+    "Unsupported November: empty state and zero chart markers; recovery restores October",
+    "Overview MI suburban shows matching 45.3%, 12.0%, 68.5%; Investigate preferences carries period, state and settlement",
+    "Desktop no document horizontal overflow"
+  ],
+  "not_run": [
+    "Rendered mobile viewports",
+    "Screen-reader testing",
+    "Browser forced request error and retry"
+  ],
+  "screenshot_note": "Full-page capture timed out; viewport capture of charts succeeded."
+}

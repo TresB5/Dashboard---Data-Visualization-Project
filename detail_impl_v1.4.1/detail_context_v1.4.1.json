@@ -1,0 +1,46 @@
+{
+  "ui_version": "1.4.1",
+  "semantic_contract": "1.1.0",
+  "base_contract": "dashboard_contract_v1/contract_v1.1.0.json",
+  "product_context": "integration_v1.3/product_context_v1.3.0.json",
+  "detail_design": "detail_design_v1.4/Detail_Field_Filter_Contract_v1.4.0.md",
+  "implementation": "live",
+  "deployment_id": "dpl_BjvZuozHQzkXbEq3gXw2ugqktNdy",
+  "product_url": "https://dashboard-semantic-model.vercel.app/",
+  "grain": "One current county/date record with optional prior snapshot paired 1:1 by stable county_id. Row ID county_id|snapshot_date. 128 source rows \u2192 64 current county rows at all-state October scope.",
+  "filters": {
+    "global": [
+      "period",
+      "state",
+      "settlement"
+    ],
+    "local": [
+      "inspect",
+      "dquery",
+      "dsort",
+      "dpage",
+      "dshowb"
+    ],
+    "entity": "county opens panel; does not filter matching set",
+    "origin": "returnView=preferences|turnout",
+    "unknown": "Missing/unrecognised settlement is explicit unknown. Unknown ID distinguished from known county outside predicates; no automatic widening."
+  },
+  "calculations": "Core rates use exact base contract component formulas, not averaged rates. Matching-set summaries recompute components over all search matches before pagination. Turnout contributions keep original global denominator; exact county-panel/unchanged-electorate checks gate decomposition. No current rows \u2192 no KPI values.",
+  "table": {
+    "page_size": 25,
+    "search": "case-insensitive literal substring of county_id or county_name; intersects globals and local inspect",
+    "sort": "numeric/text as appropriate; null last in both directions; stable county_id tie-break",
+    "state": "URL keys; same-tab sessionStorage cache restores detail search/sort/page/selection on diagnostic re-entry. Back links restore origin rank/inspection and selected-row focus; browser Back/Forward restores detail state. Context links seeded before data fetch."
+  },
+  "reset": "Local reset clears inspect/query/detail sort/page/entity/optional B column, retaining globals and diagnostic ranks; global reset returns overview defaults.",
+  "evidence": {
+    "ui_check_groups": 19,
+    "recorded_observations": 26,
+    "calculation_check_groups": 13,
+    "CSV_export_rows_verified": 64,
+    "narrow_rendered": "not run",
+    "error_fault_injection": "not run"
+  },
+  "data": "Fully synthetic approved county polling export. Exported 2026-12-14T01:54:11.860651+00:00. No data refresh or live database query in this task.",
+  "future_prompt": "Read base semantic contract, product v1.3 context and this implementation context before further changes. Preserve all scope/weight rules. Keep reasoning and test evidence out of deployed product UI."
+}

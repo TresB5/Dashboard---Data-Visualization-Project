@@ -1,0 +1,93 @@
+{
+  "version": "1.4.1",
+  "semantic_contract": "1.1.0",
+  "checks": [
+    {
+      "name": "Stable keys are unique; exact five expected counties and five prior matches",
+      "result": "pass"
+    },
+    {
+      "name": "Case-insensitive literal ID and name searches; regex syntax is literal",
+      "result": "pass"
+    },
+    {
+      "name": "Numeric A ascending sort and stable ID tie-break",
+      "result": "pass"
+    },
+    {
+      "name": "Matching support numerator and denominator reproduce contract",
+      "result": "pass"
+    },
+    {
+      "name": "Local search retains global turnout denominator and county contribution",
+      "result": "pass"
+    },
+    {
+      "name": "Selected county does not filter the matching set; unknown and outside statuses differ",
+      "result": "pass"
+    },
+    {
+      "name": "No matches returns null KPIs and no contribution, not zero",
+      "result": "pass"
+    },
+    {
+      "name": "Global and local predicates intersect; unknown global stays empty",
+      "result": "pass"
+    },
+    {
+      "name": "All states pagination: 64 rows, 25 / 25 / 14, summary independent of page",
+      "result": "pass"
+    },
+    {
+      "name": "September and unsupported dates never invent prior changes",
+      "result": "pass"
+    },
+    {
+      "name": "Missing rates sort last both directions and exclude both KPI components",
+      "result": "pass"
+    },
+    {
+      "name": "Duplicate key blocks unsafe pairing; changed electorate suppresses contributions",
+      "result": "pass"
+    },
+    {
+      "name": "Computed expected-ballot weights match every exported record",
+      "result": "pass"
+    }
+  ],
+  "example": {
+    "count": 5,
+    "metrics": {
+      "candidate_a_support": {
+        "value": 45.32823966810932,
+        "numerator": 261793.63496319737,
+        "denominator": 577550.853243,
+        "source_records": 5,
+        "excluded_missing_records": 0
+      },
+      "undecided_share": {
+        "value": 12.008591351148942,
+        "numerator": 69355.72181102581,
+        "denominator": 577550.853243,
+        "source_records": 5,
+        "excluded_missing_records": 0
+      },
+      "expected_turnout": {
+        "value": 68.52055533458221,
+        "numerator": 577550.853243,
+        "denominator": 842887,
+        "source_records": 5,
+        "excluded_missing_records": 0
+      },
+      "polling_margin": {
+        "value": 2.665070687367584,
+        "numerator": 15392.138494420566,
+        "denominator": 577550.853243,
+        "source_records": 5,
+        "excluded_missing_records": 0
+      }
+    },
+    "contribution": -0.20419984628336146
+  },
+  "note": "Executed Node checks against approved static source export; not a new live Supabase query."
+}

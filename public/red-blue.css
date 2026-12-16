@@ -1,0 +1,54 @@
+body.red-blue{--ink:#142c4b;--muted:#53657a;--blue:#205bb5;--line:#d6dce6;--bg:#f6f5f2;--paper:#ffffff;--soft:#e8edf6;--civic-red:#b73542;--civic-blue:#205bb5;--mint:#f0f3f9;--mint-ink:#294b75;background:var(--bg)}
+.red-blue .app-shell{max-width:none}
+.red-blue .masthead{background:#112745;color:white;padding-top:21px;padding-bottom:21px;border:0;position:relative}
+.red-blue .masthead::before{content:"";position:absolute;top:0;left:0;width:100%;height:5px;background:linear-gradient(90deg,var(--civic-red) 0 49.6%,#fff 49.6% 50.4%,var(--civic-blue) 50.4% 100%)}
+.red-blue .brand-mark{background:linear-gradient(125deg,var(--civic-red) 0 48%,#fff 48% 51%,var(--civic-blue) 51% 100%);border:1px solid #6d7890;border-radius:0;font-family:Georgia,serif;font-size:21px;letter-spacing:-1px;width:46px;height:46px;text-shadow:0 1px 3px #172840}
+.red-blue .brand .eyebrow{color:#c6d3e3;font-size:10px;letter-spacing:2px}
+.red-blue .brand strong{color:white;text-transform:uppercase;letter-spacing:1px;font-size:13px;margin-top:4px}
+.red-blue .masthead-right a{color:#dbe5f2}
+.red-blue .synthetic-label{border:1px solid #64758d;background:transparent;color:#e2e9f2;border-radius:0;font-size:10px;text-transform:uppercase;letter-spacing:1px}
+.red-blue .synthetic-label>span{background:#d7dfed}
+.red-blue .topnav{background:#112745;border-top:1px solid #31435e;border-bottom:0;gap:30px}
+.red-blue .topnav a{color:#c7d4e8;font-size:12px;padding:14px 0}
+.red-blue .topnav a[aria-current]{color:#fff;border-bottom:3px solid #eb6970}
+.red-blue .topnav .concept-switch{margin-left:auto;color:#fff}
+.red-blue main{padding-top:0}
+.red-blue .page-intro{position:relative;background:#112745;color:#fff;margin:0 -5.5556% 28px;padding:40px 5.5556% 43px;overflow:hidden}
+.red-blue .page-intro::after{content:"";position:absolute;left:0;bottom:0;height:5px;width:100%;background:linear-gradient(90deg,var(--civic-red) 0 33.3%,#e8edf6 33.3% 66.6%,var(--civic-blue) 66.6% 100%)}
+.red-blue .page-intro .eyebrow{color:#b9cce7;letter-spacing:2px;font-size:10px}
+.red-blue h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:48px;letter-spacing:-1.4px;line-height:1.05;margin:14px 0 16px}
+.red-blue h1 span{color:#e9edf4}
+.red-blue .page-intro p{color:#c9d5e6;font-size:13px}
+.red-blue .period{border-left:2px solid #d45a64;padding-left:23px;text-align:left}
+.red-blue .period span,.red-blue .period small{color:#c9d5e6}
+.red-blue .period strong{font-size:19px;color:#fff;font-weight:500}
+.red-blue .filters{border-radius:0;border:1px solid #d4dbe5;padding:18px 22px;box-shadow:0 3px 8px #142c4b05}
+.red-blue .filter-field label{text-transform:uppercase;letter-spacing:1px;font-size:10px}
+.red-blue .filter-field select{border-radius:2px;background:#f8f9fc}
+.red-blue button#reset{border-radius:2px;background:#fff}
+.red-blue .cohort-note{border-left:1px solid #d4dbe5;padding-left:24px}
+.red-blue .cohort-note strong{letter-spacing:1.5px}
+.red-blue .scope-line{margin-top:25px;text-transform:uppercase;letter-spacing:.7px;font-size:10px}
+.red-blue .kpis{gap:20px}
+.red-blue .kpi{position:relative;border-radius:0;border:1px solid #d5dce7;padding:23px 25px;box-shadow:0 4px 12px #182f4d04}
+.red-blue .kpi::before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:linear-gradient(90deg,var(--civic-blue) 0 50%,var(--civic-red) 50% 100%)}
+.red-blue .kpi-label{text-transform:uppercase;font-size:11px;letter-spacing:1.2px;margin-bottom:16px;font-weight:650}
+.red-blue .kpi-value{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:47px;letter-spacing:-1.5px}
+.red-blue .kpi-value span{font-family:Inter,system-ui,sans-serif;font-size:21px}
+.red-blue .delta strong{color:#24466d}
+.red-blue .metric-help{font-size:11px}
+.red-blue .section-heading{border-top:1px solid #c9d1dd;padding-top:25px}
+.red-blue h2#comparison-title{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:28px;margin-top:7px}
+.red-blue .section-heading .eyebrow{color:#9a2f3a;letter-spacing:1.7px}
+.red-blue .chart-panel{border-radius:0;border-top:3px solid #172f50;box-shadow:0 3px 9px #122a4703;padding:22px}
+.red-blue .chart-panel h3{font-family:Georgia,"Times New Roman",serif;font-size:19px;font-weight:400}
+.red-blue .chart-question{margin-top:7px}
+.red-blue .state-button{font-size:12px;font-weight:600}
+.red-blue .provenance{border-radius:0;background:#fff}
+.red-blue .notes .eyebrow{color:#96333e}
+.red-blue .notes{gap:40px}
+.red-blue .page-footer{border-top:3px solid #152e50;padding-top:16px}
+.concept-switch{margin-left:auto}
+@media(min-width:1450px){.red-blue .page-intro{margin-left:-6.8182%;margin-right:-6.8182%;padding-left:6.8182%;padding-right:6.8182%}}
+@media(max-width:760px){.red-blue .masthead{padding-top:19px;padding-bottom:18px}.red-blue .page-intro{padding-top:30px;padding-bottom:32px;gap:20px}.red-blue h1{font-size:39px}.red-blue .period{padding-left:14px}.red-blue .period strong{font-size:15px}.red-blue .cohort-note{border-left:0;padding-left:0}.red-blue .topnav{gap:18px}.red-blue .topnav a{font-size:11px}.red-blue .kpi{padding:20px 16px}.red-blue .kpi-value{font-size:39px}.red-blue .kpi-label{font-size:10px;letter-spacing:.8px}.red-blue .chart-panel{padding:20px}}
+@media(max-width:470px){.red-blue .topnav{gap:15px}.red-blue .topnav .concept-switch{margin-left:0}.red-blue h1{font-size:35px}.red-blue .kpi{padding:22px}.red-blue .kpi-label{font-size:11px}.red-blue .kpi-value{font-size:45px}.red-blue .period small{display:block;margin-left:0}.red-blue .masthead-right .synthetic-label{font-size:9px;letter-spacing:.5px}}

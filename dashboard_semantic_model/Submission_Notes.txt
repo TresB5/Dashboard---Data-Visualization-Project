@@ -1,0 +1,23 @@
+STEP 3 — SEMANTIC MODEL AND KPI DICTIONARY
+Live Vercel project: https://dashboard-semantic-model.vercel.app/
+
+Upload semantic_model.jpg as the readable screenshot of the rendered semantic model.
+Open index.html for the complete KPI dictionary, model implementation, and verified modeling choice. It works offline and contains the rendered diagram inline.
+
+The model contains two facts: one county/date polling summary, and one county/date/scenario simulation result. Dimensions are state, county (including settlement type), scenario, and a logical date dimension. One-to-many filters flow only from dimensions toward facts.
+
+MAIN VERIFIED MODELING CHOICE
+Do not join polling facts directly to simulation facts for analytics. The database integrity FK is retained, but it is not an analytical filter path. A raw county/date fact join expands 224 polls into 1,120 rows. Filter simulation to one scenario, pre-aggregate both facts independently to state/date, then join the unique aggregates 1:1. Supabase verification returned 14 state/date comparison rows, preserving 224 poll and 224 baseline simulation records, with exactly matching expected ballots. Both fact keys have zero duplicate groups. No bridge is required.
+
+KPI dictionary: Candidate A polling support, undecided share, expected turnout, polling margin, scenario margin. Complete formulas, units, aggregation, time, eligibility, missing-value and zero-denominator policies appear in index.html. All five are ratios or margins and must not be summed.
+
+Date coverage: September 1 and October 1, 2028.
+All numerical values, candidates and county units are fictional. State names are labels. Scenarios are sensitivities rather than forecasts.
+
+Files:
+semantic_model.jpg — actual screenshot cropped from the rendered Vercel page
+index.html — full readable model and KPI dictionary
+model.svg — vector diagram
+model.dot — Graphviz source
+semantic_queries.sql — logical implementation and repeatable checks
+kpi_dictionary.json — structured core KPI definitions (see HTML for shared policies)

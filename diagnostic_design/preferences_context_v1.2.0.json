@@ -1,0 +1,36 @@
+{
+  "ui_version": "1.2.0",
+  "base_contract": "dashboard_contract_v1/contract_v1.1.0.json",
+  "semantic_version": "1.1.0",
+  "status": "implemented and validated without changing KPI definitions",
+  "pages": {
+    "overview": "senate_app/index.html",
+    "diagnostic": "senate_app/preferences.html",
+    "detail": "senate_app/records.html"
+  },
+  "current_exported_at": "2026-12-14T01:54:11.860651+00:00",
+  "record_export": "senate_app/preferences-data.json",
+  "record_grain": "county_id, snapshot_date",
+  "records": 128,
+  "cohort": [
+    "MI",
+    "NV",
+    "PA",
+    "WI"
+  ],
+  "dates": [
+    "2028-09-01",
+    "2028-10-01"
+  ],
+  "calculations": "senate_app/preferences-model.js mirrors senate_v1_kpis component semantics; all 160 context/KPI results compared to Supabase function and pre-change overview export",
+  "unknown_policy": "Null or other settlement labels map to explicit unknown bucket; never imputed to a known group. Current unknown count 0. Unknown selection empty; overview link explicitly clears unsupported Unknown filter.",
+  "scope_policy": "Global state/date/settlement preserved across pages; inspection slice separate and labeled; sort preserved on record Back; county key persisted in detail URL.",
+  "nonadditive_policy": "Sum numerator/denominator by eligible county; divide once. Never sum rates or average segment averages.",
+  "missing_policy": "Per-metric exclusion from both components; zero denominator null. First date has no prior; unsupported dates have no data.",
+  "constraints": "Fully synthetic; no individual switching, causal or statistical significance claims. No raw fact-to-fact join. Static exports only, no client credentials.",
+  "validation_files": [
+    "preferences-validation.json",
+    "preferences-ui-checks.json"
+  ],
+  "reasoning_and_evidence_location": "Chat and handoff only, not new Vercel UI content."
+}

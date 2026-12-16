@@ -1,0 +1,269 @@
+{
+  "ui_version": "1.3.0",
+  "base_semantic_contract": "1.1.0",
+  "tested_at": "2026-12-15T02:30:25.100Z",
+  "checks": [
+    "Global date/state/settlement and namespaced local ranks survive every route serialization",
+    "Unknown global filter is retained on overview route",
+    "Exact turnout decomposition reconciles for 20 state/settlement contexts",
+    "Local Suburban subset retains global eligible denominator and original county contributions",
+    "Missing prior, changed coverage, changed electorate, and zero-denominator cases suppress decomposition"
+  ],
+  "turnout_decompositions": 20,
+  "max_difference_pp": 2.6367796834847468e-14,
+  "example": {
+    "scope": "MI / October / all settlements",
+    "kpis": {
+      "candidate_a_support": {
+        "value": 45.144216398066305,
+        "numerator": 674522.0087175884,
+        "denominator": 1494149.3341469998,
+        "source_records": 16,
+        "excluded_missing_records": 0
+      },
+      "undecided_share": {
+        "value": 10.460925306472031,
+        "numerator": 156301.84581226687,
+        "denominator": 1494149.3341469998,
+        "source_records": 16,
+        "excluded_missing_records": 0
+      },
+      "expected_turnout": {
+        "value": 66.55335023638776,
+        "numerator": 1494149.3341469998,
+        "denominator": 2245040,
+        "source_records": 16,
+        "excluded_missing_records": 0
+      },
+      "polling_margin": {
+        "value": 0.7493581026046261,
+        "numerator": 11196.529100443611,
+        "denominator": 1494149.3341469998,
+        "source_records": 16,
+        "excluded_missing_records": 0
+      }
+    },
+    "turnout": {
+      "valid": true,
+      "eligible": 2245040,
+      "prior": 66.17982513710223,
+      "current": 66.55335023638776,
+      "counties": [
+        {
+          "id": "MI-SYN-01",
+          "name": "Synthetic County 01",
+          "segment": "urban",
+          "eligible": 51613,
+          "weight": 0.02298979082778035,
+          "prior": 71.9843,
+          "current": 71.5676,
+          "change": -0.41670000000000584,
+          "contribution": -0.009579845837936207,
+          "ballot_change": -215.071371000003
+        },
+        {
+          "id": "MI-SYN-02",
+          "name": "Synthetic County 02",
+          "segment": "suburban",
+          "eligible": 45823,
+          "weight": 0.02041077219114136,
+          "prior": 73.7338,
+          "current": 73.3057,
+          "change": -0.4281000000000006,
+          "contribution": -0.00873785157502763,
+          "ballot_change": -196.16826300000025
+        },
+        {
+          "id": "MI-SYN-03",
+          "name": "Synthetic County 03",
+          "segment": "rural",
+          "eligible": 38040,
+          "weight": 0.016944018814809534,
+          "prior": 60.0362,
+          "current": 62.0127,
+          "change": 1.9765000000000015,
+          "contribution": 0.033489853187471066,
+          "ballot_change": 751.8606000000005
+        },
+        {
+          "id": "MI-SYN-04",
+          "name": "Synthetic County 04",
+          "segment": "urban",
+          "eligible": 67814,
+          "weight": 0.030206143320386274,
+          "prior": 55.6859,
+          "current": 56.0815,
+          "change": 0.39560000000000173,
+          "contribution": 0.011949550297544862,
+          "ballot_change": 268.2721840000012
+        },
+        {
+          "id": "MI-SYN-05",
+          "name": "Synthetic County 05",
+          "segment": "suburban",
+          "eligible": 168340,
+          "weight": 0.07498307379823968,
+          "prior": 60.8282,
+          "current": 60.817,
+          "change": -0.01120000000000232,
+          "contribution": -0.0008398104265404583,
+          "ballot_change": -18.854080000003904
+        },
+        {
+          "id": "MI-SYN-06",
+          "name": "Synthetic County 06",
+          "segment": "rural",
+          "eligible": 87765,
+          "weight": 0.039092844670919,
+          "prior": 60.6702,
+          "current": 62.6004,
+          "change": 1.9301999999999992,
+          "contribution": 0.07545700878380783,
+          "ballot_change": 1694.0400299999994
+        },
+        {
+          "id": "MI-SYN-07",
+          "name": "Synthetic County 07",
+          "segment": "urban",
+          "eligible": 178767,
+          "weight": 0.07962753447600043,
+          "prior": 70.7442,
+          "current": 72.4921,
+          "change": 1.7478999999999871,
+          "contribution": 0.13918096751060013,
+          "ballot_change": 3124.668392999977
+        },
+        {
+          "id": "MI-SYN-08",
+          "name": "Synthetic County 08",
+          "segment": "suburban",
+          "eligible": 170866,
+          "weight": 0.07610822078893917,
+          "prior": 73.0515,
+          "current": 71.3434,
+          "change": -1.7081000000000017,
+          "contribution": -0.13000045192958712,
+          "ballot_change": -2918.562146000003
+        },
+        {
+          "id": "MI-SYN-09",
+          "name": "Synthetic County 09",
+          "segment": "rural",
+          "eligible": 102034,
+          "weight": 0.045448633431921036,
+          "prior": 70.765,
+          "current": 72.6777,
+          "change": 1.912700000000001,
+          "contribution": 0.0869296011652354,
+          "ballot_change": 1951.604318000001
+        },
+        {
+          "id": "MI-SYN-10",
+          "name": "Synthetic County 10",
+          "segment": "urban",
+          "eligible": 226819,
+          "weight": 0.10103116202829349,
+          "prior": 61.6871,
+          "current": 63.0352,
+          "change": 1.3481000000000023,
+          "contribution": 0.13620010953034267,
+          "ballot_change": 3057.7469390000056
+        },
+        {
+          "id": "MI-SYN-11",
+          "name": "Synthetic County 11",
+          "segment": "suburban",
+          "eligible": 247808,
+          "weight": 0.11038021594270035,
+          "prior": 71.5791,
+          "current": 72.1761,
+          "change": 0.5970000000000084,
+          "contribution": 0.06589698891779304,
+          "ballot_change": 1479.4137600000208
+        },
+        {
+          "id": "MI-SYN-12",
+          "name": "Synthetic County 12",
+          "segment": "rural",
+          "eligible": 226402,
+          "weight": 0.10084541923529203,
+          "prior": 66.7919,
+          "current": 67.8313,
+          "change": 1.0394000000000005,
+          "contribution": 0.10481872875316259,
+          "ballot_change": 2353.2223880000015
+        },
+        {
+          "id": "MI-SYN-13",
+          "name": "Synthetic County 13",
+          "segment": "urban",
+          "eligible": 187200,
+          "weight": 0.08338381498770624,
+          "prior": 57.3366,
+          "current": 58.4833,
+          "change": 1.1467000000000027,
+          "contribution": 0.09561622064640297,
+          "ballot_change": 2146.622400000005
+        },
+        {
+          "id": "MI-SYN-14",
+          "name": "Synthetic County 14",
+          "segment": "suburban",
+          "eligible": 210050,
+          "weight": 0.09356180736200691,
+          "prior": 68.4366,
+          "current": 67.0416,
+          "change": -1.394999999999996,
+          "contribution": -0.13051872126999928,
+          "ballot_change": -2930.197499999992
+        },
+        {
+          "id": "MI-SYN-15",
+          "name": "Synthetic County 15",
+          "segment": "rural",
+          "eligible": 140175,
+          "weight": 0.062437640309304064,
+          "prior": 61.691,
+          "current": 60.5765,
+          "change": -1.1144999999999996,
+          "contribution": -0.06958675012471935,
+          "ballot_change": -1562.2503749999994
+        },
+        {
+          "id": "MI-SYN-16",
+          "name": "Synthetic County 16",
+          "segment": "urban",
+          "eligible": 95524,
+          "weight": 0.0425489078145601,
+          "prior": 72.2435,
+          "current": 71.6148,
+          "change": -0.6286999999999949,
+          "contribution": -0.026750498343013716,
+          "ballot_change": -600.5593879999951
+        }
+      ],
+      "segments": [
+        {
+          "key": "urban",
+          "counties": 6,
+          "contribution": 0.34661650380394066
+        },
+        {
+          "key": "suburban",
+          "counties": 5,
+          "contribution": -0.20419984628336146
+        },
+        {
+          "key": "rural",
+          "counties": 5,
+          "contribution": 0.2311084417649575
+        },
+        {
+          "key": "unknown",
+          "counties": 0,
+          "contribution": 0
+        }
+      ]
+    }
+  }
+}

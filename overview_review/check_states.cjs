@@ -1,0 +1,35 @@
+// Controller tests with a minimal DOM, not a rendered-browser or screen-reader test.
+const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict');
+const elements=new Map(),focuses=[];
+const document={activeElement:null,getElementById(id){if(!elements.has(id))elements.set(id,{id,hidden:id!=='loading',disabled:true,textContent:'',value:'',attrs:{},children:[],addEventListener(){},setAttribute(k,v){this.attrs[k]=v},replaceChildren(){this.children=[]},focus(){document.activeElement=this;focuses.push(id)},querySelector(selector){return document.getElementById(id+':'+selector)}});return elements.get(id)}};
+const ctx=vm.createContext({document,URL,URLSearchParams,location:{href:'https://test.example/?period=2028-10-01',search:'?period=2028-10-01'},history:{replaceState(){}},fetch:async()=>{throw Error('injected offline')}});
+const source=fs.readFileSync('senate_app/map.js','utf8').replace("$('retry').addEventListener('click',load);load();","$('retry').addEventListener('click',load);");
+vm.runInContext(source,ctx);
+const run=s=>vm.runInContext(s,ctx),el=id=>document.getElementById(id),checks=[];
+(async()=>{
+ run('const actualRender=render;render=()=>{}');
+ let pending=[];ctx.fetch=url=>new Promise(resolve=>pending.push({url,resolve}));
+ let loading=run('load()');
+ assert.equal(el('loading').hidden,false);assert.equal(el('content').attrs['aria-busy'],'true');
+ for(const id of ['state','period','settlement','reset','retry'])assert.equal(el(id).disabled,true);
+ assert.equal(el('selected-period').textContent,'Loading approved snapshots…');assert.equal(el('content').hidden,true);
+ checks.push('Pending requests: loading visible, content busy, controls disabled, no displayed content or placeholder date');
+ const data=JSON.parse(fs.readFileSync('senate_app/map-data.json')),shapes=JSON.parse(fs.readFileSync('senate_app/map-shapes.json'));
+ pending.forEach(p=>p.resolve({ok:true,json:async()=>p.url==='map-data.json'?data:shapes}));await loading;
+ assert.equal(el('loading').hidden,true);assert.equal(el('content').attrs['aria-busy'],'false');assert.equal(el('period').disabled,false);
+ checks.push('Successful load clears busy status and enables filters');
+ ctx.fetch=async()=>{throw Error('injected offline')};await run('load()');
+ assert.equal(el('error').hidden,false);assert.equal(el('content').hidden,true);assert.equal(el('loading').hidden,true);assert.equal(el('active-summary').hidden,true);assert.equal(el('selected-period').textContent,'Data unavailable');assert.equal(el('retry').disabled,false);assert.equal(el('period').disabled,true);
+ checks.push('Injected request failure: error visible, stale content/summary hidden, retry enabled, filters disabled');
+ document.activeElement=el('retry');ctx.fetch=async url=>({ok:true,json:async()=>url==='map-data.json'?data:shapes});await run('load()');
+ assert.equal(el('error').hidden,true);assert.equal(el('period').disabled,false);assert.equal(document.activeElement.id,'period');
+ checks.push('Retry after injected failure loads successfully and focuses date control');
+ run("render=actualRender;period='2028-11-01';render()");
+ assert.equal(el('comparison-period').textContent,'Selected snapshot unavailable');assert.equal(el('content').hidden,true);assert.equal(el('empty-state').hidden,false);assert.match(el('scope').textContent,/No data for selected snapshot/);
+ checks.push('Unsupported period: truthful header and empty state; no KPI/chart content');
+ run("render=()=>{};choose('MI','shortcut')");assert.match(document.activeElement.id,/state-shortcuts:button\[data-select="MI"\]/);
+ run("choose('NV','shape')");assert.match(document.activeElement.id,/state-map:path\[data-state="NV"\]/);
+ checks.push('Rebuilt shortcut and shape selection explicitly restore focus to selected control');
+ const out={ui_revision:'1.1.1',semantic_contract:'1.1.0',kind:'Node VM controller tests with minimal DOM; not browser rendering',run_at:new Date().toISOString(),passed:checks};
+ fs.writeFileSync('overview_review/controller-results.json',JSON.stringify(out,null,2));console.log(JSON.stringify(out,null,2));
+})().catch(e=>{console.error(e);process.exitCode=1});

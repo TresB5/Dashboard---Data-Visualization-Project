@@ -1,0 +1,29 @@
+{
+  "loading": {
+    "visible": true,
+    "localResetDisabled": false,
+    "periodControl": "2028-10-01",
+    "requestedPeriod": "2028-09-01",
+    "localResetClick": "Cannot read properties of undefined (reading 'states')"
+  },
+  "error": {
+    "visible": true,
+    "retryEnabled": true,
+    "periodControl": "2028-09-01",
+    "stateControl": "MI",
+    "query": "?period=2028-09-01&psort=a_delta&tsort=magnitude&state=MI&returnView=turnout"
+  },
+  "retryLoading": {
+    "visible": true,
+    "errorHidden": true
+  },
+  "recovered": {
+    "errorHidden": true,
+    "loadingHidden": true,
+    "period": "2028-09-01",
+    "state": "MI",
+    "kpis": true,
+    "focus": "period",
+    "fetchCount": 2
+  }
+}

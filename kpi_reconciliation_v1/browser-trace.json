@@ -1,0 +1,101 @@
+[
+  {
+    "step": "1 Overview baseline",
+    "focus": "",
+    "ids": [],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Active filters: October 1, 2028 · Michigan · All settlement types · vs September 1, 2028",
+    "settlement": "",
+    "state": "MI",
+    "subset": [],
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=undecided&tsort=change&state=MI"
+  },
+  {
+    "step": "2 Preferences Suburban diagnostic",
+    "diagnosticRow": "Suburban →\n5 current / 5 prior counties\n\t261,794\t69,356\t577,551\nPrior 582,135\n\t38.7%\t842,887",
+    "focus": "",
+    "ids": [],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Global filters: Michigan · Oct 1, 2028 · All settlement types · vs Sep 1, 2028",
+    "settlement": "",
+    "sort": "undecided",
+    "state": "MI",
+    "subset": [
+      "45.3%\n+0.45 pp\nPrior 44.9%",
+      "12.0%\n-1.73 pp\nPrior 13.7%"
+    ],
+    "url": "https://dashboard-semantic-model.vercel.app/preferences.html?period=2028-10-01&psort=undecided&tsort=change&state=MI"
+  },
+  {
+    "step": "3 All matching detail rows",
+    "count": "Showing 1–5 of 5 local matches · 5 counties before search · 16 global counties",
+    "detailSummary": "Matching records A support: 45.33% = 261,793.634963 / 577,550.853243 × 100. Undecided: 12.01%; turnout: 68.52%. Summaries use all 5 matches, not just this page. A-eligible counties: 5; excluded: 0.",
+    "focus": "show-b",
+    "ids": [
+      "MI-SYN-02",
+      "MI-SYN-05",
+      "MI-SYN-08",
+      "MI-SYN-11",
+      "MI-SYN-14"
+    ],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Global filters: Michigan · Oct 1, 2028 · All settlement types · vs Sep 1, 2028",
+    "settlement": "",
+    "sort": "undecided",
+    "state": "MI",
+    "subset": [],
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=preferences&county=MI-SYN-02&dsort=county%3Aasc"
+  },
+  {
+    "step": "4 Return to same diagnostic",
+    "diagnosticRow": "Suburban →\n5 current / 5 prior counties\n\t261,794\t69,356\t577,551\nPrior 582,135\n\t38.7%\t842,887",
+    "focus": "segment-suburban",
+    "ids": [],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Global filters: Michigan · Oct 1, 2028 · All settlement types · vs Sep 1, 2028",
+    "settlement": "",
+    "sort": "undecided",
+    "state": "MI",
+    "subset": [
+      "45.3%\n+0.45 pp\nPrior 44.9%",
+      "12.0%\n-1.73 pp\nPrior 13.7%"
+    ],
+    "url": "https://dashboard-semantic-model.vercel.app/preferences.html?period=2028-10-01&psort=undecided&tsort=change&state=MI#segment-suburban"
+  },
+  {
+    "step": "5 Return to original overview",
+    "focus": "",
+    "ids": [],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Active filters: October 1, 2028 · Michigan · All settlement types · vs September 1, 2028",
+    "settlement": "",
+    "state": "MI",
+    "subset": [],
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=undecided&tsort=change&state=MI"
+  }
+]

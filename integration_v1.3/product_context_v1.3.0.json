@@ -1,0 +1,51 @@
+{
+  "product_version": "1.3.0",
+  "semantic_contract": "1.1.0",
+  "status": "implemented; desktop routes verified; rendered narrow check pending",
+  "base_contract": "dashboard_contract_v1/contract_v1.1.0.json",
+  "product_url": "https://dashboard-semantic-model.vercel.app/",
+  "deployment_id": "dpl_4R6fC9mm6PSQ1Z8Jq8XvQkamhU1w",
+  "data": "Fully synthetic approved exports. No new source refresh or database query in this integration task.",
+  "freshness": "2026-12-14T01:54:11.860651+00:00",
+  "grain": "One synthetic county per polling snapshot; 128 exported county/snapshot records; fixed October qualifying cohort MI,NV,PA,WI in both September and October.",
+  "global_filters": [
+    "period",
+    "state",
+    "settlement"
+  ],
+  "global_reset": "Overview; 2028-10-01; all four cohort states; all settlement types; default local rankings.",
+  "local_filters": {
+    "preferences": "psort: a_delta|undecided|name; selected settlement inspect on records",
+    "turnout": "tsort: magnitude|change|name; inspect settlement; selected county on records"
+  },
+  "routing": "Shared product-context.js serializes global filters and namespaced local rankings for every product route. County detail returnView preserves origin, local inspection, ranking and focus anchor. Global changes clear stale local county/inspection; local reset retains globals. Unknown settlement stays explicit and empty across routes.",
+  "kpis": {
+    "weight": "w=eligible_voters*expected_turnout_pct/100",
+    "candidate_a_support": "100*sum(w*support_a_pct/100)/sum(w)",
+    "undecided_share": "100*sum(w*undecided_pct/100)/sum(w)",
+    "expected_turnout": "100*sum(w)/sum(eligible_voters)",
+    "aggregation": "Recompute rates from eligible numerator and denominator; never sum percentages or average rates unweighted. Required missing inputs exclude row from both components; zero denominator and no records are N/A.",
+    "time": "October 1 vs September 1 snapshots, same filters and fixed cohort; September has no earlier comparison. Snapshots are not partial monthly totals."
+  },
+  "extension_turnout_contribution": {
+    "unit": "percentage points",
+    "grain": "county over paired snapshots; aggregate to settlement",
+    "formula": "eligible_county/global_eligible * (current_county_turnout_pct - prior_county_turnout_pct)",
+    "eligibility": "Unique, identical county panel and unchanged eligible electorate across snapshots; finite inputs and positive denominator. Otherwise suppress decomposition with explanation.",
+    "local_selection": "Filters visible counties only; retains original global denominator and contribution weights.",
+    "limits": "Accounting decomposition only; synthetic data cannot establish causation, actual voter behavior, uncertainty, election outcomes or a forecast."
+  },
+  "validation": {
+    "desktop_filter_kpi_observations": 18,
+    "focus_restoration": true,
+    "turnout_scopes": 20,
+    "max_reconciliation_difference_pp": 2.6367796834847468e-14,
+    "narrow": {
+      "target_css_width": 390,
+      "observed_css_width": 1363,
+      "rendered_check": "not run; no browser viewport capability",
+      "browserCapabilities": []
+    }
+  },
+  "later_prompt_context": "Read this context and base contract before later changes. Preserve formulas, cohort, denominator scope, explicit unknowns and no-prior behavior. Keep validation/reasoning in handoff artifacts and chat, not new product UI."
+}

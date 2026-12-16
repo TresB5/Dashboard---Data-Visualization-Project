@@ -1,0 +1,90 @@
+{
+  "reconciliation_suite": [
+    {
+      "kpi": "candidate_a_support",
+      "cases": 42,
+      "failures": 0,
+      "max_numerator_delta": "0.0000000000000000",
+      "max_denominator_delta": "0.000000000000",
+      "max_value_delta": "0.0000000000000000"
+    },
+    {
+      "kpi": "expected_turnout",
+      "cases": 42,
+      "failures": 0,
+      "max_numerator_delta": "0.000000000000",
+      "max_denominator_delta": "0",
+      "max_value_delta": "0.0000000000000000"
+    },
+    {
+      "kpi": "polling_margin",
+      "cases": 42,
+      "failures": 0,
+      "max_numerator_delta": "0.0000000000000000",
+      "max_denominator_delta": "0.000000000000",
+      "max_value_delta": "0.0000000000000000"
+    },
+    {
+      "kpi": "scenario_margin",
+      "cases": 210,
+      "failures": 0,
+      "max_numerator_delta": "0.000000",
+      "max_denominator_delta": "0.000000",
+      "max_value_delta": "0.0000000000000000"
+    },
+    {
+      "kpi": "undecided_share",
+      "cases": 42,
+      "failures": 0,
+      "max_numerator_delta": "0.0000000000000000",
+      "max_denominator_delta": "0.000000000000",
+      "max_value_delta": "0.0000000000000000"
+    }
+  ],
+  "zero_denominator_test": [
+    {
+      "kpi": "candidate_a_support",
+      "numerator": "0.000000000000000000000000",
+      "denominator": "0.00000000000000000000",
+      "value": null,
+      "unit": "%",
+      "source_records": 5,
+      "excluded_missing_records": 0
+    },
+    {
+      "kpi": "undecided_share",
+      "numerator": "0.000000000000000000000000",
+      "denominator": "0.00000000000000000000",
+      "value": null,
+      "unit": "%",
+      "source_records": 5,
+      "excluded_missing_records": 0
+    },
+    {
+      "kpi": "expected_turnout",
+      "numerator": "0.00000000000000000000",
+      "denominator": "479368",
+      "value": "0.000000000000000000000000",
+      "unit": "%",
+      "source_records": 5,
+      "excluded_missing_records": 0
+    },
+    {
+      "kpi": "polling_margin",
+      "numerator": "0.000000000000000000000000",
+      "denominator": "0.00000000000000000000",
+      "value": null,
+      "unit": "pp",
+      "source_records": 5,
+      "excluded_missing_records": 0
+    }
+  ],
+  "source_fingerprints": {
+    "states": "07aff528c330e480d1e63f140c058b85",
+    "polling": "68d2a9cd14f755d3bd237b0138f1be42",
+    "counties": "ba6adf75dfcc74bd76ce21fec2819b57",
+    "scenarios": "8867f71d8b88b9bc3cb6f90304267e59",
+    "simulations": "f37f2780e69ed81b2b34c8448ae4b42c"
+  },
+  "security_advisor_findings": 0
+}

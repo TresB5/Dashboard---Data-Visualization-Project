@@ -1,0 +1,19 @@
+digraph Model {
+ graph [rankdir=TB, bgcolor="transparent", pad="0.25", nodesep="0.65", ranksep="0.7", splines=polyline];
+ node [shape=plain, fontname="DejaVu Sans", fontsize=13];
+ edge [fontname="DejaVu Sans", fontsize=11, color="#53718b", fontcolor="#284862", arrowsize=0.8];
+ states [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="11" COLOR="#b8cbd9" BGCOLOR="#ffffff"><TR><TD BGCOLOR="#e7f1f8"><B>DIMENSION · senate_states</B></TD></TR><TR><TD ALIGN="LEFT">Grain: one state label · 7 rows<BR ALIGN="LEFT"/>PK: state_id<BR ALIGN="LEFT"/>Attribute: state_name</TD></TR></TABLE>>];
+ county [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="11" COLOR="#b8cbd9" BGCOLOR="#ffffff"><TR><TD BGCOLOR="#e7f1f8"><B>DIMENSION · senate_counties</B></TD></TR><TR><TD ALIGN="LEFT">Grain: one fictional county · 112 rows<BR ALIGN="LEFT"/>PK: county_id<BR ALIGN="LEFT"/>FK: state_id → senate_states<BR ALIGN="LEFT"/>Segments: state, settlement_type<BR ALIGN="LEFT"/>Attribute: eligible_voters (E)</TD></TR></TABLE>>];
+ dates [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="11" COLOR="#b8cbd9" BGCOLOR="#ffffff"><TR><TD BGCOLOR="#e7f1f8"><B>DIMENSION · senate_v1_dim_date</B></TD></TR><TR><TD ALIGN="LEFT">Grain: one snapshot date · 2 rows<BR ALIGN="LEFT"/>Logical PK: snapshot_date<BR ALIGN="LEFT"/>2028-09-01 / 2028-10-01<BR ALIGN="LEFT"/>SQL view: distinct union of fact dates</TD></TR></TABLE>>];
+ scenarios [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="11" COLOR="#b8cbd9" BGCOLOR="#ffffff"><TR><TD BGCOLOR="#e7f1f8"><B>DIMENSION · senate_scenarios</B></TD></TR><TR><TD ALIGN="LEFT">Grain: one scenario · 5 rows<BR ALIGN="LEFT"/>PK: scenario_id<BR ALIGN="LEFT"/>turnout_delta_pp<BR ALIGN="LEFT"/>undecided_to_a_share</TD></TR></TABLE>>];
+ polls [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="12" COLOR="#409b8d" BGCOLOR="#ffffff"><TR><TD BGCOLOR="#dff4ed"><B>FACT · senate_polling_snapshots</B></TD></TR><TR><TD ALIGN="LEFT">Grain: one county × date · 224 rows<BR ALIGN="LEFT"/>PK: (county_id, snapshot_date)<BR ALIGN="LEFT"/>Physical FK: county_id → counties<BR ALIGN="LEFT"/>Logical date key: snapshot_date<BR ALIGN="LEFT"/>Measures: support A/B %, undecided %,<BR ALIGN="LEFT"/>turnout %, sample_size, design_effect</TD></TR></TABLE>>];
+ sim [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="12" COLOR="#409b8d" BGCOLOR="#ffffff"><TR><TD BGCOLOR="#dff4ed"><B>FACT · senate_simulation_results</B></TD></TR><TR><TD ALIGN="LEFT">Grain: county × date × scenario · 1,120 rows<BR ALIGN="LEFT"/>PK: (county_id, snapshot_date, scenario_id)<BR ALIGN="LEFT"/>Physical FK: scenario_id → scenarios<BR ALIGN="LEFT"/>Logical keys: county_id, snapshot_date<BR ALIGN="LEFT"/>Measures: expected_ballots, votes_a, votes_b</TD></TR></TABLE>>];
+ {rank=same; dates;county;scenarios;}
+ {rank=same;polls;sim;}
+ states -> county [label="1 → N · state_id"];
+ county -> polls [label="1 → N · county_id"];
+ county -> sim [label="1 → N · county_id",style=dashed];
+ dates -> polls [label="1 → N · snapshot_date",style=dashed];
+ dates -> sim [label="1 → N · snapshot_date",style=dashed];
+ scenarios -> sim [label="1 → N · scenario_id"];
+}

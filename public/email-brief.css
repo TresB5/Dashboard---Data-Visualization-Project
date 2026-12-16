@@ -1,0 +1,29 @@
+.email-brief{border:1px solid #d2dbe7;border-top:3px solid #142e50;background:#fff;padding:22px 24px;margin:24px 0}
+.email-brief .brief-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.email-brief .eyebrow{color:#9b3340}
+.email-brief h2{font-family:Georgia,serif;font-size:23px;font-weight:400;margin:6px 0 6px}
+.email-brief p{margin:0 0 10px;color:#33465e;font-size:13px}
+.email-brief label{display:block;font-size:11px;font-weight:600;letter-spacing:.02em;color:#142e50;margin:12px 0 5px}
+.email-brief input:not([type=checkbox]),.email-brief textarea{width:100%;box-sizing:border-box;border:1px solid #b9c6d8;padding:9px 10px;font:13px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;color:#142033;background:#fbfcfe}
+.email-brief textarea{resize:vertical;min-height:260px}
+.email-brief input:focus,.email-brief textarea:focus{outline:2px solid #205bb5;outline-offset:1px}
+.email-brief button{border:1px solid #142e50;background:#fff;color:#142e50;padding:8px 14px;font-weight:600;cursor:pointer;white-space:nowrap}
+.email-brief #brief-send{background:#142e50;color:#fff}
+.email-brief button:disabled{opacity:.45;cursor:not-allowed}
+.email-brief .brief-meta{display:flex;gap:22px;flex-wrap:wrap;font-size:12px;color:#50647c;margin-top:6px}
+.email-brief .brief-meta b{color:#142e50;font-weight:600}
+.email-brief .brief-rule{font-size:11px;color:#50647c;margin-top:8px}
+.email-brief .brief-actions{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:12px;flex-wrap:wrap}
+.email-brief .brief-check{display:flex;align-items:center;gap:8px;margin:0;font-weight:400;color:#33465e;font-size:12px}
+.email-brief .brief-stale{background:#fff7e6;border:1px solid #e9c46a;padding:8px 10px}
+.email-brief .brief-status{margin-top:10px;font-size:12px;min-height:1em}
+.email-brief .brief-status[data-kind=ok]{color:#1d6b3a}
+.email-brief .brief-status[data-kind=warn]{color:#8a5a00}
+.email-brief .brief-status[data-kind=error]{color:#9b3340}
+@media (max-width:700px){.email-brief .brief-head{flex-direction:column}}
+.topnav a.email-brief-link{color:#142e50;font-weight:600}
+.red-blue .topnav a.email-brief-link{color:#fff}
+.topnav a.email-brief-link::before{content:"\2709";margin-right:5px;font-weight:400}
+.topnav a.email-brief-link:hover,.topnav a.email-brief-link:focus-visible{border-bottom:3px solid #eb6970}
+.email-brief{scroll-margin-top:16px}
+.email-brief .brief-status:focus{outline:none}

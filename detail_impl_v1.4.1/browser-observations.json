@@ -1,0 +1,634 @@
+[
+  {
+    "step": "1 Preferences entry",
+    "count": "Showing 1–5 of 5 local matches · 5 counties before search · 16 global counties",
+    "focus": "",
+    "ids": [
+      "MI-SYN-11",
+      "MI-SYN-05",
+      "MI-SYN-02",
+      "MI-SYN-14",
+      "MI-SYN-08"
+    ],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "overflow": false,
+    "panel": "County entitySelect a county name to inspect its stable ID, original snapshots and KPI components.",
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records A support: 45.33% = 261,793.634963 / 577,550.853243 × 100. Undecided: 12.01%; turnout: 68.52%. Summaries use all 5 matches, not just this page. A-eligible counties: 5; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=preferences"
+  },
+  {
+    "step": "2 A ascending sort and selected entity",
+    "count": "Showing 1–5 of 5 local matches · 5 counties before search · 16 global counties",
+    "focus": "entity-heading",
+    "ids": [
+      "MI-SYN-05",
+      "MI-SYN-14",
+      "MI-SYN-08",
+      "MI-SYN-02",
+      "MI-SYN-11"
+    ],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "overflow": false,
+    "panel": "Selected entitySynthetic County 02×MI-SYN-02Michigan · Suburban · Fully synthetic countyCopy county IDA: eligible · U: eligible · Turnout: eligiblePreference calculation componentsCurrent source keyMI-SYN-02|2028-10-01Prior source keyMI-SYN-02|2028-09-01Eligible voters E45,823Turnout: prior → current73.73% → 73.31%County turnout change-0.428100 ppExpected ballots w33,590.870911Expected ballots: prior33,787.039174A support: prior → current46.63% → 47.20%B support: prior → current37.88% → 39.09%Undecided: prior → current15.49% → 13.71%A numerator15,854.555161A denominator33,590.870911Undecided numerator4,604.502221Undecided denominator33,590.870911Sample n: prior → current653 → 1,178Design effect: prior → current1.20 → 1.20Calculation and provenancew = E × turnout / 100. A numerator = w × A% / 100; undecided numerator = w × U% / 100. Turnout contribution = E / global E × county turnout change in pp. Current/prior county panel and electorate match.Sample n is context, not an electorate weight. Missing required inputs exclude the county from both components of that KPI. These snapshots do not track individual voters or establish causes.Approved synthetic export 2026-12-14T01:54:11.860651+00:00 · Semantic contract 1.1.0. County IDs are fictional, not FIPS.",
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records A support: 45.33% = 261,793.634963 / 577,550.853243 × 100. Undecided: 12.01%; turnout: 68.52%. Summaries use all 5 matches, not just this page. A-eligible counties: 5; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=preferences&county=MI-SYN-02&dsort=a%3Aasc"
+  },
+  {
+    "step": "3 Case-insensitive ID search",
+    "count": "Showing 1–1 of 1 local matches · 5 counties before search · 16 global counties",
+    "focus": "record-search",
+    "ids": [
+      "MI-SYN-02"
+    ],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "overflow": false,
+    "panel": "Selected entitySynthetic County 02×MI-SYN-02Michigan · Suburban · Fully synthetic countyCopy county IDA: eligible · U: eligible · Turnout: eligiblePreference calculation componentsCurrent source keyMI-SYN-02|2028-10-01Prior source keyMI-SYN-02|2028-09-01Eligible voters E45,823Turnout: prior → current73.73% → 73.31%County turnout change-0.428100 ppExpected ballots w33,590.870911Expected ballots: prior33,787.039174A support: prior → current46.63% → 47.20%B support: prior → current37.88% → 39.09%Undecided: prior → current15.49% → 13.71%A numerator15,854.555161A denominator33,590.870911Undecided numerator4,604.502221Undecided denominator33,590.870911Sample n: prior → current653 → 1,178Design effect: prior → current1.20 → 1.20Calculation and provenancew = E × turnout / 100. A numerator = w × A% / 100; undecided numerator = w × U% / 100. Turnout contribution = E / global E × county turnout change in pp. Current/prior county panel and electorate match.Sample n is context, not an electorate weight. Missing required inputs exclude the county from both components of that KPI. These snapshots do not track individual voters or establish causes.Approved synthetic export 2026-12-14T01:54:11.860651+00:00 · Semantic contract 1.1.0. County IDs are fictional, not FIPS.",
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records A support: 47.20% = 15,854.555161 / 33,590.870911 × 100. Undecided: 13.71%; turnout: 73.31%. Summaries use all 1 matches, not just this page. A-eligible counties: 1; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=preferences&county=MI-SYN-02&dquery=mi-syn-02&dsort=a%3Aasc"
+  },
+  {
+    "step": "4 No-match search",
+    "count": "Showing 0–0 of 0 local matches · 5 counties before search · 16 global counties",
+    "focus": "record-search",
+    "ids": [],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "overflow": false,
+    "panel": "Record unavailableCounty “MI-SYN-02” is outside this selection. The global/local filters have not been widened.Dismiss selection",
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records A support: N/A = N/A / N/A × 100. Undecided: N/A; turnout: N/A. Summaries use all 0 matches, not just this page. A-eligible counties: 0; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=preferences&county=MI-SYN-02&dquery=NO-MATCH&dsort=a%3Aasc"
+  },
+  {
+    "step": "5 Search cleared and optional column",
+    "count": "Showing 1–5 of 5 local matches · 5 counties before search · 16 global counties",
+    "focus": "show-b",
+    "ids": [
+      "MI-SYN-05",
+      "MI-SYN-14",
+      "MI-SYN-08",
+      "MI-SYN-02",
+      "MI-SYN-11"
+    ],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "overflow": false,
+    "panel": "Selected entitySynthetic County 02×MI-SYN-02Michigan · Suburban · Fully synthetic countyCopy county IDA: eligible · U: eligible · Turnout: eligiblePreference calculation componentsCurrent source keyMI-SYN-02|2028-10-01Prior source keyMI-SYN-02|2028-09-01Eligible voters E45,823Turnout: prior → current73.73% → 73.31%County turnout change-0.428100 ppExpected ballots w33,590.870911Expected ballots: prior33,787.039174A support: prior → current46.63% → 47.20%B support: prior → current37.88% → 39.09%Undecided: prior → current15.49% → 13.71%A numerator15,854.555161A denominator33,590.870911Undecided numerator4,604.502221Undecided denominator33,590.870911Sample n: prior → current653 → 1,178Design effect: prior → current1.20 → 1.20Calculation and provenancew = E × turnout / 100. A numerator = w × A% / 100; undecided numerator = w × U% / 100. Turnout contribution = E / global E × county turnout change in pp. Current/prior county panel and electorate match.Sample n is context, not an electorate weight. Missing required inputs exclude the county from both components of that KPI. These snapshots do not track individual voters or establish causes.Approved synthetic export 2026-12-14T01:54:11.860651+00:00 · Semantic contract 1.1.0. County IDs are fictional, not FIPS.",
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records A support: 45.33% = 261,793.634963 / 577,550.853243 × 100. Undecided: 12.01%; turnout: 68.52%. Summaries use all 5 matches, not just this page. A-eligible counties: 5; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=preferences&county=MI-SYN-02&dsort=a%3Aasc&dshowb=1"
+  },
+  {
+    "step": "6 Preferences Back",
+    "focus": "segment-suburban",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "sort": "undecided",
+    "url": "https://dashboard-semantic-model.vercel.app/preferences.html?period=2028-10-01&psort=undecided&tsort=change&state=MI#segment-suburban"
+  },
+  {
+    "step": "7 Re-entry restores detail sort and selected county",
+    "count": "Showing 1–5 of 5 local matches · 5 counties before search · 16 global counties",
+    "focus": "",
+    "ids": [
+      "MI-SYN-05",
+      "MI-SYN-14",
+      "MI-SYN-08",
+      "MI-SYN-02",
+      "MI-SYN-11"
+    ],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "overflow": false,
+    "panel": "Selected entitySynthetic County 02×MI-SYN-02Michigan · Suburban · Fully synthetic countyCopy county IDA: eligible · U: eligible · Turnout: eligiblePreference calculation componentsCurrent source keyMI-SYN-02|2028-10-01Prior source keyMI-SYN-02|2028-09-01Eligible voters E45,823Turnout: prior → current73.73% → 73.31%County turnout change-0.428100 ppExpected ballots w33,590.870911Expected ballots: prior33,787.039174A support: prior → current46.63% → 47.20%B support: prior → current37.88% → 39.09%Undecided: prior → current15.49% → 13.71%A numerator15,854.555161A denominator33,590.870911Undecided numerator4,604.502221Undecided denominator33,590.870911Sample n: prior → current653 → 1,178Design effect: prior → current1.20 → 1.20Calculation and provenancew = E × turnout / 100. A numerator = w × A% / 100; undecided numerator = w × U% / 100. Turnout contribution = E / global E × county turnout change in pp. Current/prior county panel and electorate match.Sample n is context, not an electorate weight. Missing required inputs exclude the county from both components of that KPI. These snapshots do not track individual voters or establish causes.Approved synthetic export 2026-12-14T01:54:11.860651+00:00 · Semantic contract 1.1.0. County IDs are fictional, not FIPS.",
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records A support: 45.33% = 261,793.634963 / 577,550.853243 × 100. Undecided: 12.01%; turnout: 68.52%. Summaries use all 5 matches, not just this page. A-eligible counties: 5; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=preferences&county=MI-SYN-02&dsort=a%3Aasc&dshowb=1"
+  },
+  {
+    "step": "8 Fixed rapid navigation; Turnout entry selected MI-SYN-02",
+    "count": "Showing 1–5 of 5 local matches · 5 counties before search · 16 global counties",
+    "focus": "",
+    "ids": [
+      "MI-SYN-11",
+      "MI-SYN-05",
+      "MI-SYN-02",
+      "MI-SYN-08",
+      "MI-SYN-14"
+    ],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "overflow": false,
+    "panel": "Selected entitySynthetic County 02×MI-SYN-02Michigan · Suburban · Fully synthetic countyCopy county IDA: eligible · U: eligible · Turnout: eligibleContribution to global turnout changeCurrent source keyMI-SYN-02|2028-10-01Prior source keyMI-SYN-02|2028-09-01Eligible voters E45,823Turnout: prior → current73.73% → 73.31%County turnout change-0.428100 ppExpected ballots w33,590.870911Expected ballots: prior33,787.039174Global eligible denominator2,245,040Global electorate share2.04%Contribution to global change-0.008738 ppExpected ballot change-196.168263A support: prior → current46.63% → 47.20%B support: prior → current37.88% → 39.09%Undecided: prior → current15.49% → 13.71%A numerator15,854.555161A denominator33,590.870911Undecided numerator4,604.502221Undecided denominator33,590.870911Sample n: prior → current653 → 1,178Design effect: prior → current1.20 → 1.20Calculation and provenancew = E × turnout / 100. A numerator = w × A% / 100; undecided numerator = w × U% / 100. Turnout contribution = E / global E × county turnout change in pp. Current/prior county panel and electorate match.Sample n is context, not an electorate weight. Missing required inputs exclude the county from both components of that KPI. These snapshots do not track individual voters or establish causes.Approved synthetic export 2026-12-14T01:54:11.860651+00:00 · Semantic contract 1.1.0. County IDs are fictional, not FIPS.",
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records contribution: -0.204200 pp · Global eligible denominator: 2,245,040. Local selection never changes these contribution weights.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=turnout&county=MI-SYN-02"
+  },
+  {
+    "step": "9 Turnout name search retains global denominator",
+    "count": "Showing 1–1 of 1 local matches · 5 counties before search · 16 global counties",
+    "focus": "record-search",
+    "ids": [
+      "MI-SYN-02"
+    ],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "overflow": false,
+    "panel": "Selected entitySynthetic County 02×MI-SYN-02Michigan · Suburban · Fully synthetic countyCopy county IDA: eligible · U: eligible · Turnout: eligibleContribution to global turnout changeCurrent source keyMI-SYN-02|2028-10-01Prior source keyMI-SYN-02|2028-09-01Eligible voters E45,823Turnout: prior → current73.73% → 73.31%County turnout change-0.428100 ppExpected ballots w33,590.870911Expected ballots: prior33,787.039174Global eligible denominator2,245,040Global electorate share2.04%Contribution to global change-0.008738 ppExpected ballot change-196.168263A support: prior → current46.63% → 47.20%B support: prior → current37.88% → 39.09%Undecided: prior → current15.49% → 13.71%A numerator15,854.555161A denominator33,590.870911Undecided numerator4,604.502221Undecided denominator33,590.870911Sample n: prior → current653 → 1,178Design effect: prior → current1.20 → 1.20Calculation and provenancew = E × turnout / 100. A numerator = w × A% / 100; undecided numerator = w × U% / 100. Turnout contribution = E / global E × county turnout change in pp. Current/prior county panel and electorate match.Sample n is context, not an electorate weight. Missing required inputs exclude the county from both components of that KPI. These snapshots do not track individual voters or establish causes.Approved synthetic export 2026-12-14T01:54:11.860651+00:00 · Semantic contract 1.1.0. County IDs are fictional, not FIPS.",
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records contribution: -0.008738 pp · Global eligible denominator: 2,245,040. Local selection never changes these contribution weights.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=turnout&county=MI-SYN-02&dquery=Synthetic+County+02"
+  },
+  {
+    "step": "10 Keyboard entity selection and close focus",
+    "count": "Showing 1–5 of 5 local matches · 5 counties before search · 16 global counties",
+    "focus": "entity-heading",
+    "ids": [
+      "MI-SYN-11",
+      "MI-SYN-05",
+      "MI-SYN-02",
+      "MI-SYN-08",
+      "MI-SYN-14"
+    ],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "overflow": false,
+    "panel": "Selected entitySynthetic County 02×MI-SYN-02Michigan · Suburban · Fully synthetic countyCopy county IDA: eligible · U: eligible · Turnout: eligibleContribution to global turnout changeCurrent source keyMI-SYN-02|2028-10-01Prior source keyMI-SYN-02|2028-09-01Eligible voters E45,823Turnout: prior → current73.73% → 73.31%County turnout change-0.428100 ppExpected ballots w33,590.870911Expected ballots: prior33,787.039174Global eligible denominator2,245,040Global electorate share2.04%Contribution to global change-0.008738 ppExpected ballot change-196.168263A support: prior → current46.63% → 47.20%B support: prior → current37.88% → 39.09%Undecided: prior → current15.49% → 13.71%A numerator15,854.555161A denominator33,590.870911Undecided numerator4,604.502221Undecided denominator33,590.870911Sample n: prior → current653 → 1,178Design effect: prior → current1.20 → 1.20Calculation and provenancew = E × turnout / 100. A numerator = w × A% / 100; undecided numerator = w × U% / 100. Turnout contribution = E / global E × county turnout change in pp. Current/prior county panel and electorate match.Sample n is context, not an electorate weight. Missing required inputs exclude the county from both components of that KPI. These snapshots do not track individual voters or establish causes.Approved synthetic export 2026-12-14T01:54:11.860651+00:00 · Semantic contract 1.1.0. County IDs are fictional, not FIPS.",
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records contribution: -0.204200 pp · Global eligible denominator: 2,245,040. Local selection never changes these contribution weights.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=turnout&county=MI-SYN-02"
+  },
+  {
+    "step": "11 Turnout Back",
+    "focus": "county-MI-SYN-02",
+    "inspect": "suburban",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "sort": "change",
+    "url": "https://dashboard-semantic-model.vercel.app/turnout.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban#county-MI-SYN-02"
+  },
+  {
+    "step": "12 All states first bounded page",
+    "count": "Showing 1–25 of 64 local matches · 64 counties before search · 64 global counties",
+    "focus": "reset-local",
+    "ids": [
+      "MI-SYN-07",
+      "WI-SYN-02",
+      "MI-SYN-10",
+      "WI-SYN-12",
+      "MI-SYN-12",
+      "MI-SYN-13",
+      "PA-SYN-08",
+      "MI-SYN-09",
+      "WI-SYN-04",
+      "MI-SYN-06",
+      "PA-SYN-02",
+      "MI-SYN-11",
+      "PA-SYN-13",
+      "PA-SYN-01",
+      "NV-SYN-02",
+      "PA-SYN-09",
+      "WI-SYN-08",
+      "NV-SYN-08",
+      "WI-SYN-15",
+      "PA-SYN-10",
+      "NV-SYN-05",
+      "WI-SYN-10",
+      "NV-SYN-16",
+      "WI-SYN-09",
+      "MI-SYN-03"
+    ],
+    "kpis": [
+      "45.8%",
+      "10.0%",
+      "64.7%"
+    ],
+    "overflow": false,
+    "panel": "County entitySelect a county name to inspect its stable ID, original snapshots and KPI components.",
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "",
+    "summary": "Matching records contribution: +0.150931 pp · Global eligible denominator: 9,348,455. Local selection never changes these contribution weights.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&returnView=turnout"
+  },
+  {
+    "step": "13 All states second page",
+    "count": "Showing 26–50 of 64 local matches · 64 counties before search · 64 global counties",
+    "focus": "result-count",
+    "ids": [
+      "NV-SYN-09",
+      "PA-SYN-07",
+      "NV-SYN-07",
+      "NV-SYN-11",
+      "PA-SYN-04",
+      "NV-SYN-03",
+      "MI-SYN-04",
+      "PA-SYN-05",
+      "WI-SYN-13",
+      "PA-SYN-15",
+      "PA-SYN-03",
+      "WI-SYN-01",
+      "WI-SYN-07",
+      "MI-SYN-05",
+      "PA-SYN-16",
+      "PA-SYN-11",
+      "MI-SYN-02",
+      "MI-SYN-01",
+      "NV-SYN-13",
+      "NV-SYN-12",
+      "NV-SYN-06",
+      "NV-SYN-15",
+      "PA-SYN-14",
+      "MI-SYN-16",
+      "NV-SYN-10"
+    ],
+    "kpis": [
+      "45.8%",
+      "10.0%",
+      "64.7%"
+    ],
+    "overflow": false,
+    "panel": "County entitySelect a county name to inspect its stable ID, original snapshots and KPI components.",
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "",
+    "summary": "Matching records contribution: +0.150931 pp · Global eligible denominator: 9,348,455. Local selection never changes these contribution weights.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&returnView=turnout&dpage=2"
+  },
+  {
+    "step": "14 All states third page",
+    "count": "Showing 51–64 of 64 local matches · 64 counties before search · 64 global counties",
+    "focus": "result-count",
+    "ids": [
+      "WI-SYN-11",
+      "PA-SYN-06",
+      "PA-SYN-12",
+      "NV-SYN-01",
+      "WI-SYN-16",
+      "WI-SYN-03",
+      "MI-SYN-15",
+      "WI-SYN-06",
+      "WI-SYN-14",
+      "NV-SYN-04",
+      "MI-SYN-08",
+      "MI-SYN-14",
+      "NV-SYN-14",
+      "WI-SYN-05"
+    ],
+    "kpis": [
+      "45.8%",
+      "10.0%",
+      "64.7%"
+    ],
+    "overflow": false,
+    "panel": "County entitySelect a county name to inspect its stable ID, original snapshots and KPI components.",
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "",
+    "summary": "Matching records contribution: +0.150931 pp · Global eligible denominator: 9,348,455. Local selection never changes these contribution weights.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&returnView=turnout&dpage=3"
+  },
+  {
+    "step": "15 Browser Back restores pagination",
+    "count": "Showing 26–50 of 64 local matches · 64 counties before search · 64 global counties",
+    "focus": "",
+    "ids": [
+      "NV-SYN-09",
+      "PA-SYN-07",
+      "NV-SYN-07",
+      "NV-SYN-11",
+      "PA-SYN-04",
+      "NV-SYN-03",
+      "MI-SYN-04",
+      "PA-SYN-05",
+      "WI-SYN-13",
+      "PA-SYN-15",
+      "PA-SYN-03",
+      "WI-SYN-01",
+      "WI-SYN-07",
+      "MI-SYN-05",
+      "PA-SYN-16",
+      "PA-SYN-11",
+      "MI-SYN-02",
+      "MI-SYN-01",
+      "NV-SYN-13",
+      "NV-SYN-12",
+      "NV-SYN-06",
+      "NV-SYN-15",
+      "PA-SYN-14",
+      "MI-SYN-16",
+      "NV-SYN-10"
+    ],
+    "kpis": [
+      "45.8%",
+      "10.0%",
+      "64.7%"
+    ],
+    "overflow": false,
+    "panel": "County entitySelect a county name to inspect its stable ID, original snapshots and KPI components.",
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "",
+    "summary": "Matching records contribution: +0.150931 pp · Global eligible denominator: 9,348,455. Local selection never changes these contribution weights.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&returnView=turnout&dpage=2"
+  },
+  {
+    "step": "16 Browser Forward restores pagination",
+    "count": "Showing 51–64 of 64 local matches · 64 counties before search · 64 global counties",
+    "focus": "",
+    "ids": [
+      "WI-SYN-11",
+      "PA-SYN-06",
+      "PA-SYN-12",
+      "NV-SYN-01",
+      "WI-SYN-16",
+      "WI-SYN-03",
+      "MI-SYN-15",
+      "WI-SYN-06",
+      "WI-SYN-14",
+      "NV-SYN-04",
+      "MI-SYN-08",
+      "MI-SYN-14",
+      "NV-SYN-14",
+      "WI-SYN-05"
+    ],
+    "kpis": [
+      "45.8%",
+      "10.0%",
+      "64.7%"
+    ],
+    "overflow": false,
+    "panel": "County entitySelect a county name to inspect its stable ID, original snapshots and KPI components.",
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "",
+    "summary": "Matching records contribution: +0.150931 pp · Global eligible denominator: 9,348,455. Local selection never changes these contribution weights.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&returnView=turnout&dpage=3"
+  },
+  {
+    "step": "17 Unknown record deep link",
+    "count": "Showing 1–5 of 5 local matches · 5 counties before search · 16 global counties",
+    "focus": "",
+    "ids": [
+      "MI-SYN-11",
+      "MI-SYN-05",
+      "MI-SYN-02",
+      "MI-SYN-08",
+      "MI-SYN-14"
+    ],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "overflow": false,
+    "panel": "Record unavailableUnknown county ID “NOT-A-COUNTY”. No record exists in the approved export.Dismiss selection",
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records contribution: -0.204200 pp · Global eligible denominator: 2,245,040. Local selection never changes these contribution weights.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=turnout&county=NOT-A-COUNTY"
+  },
+  {
+    "step": "18 Known record outside local selection",
+    "count": "Showing 1–5 of 5 local matches · 5 counties before search · 16 global counties",
+    "focus": "",
+    "ids": [
+      "MI-SYN-11",
+      "MI-SYN-05",
+      "MI-SYN-02",
+      "MI-SYN-08",
+      "MI-SYN-14"
+    ],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "overflow": false,
+    "panel": "Record unavailableCounty “MI-SYN-01” is outside this selection. The global/local filters have not been widened.Dismiss selection",
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records contribution: -0.204200 pp · Global eligible denominator: 2,245,040. Local selection never changes these contribution weights.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=turnout&county=MI-SYN-01"
+  },
+  {
+    "step": "19 Empty inherited Unknown settlement",
+    "count": "Showing 0–0 of 0 local matches · 0 counties before search · 0 global counties",
+    "focus": "",
+    "ids": [],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "overflow": false,
+    "panel": "County entitySelect a county name to inspect its stable ID, original snapshots and KPI components.",
+    "period": "2028-10-01",
+    "settlement": "unknown",
+    "state": "MI",
+    "summary": "Matching records contribution: N/A · Global eligible denominator: N/A. No earlier snapshot. Current values are shown; contributions are N/A.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&settlement=unknown&returnView=turnout"
+  },
+  {
+    "step": "20 September no-prior entity",
+    "count": "Showing 1–5 of 5 local matches · 5 counties before search · 16 global counties",
+    "focus": "entity-heading",
+    "ids": [
+      "MI-SYN-02",
+      "MI-SYN-05",
+      "MI-SYN-08",
+      "MI-SYN-11",
+      "MI-SYN-14"
+    ],
+    "kpis": [
+      "43.8%",
+      "12.7%",
+      "66.2%"
+    ],
+    "overflow": false,
+    "panel": "Selected entitySynthetic County 02×MI-SYN-02Michigan · Suburban · Fully synthetic countyCopy county IDA: eligible · U: eligible · Turnout: eligibleContribution to global turnout changeCurrent source keyMI-SYN-02|2028-09-01Prior source keyN/A — no prior recordEligible voters E45,823Turnout: prior → currentN/A → 73.73%County turnout changeN/AExpected ballots w33,787.039174Expected ballots: priorN/AGlobal eligible denominator2,245,040Global electorate share2.04%Contribution to global changeN/AExpected ballot changeN/AA support: prior → currentN/A → 46.63%B support: prior → currentN/A → 37.88%Undecided: prior → currentN/A → 15.49%A numerator15,753.916543A denominator33,787.039174Undecided numerator5,234.794914Undecided denominator33,787.039174Sample n: prior → currentN/A → 653Design effect: prior → currentN/A → 1.20Calculation and provenancew = E × turnout / 100. A numerator = w × A% / 100; undecided numerator = w × U% / 100. Turnout contribution = E / global E × county turnout change in pp. No earlier snapshot. Current values are shown; contributions are N/A.Sample n is context, not an electorate weight. Missing required inputs exclude the county from both components of that KPI. These snapshots do not track individual voters or establish causes.Approved synthetic export 2026-12-14T01:54:11.860651+00:00 · Semantic contract 1.1.0. County IDs are fictional, not FIPS.",
+    "period": "2028-09-01",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records contribution: N/A · Global eligible denominator: 2,245,040. No earlier snapshot. Current values are shown; contributions are N/A.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-09-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=turnout&county=MI-SYN-02"
+  },
+  {
+    "step": "21 Final build empty global scope",
+    "count": "Showing 0–0 of 0 local matches · 0 counties before search · 0 global counties",
+    "empty": "No county records match the inherited global filters and snapshot. Change the global filters above.",
+    "kpiNodes": 0,
+    "kpisVisible": false,
+    "summary": "Matching records contribution: N/A · Global eligible denominator: N/A. No current records in the global scope. Turnout and contributions are N/A.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-09-01&psort=undecided&tsort=change&state=MI&settlement=unknown&returnView=turnout"
+  },
+  {
+    "step": "22 Final build header sort descending",
+    "count": "Showing 1–5 of 5 local matches · 5 counties before search · 16 global counties",
+    "focus": "record-sort-county",
+    "ids": [
+      "MI-SYN-14",
+      "MI-SYN-11",
+      "MI-SYN-08",
+      "MI-SYN-05",
+      "MI-SYN-02"
+    ],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "overflow": false,
+    "panel": "Selected entitySynthetic County 02×MI-SYN-02Michigan · Suburban · Fully synthetic countyCopy county IDA: eligible · U: eligible · Turnout: eligiblePreference calculation componentsCurrent source keyMI-SYN-02|2028-10-01Prior source keyMI-SYN-02|2028-09-01Eligible voters E45,823Turnout: prior → current73.73% → 73.31%County turnout change-0.428100 ppExpected ballots w33,590.870911Expected ballots: prior33,787.039174A support: prior → current46.63% → 47.20%B support: prior → current37.88% → 39.09%Undecided: prior → current15.49% → 13.71%A numerator15,854.555161A denominator33,590.870911Undecided numerator4,604.502221Undecided denominator33,590.870911Sample n: prior → current653 → 1,178Design effect: prior → current1.20 → 1.20Calculation and provenancew = E × turnout / 100. A numerator = w × A% / 100; undecided numerator = w × U% / 100. Turnout contribution = E / global E × county turnout change in pp. Current/prior county panel and electorate match.Sample n is context, not an electorate weight. Missing required inputs exclude the county from both components of that KPI. These snapshots do not track individual voters or establish causes.Approved synthetic export 2026-12-14T01:54:11.860651+00:00 · Semantic contract 1.1.0. County IDs are fictional, not FIPS.",
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records A support: 45.33% = 261,793.634963 / 577,550.853243 × 100. Undecided: 12.01%; turnout: 68.52%. Summaries use all 5 matches, not just this page. A-eligible counties: 5; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=preferences&county=MI-SYN-02&dsort=county%3Adesc&dshowb=1"
+  },
+  {
+    "step": "23 Final Preferences explorer entity",
+    "count": "Showing 1–5 of 5 local matches · 5 counties before search · 16 global counties",
+    "focus": "entity-heading",
+    "ids": [
+      "MI-SYN-05",
+      "MI-SYN-14",
+      "MI-SYN-08",
+      "MI-SYN-02",
+      "MI-SYN-11"
+    ],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "overflow": false,
+    "panel": "Selected entitySynthetic County 02×MI-SYN-02Michigan · Suburban · Fully synthetic countyCopy county IDA: eligible · U: eligible · Turnout: eligiblePreference calculation componentsCurrent source keyMI-SYN-02|2028-10-01Prior source keyMI-SYN-02|2028-09-01Eligible voters E45,823Turnout: prior → current73.73% → 73.31%County turnout change-0.428100 ppExpected ballots w33,590.870911Expected ballots: prior33,787.039174A support: prior → current46.63% → 47.20%B support: prior → current37.88% → 39.09%Undecided: prior → current15.49% → 13.71%A numerator15,854.555161A denominator33,590.870911Undecided numerator4,604.502221Undecided denominator33,590.870911Sample n: prior → current653 → 1,178Design effect: prior → current1.20 → 1.20Calculation and provenancew = E × turnout / 100. A numerator = w × A% / 100; undecided numerator = w × U% / 100. Turnout contribution = E / global E × county turnout change in pp. Current/prior county panel and electorate match.Sample n is context, not an electorate weight. Missing required inputs exclude the county from both components of that KPI. These snapshots do not track individual voters or establish causes.Approved synthetic export 2026-12-14T01:54:11.860651+00:00 · Semantic contract 1.1.0. County IDs are fictional, not FIPS.",
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records A support: 45.33% = 261,793.634963 / 577,550.853243 × 100. Undecided: 12.01%; turnout: 68.52%. Summaries use all 5 matches, not just this page. A-eligible counties: 5; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=preferences&county=MI-SYN-02&dsort=a%3Aasc&dshowb=1"
+  },
+  {
+    "step": "24 Final build ID search",
+    "count": "Showing 1–1 of 1 local matches · 5 counties before search · 16 global counties",
+    "focus": "record-search",
+    "ids": [
+      "MI-SYN-02"
+    ],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "overflow": false,
+    "panel": "Selected entitySynthetic County 02×MI-SYN-02Michigan · Suburban · Fully synthetic countyCopy county IDA: eligible · U: eligible · Turnout: eligiblePreference calculation componentsCurrent source keyMI-SYN-02|2028-10-01Prior source keyMI-SYN-02|2028-09-01Eligible voters E45,823Turnout: prior → current73.73% → 73.31%County turnout change-0.428100 ppExpected ballots w33,590.870911Expected ballots: prior33,787.039174A support: prior → current46.63% → 47.20%B support: prior → current37.88% → 39.09%Undecided: prior → current15.49% → 13.71%A numerator15,854.555161A denominator33,590.870911Undecided numerator4,604.502221Undecided denominator33,590.870911Sample n: prior → current653 → 1,178Design effect: prior → current1.20 → 1.20Calculation and provenancew = E × turnout / 100. A numerator = w × A% / 100; undecided numerator = w × U% / 100. Turnout contribution = E / global E × county turnout change in pp. Current/prior county panel and electorate match.Sample n is context, not an electorate weight. Missing required inputs exclude the county from both components of that KPI. These snapshots do not track individual voters or establish causes.Approved synthetic export 2026-12-14T01:54:11.860651+00:00 · Semantic contract 1.1.0. County IDs are fictional, not FIPS.",
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records A support: 47.20% = 15,854.555161 / 33,590.870911 × 100. Undecided: 13.71%; turnout: 73.31%. Summaries use all 1 matches, not just this page. A-eligible counties: 1; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=preferences&county=MI-SYN-02&dquery=mi-syn-02&dsort=a%3Aasc&dshowb=1"
+  },
+  {
+    "step": "25 Final build no-match search",
+    "count": "Showing 0–0 of 0 local matches · 5 counties before search · 16 global counties",
+    "focus": "record-search",
+    "ids": [],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "overflow": false,
+    "panel": "Record unavailableCounty “MI-SYN-02” is outside this selection. The global/local filters have not been widened.Dismiss selection",
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records A support: N/A = N/A / N/A × 100. Undecided: N/A; turnout: N/A. Summaries use all 0 matches, not just this page. A-eligible counties: 0; excluded: 0.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=preferences&county=MI-SYN-02&dquery=NO-MATCH&dsort=a%3Aasc&dshowb=1"
+  },
+  {
+    "step": "26 Final Turnout entry",
+    "count": "Showing 1–5 of 5 local matches · 5 counties before search · 16 global counties",
+    "focus": "",
+    "ids": [
+      "MI-SYN-11",
+      "MI-SYN-05",
+      "MI-SYN-02",
+      "MI-SYN-08",
+      "MI-SYN-14"
+    ],
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "overflow": false,
+    "panel": "Selected entitySynthetic County 02×MI-SYN-02Michigan · Suburban · Fully synthetic countyCopy county IDA: eligible · U: eligible · Turnout: eligibleContribution to global turnout changeCurrent source keyMI-SYN-02|2028-10-01Prior source keyMI-SYN-02|2028-09-01Eligible voters E45,823Turnout: prior → current73.73% → 73.31%County turnout change-0.428100 ppExpected ballots w33,590.870911Expected ballots: prior33,787.039174Global eligible denominator2,245,040Global electorate share2.04%Contribution to global change-0.008738 ppExpected ballot change-196.168263A support: prior → current46.63% → 47.20%B support: prior → current37.88% → 39.09%Undecided: prior → current15.49% → 13.71%A numerator15,854.555161A denominator33,590.870911Undecided numerator4,604.502221Undecided denominator33,590.870911Sample n: prior → current653 → 1,178Design effect: prior → current1.20 → 1.20Calculation and provenancew = E × turnout / 100. A numerator = w × A% / 100; undecided numerator = w × U% / 100. Turnout contribution = E / global E × county turnout change in pp. Current/prior county panel and electorate match.Sample n is context, not an electorate weight. Missing required inputs exclude the county from both components of that KPI. These snapshots do not track individual voters or establish causes.Approved synthetic export 2026-12-14T01:54:11.860651+00:00 · Semantic contract 1.1.0. County IDs are fictional, not FIPS.",
+    "period": "2028-10-01",
+    "settlement": "",
+    "state": "MI",
+    "summary": "Matching records contribution: -0.204200 pp · Global eligible denominator: 2,245,040. Local selection never changes these contribution weights.",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=turnout&county=MI-SYN-02"
+  }
+]

@@ -1,0 +1,285 @@
+{
+  "source_deployment": "dpl_DgER8BimtZ1aWXBECGFNRCa5SbrV",
+  "source_deployment_url": "https://dashboard-semantic-model-gbslip3al-ienyc.vercel.app",
+  "vercel_project": "dashboard-semantic-model",
+  "repository": "TresB5/Dashboard---Data-Visualization-Project",
+  "semantic_contract": "1.1.0",
+  "git_connection": "Pending browser sign-in; existing Vercel project not reconnected by this import",
+  "files": [
+    {
+      "repository_path": "api/explain-metric.mjs",
+      "source_sha1": "50d82693ed1160f040467876e3c830a2b98e7550",
+      "status": "pending_complete_source"
+    },
+    {
+      "repository_path": "api/kpi-alert.mjs",
+      "source_sha1": "79443b917050c1fe13fe9bbac3fbb3006d30162c",
+      "status": "pending_complete_source"
+    },
+    {
+      "repository_path": "api/send-brief.js",
+      "source_sha1": "f369fe52c41e6028602d9c93bd37cd91acbbe235",
+      "status": "pending_complete_source"
+    },
+    {
+      "repository_path": "package.json",
+      "source_sha1": "68cbb7651e4798e24d5dd5b13de0424fa22944b5",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/FILTER_CHECKS_README.txt",
+      "source_sha1": "816f0072ac58c041141e067296fa08f908db7cb6",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/MAP_README.txt",
+      "source_sha1": "989558f6dcbc8cea03dfbd25a15903a0bf0bfc24",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/README.txt",
+      "source_sha1": "6e8d1b975c67fc7fa17087702fa877d56d98646e",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/app.js",
+      "source_sha1": "d66a5253ab02d97b0acdf171a78a82317369d122",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/binding_verification.json",
+      "source_sha1": "203a9cfc08e889a8789f73d3ef1263b6af1e3e58",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/browser_verification.json",
+      "source_sha1": "362295fd66fff396d21e88af6720beb9f00ae0bc",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/cards.html",
+      "source_sha1": "b13de2b78a5dfd11662befdd4b11c6f83ea53cdd",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/classic.html",
+      "source_sha1": "89b79f798ad8cb692bfe9a00c3b23b9d85972533",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/contract.html",
+      "source_sha1": "17e6a41e7b5195cda6a58be683e7da5451f51416",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/data.json",
+      "source_sha1": "214c8c2e5a2fd44202375f7a39b7987d8a5ffa39",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/detail-model.js",
+      "source_sha1": "9f3eec7f1c0979519af0276269f91a2cedf9b110",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/email-brief-link.js",
+      "source_sha1": "00db2f670b66d7859b8d3c22677e8409df928a9c",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/email-brief.css",
+      "source_sha1": "8d63095ddaffc755d608546e502500eec16dbf5f",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/email-brief.js",
+      "source_sha1": "e19b40f577ff00f3bd231e134bed1438c19d89bc",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/export_map.sql",
+      "source_sha1": "e7fa385f280de3844deb25050d57e42bc2c160a5",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/export_model.sql",
+      "source_sha1": "2741fdda8c2e5d57282897cc94e2151c3653c94a",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/filter-checks.html",
+      "source_sha1": "92b8fe2f4fd1e90444ba9ac07650ce200afad6c5",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/filter_ui_verification.json",
+      "source_sha1": "cfc2961a9ef366f441510ebc7701300707bc9bf6",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/filter_validation.json",
+      "source_sha1": "95d694c42d9d9d68f8ce861582bfa85152ca84f0",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/filter_validation.sql",
+      "source_sha1": "068732e8fd39181f43d7389e3e7b352f6f92ce19",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/index.html",
+      "source_sha1": "70fe2a164eacd2d6c877eb7cfe2d84bf716d4b97",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/map.html",
+      "source_sha1": "70fe2a164eacd2d6c877eb7cfe2d84bf716d4b97",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/red-blue.html",
+      "source_sha1": "70fe2a164eacd2d6c877eb7cfe2d84bf716d4b97",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/kpi-alert.css",
+      "source_sha1": "7a475cfae78e8158eff133bc3dbc3f81db703a09",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/kpi-alert.js",
+      "source_sha1": "f83b8d7e68a3388ebee134c297c06a4a10a797ee",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/kpi_dictionary.json",
+      "source_sha1": "909b462d0949f65b5c33c83a2356529c3ba50ba5",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/map-data.json",
+      "source_sha1": "e1f6c9cfc1f8f6906e77087d8e7dfd6421688f91",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/map-shapes.json",
+      "source_sha1": "8d7b458e8a586f14554d73924d2d5efb5e3869f8",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/map.css",
+      "source_sha1": "21c835f83253d5b0fc265eddcf5bb1a3ea21c90a",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/map.js",
+      "source_sha1": "d323b96954d7ae6796ae25425788f269dfca8709",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/map_verification.json",
+      "source_sha1": "0912505c2f649a13c98b1335a1868838df8a1528",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/metric-data.mjs",
+      "source_sha1": "49c49b0e1f31d7acf8e78ecb16e667832e119ee6",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/model.html",
+      "source_sha1": "5450e19b9e5ec0382a17f9ab64c0df2bbf624e36",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/model.svg",
+      "source_sha1": "9d525f03e6045171261f9797d26072de37bf56fe",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/preferences-data.json",
+      "source_sha1": "e0d7fc63669ecdb6c29dfa53a3076d1a8e8ca8e8",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/preferences-model.js",
+      "source_sha1": "296f536313dfa1ff2479ebc90e3492ef6a41d2ef",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/preferences.css",
+      "source_sha1": "fe665a67266aa0947460e87949bea861a9b847f1",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/preferences.html",
+      "source_sha1": "7c771124cdd6f93d7ed46076e6a3ac538abaafd7",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/preferences.js",
+      "source_sha1": "72db523d99a1834844b474dcd6e60c60b2224cbf",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/product-context.js",
+      "source_sha1": "a059774ff88891177d2b6e5eedfd8a87d5860017",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/records-explorer.js",
+      "source_sha1": "6bfc4b4810699beb9f4840de8e72dcc9e2d7f3d1",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/records.html",
+      "source_sha1": "a3057f05ed951fa1acf75461b0eb5f24618fe812",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/red-blue.css",
+      "source_sha1": "09053456e38005a22600cd28c167002f6ae67e14",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/red_blue_design_notes.txt",
+      "source_sha1": "acd2d82c13a208650637630093e8300906c49988",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/semantic_queries.sql",
+      "source_sha1": "f8831d9621b5464577672430bb12edd818f31383",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/styles.css",
+      "source_sha1": "b18ae67e4252fa5d4bec782724aa5aaa9f85a0ad",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/turnout-model.js",
+      "source_sha1": "9657a8eb1311ee1f792e816e7ad1f1378280470f",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/turnout.html",
+      "source_sha1": "a29c6e011ce1667d25610e6dca4d5652e7178d7d",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "public/validation.html",
+      "source_sha1": "7fe8b5f703e3705f254445cae5e559faa1d6bbd2",
+      "status": "recovered"
+    },
+    {
+      "repository_path": "vercel.json",
+      "source_sha1": "ba9c21d1fb70dd74a048b0b85d9530c382abde74",
+      "status": "recovered"
+    }
+  ],
+  "limitations": [
+    "Three server-function source responses were truncated; fragments were not committed.",
+    "Custom production alias returned HTTP 404 during this import; immutable deployment URLs returned source assets successfully. No domain or production configuration was changed.",
+    "Historical senate_app snapshot and validation artifacts are retained separately; their past pass labels do not imply fresh browser/API tests."
+  ]
+}

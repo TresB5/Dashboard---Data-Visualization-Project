@@ -1,0 +1,342 @@
+[
+  {
+    "label": "Before: Michigan baseline",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Active filters: October 1, 2028 · Michigan · All settlement types · vs September 1, 202816 county summaries in each snapshot",
+    "settlement": "",
+    "state": "MI",
+    "title": "Senate 2028 · State by state",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI"
+  },
+  {
+    "label": "Before: global Suburban",
+    "kpis": [
+      "45.3%",
+      "12.0%",
+      "68.5%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Active filters: October 1, 2028 · Michigan · suburban · vs September 1, 20285 county summaries in each snapshot",
+    "settlement": "suburban",
+    "state": "MI",
+    "title": "Senate 2028 · State by state",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI&settlement=suburban"
+  },
+  {
+    "label": "Before: Back after global filter",
+    "kpis": [],
+    "title": "​",
+    "url": "http://localhost:31460/work-new-tab.html"
+  },
+  {
+    "label": "After: Michigan baseline",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Active filters: October 1, 2028 · Michigan · All settlement types · vs September 1, 202816 county summaries in each snapshot",
+    "settlement": "",
+    "state": "MI",
+    "title": "Senate 2028 · State by state",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI"
+  },
+  {
+    "label": "After: global Suburban",
+    "kpis": [
+      "45.3%",
+      "12.0%",
+      "68.5%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Active filters: October 1, 2028 · Michigan · suburban · vs September 1, 20285 county summaries in each snapshot",
+    "settlement": "suburban",
+    "state": "MI",
+    "title": "Senate 2028 · State by state",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI&settlement=suburban"
+  },
+  {
+    "label": "After: Back restores all settlements",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Active filters: October 1, 2028 · Michigan · All settlement types · vs September 1, 202816 county summaries in each snapshot",
+    "settlement": "",
+    "state": "MI",
+    "title": "Senate 2028 · State by state",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI"
+  },
+  {
+    "label": "After: Forward restores Suburban",
+    "kpis": [
+      "45.3%",
+      "12.0%",
+      "68.5%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Active filters: October 1, 2028 · Michigan · suburban · vs September 1, 20285 county summaries in each snapshot",
+    "settlement": "suburban",
+    "state": "MI",
+    "title": "Senate 2028 · State by state",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI&settlement=suburban"
+  },
+  {
+    "label": "After: September Suburban",
+    "kpis": [
+      "44.9%",
+      "13.7%",
+      "69.1%"
+    ],
+    "period": "2028-09-01",
+    "scope": "Active filters: September 1, 2028 · Michigan · suburban · No prior snapshot5 county summaries",
+    "settlement": "suburban",
+    "state": "MI",
+    "title": "Senate 2028 · State by state",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-09-01&psort=a_delta&tsort=magnitude&state=MI&settlement=suburban"
+  },
+  {
+    "label": "After: Back restores October",
+    "kpis": [
+      "45.3%",
+      "12.0%",
+      "68.5%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Active filters: October 1, 2028 · Michigan · suburban · vs September 1, 20285 county summaries in each snapshot",
+    "settlement": "suburban",
+    "state": "MI",
+    "title": "Senate 2028 · State by state",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI&settlement=suburban"
+  },
+  {
+    "label": "After: Nevada Suburban",
+    "kpis": [
+      "46.9%",
+      "8.8%",
+      "62.1%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Active filters: October 1, 2028 · Nevada · suburban · vs September 1, 20285 county summaries in each snapshot",
+    "settlement": "suburban",
+    "state": "NV",
+    "title": "Senate 2028 · State by state",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude&state=NV&settlement=suburban"
+  },
+  {
+    "label": "After: Back restores Michigan",
+    "kpis": [
+      "45.3%",
+      "12.0%",
+      "68.5%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Active filters: October 1, 2028 · Michigan · suburban · vs September 1, 20285 county summaries in each snapshot",
+    "settlement": "suburban",
+    "state": "MI",
+    "title": "Senate 2028 · State by state",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI&settlement=suburban"
+  },
+  {
+    "label": "After: Reset defaults",
+    "kpis": [
+      "45.8%",
+      "10.0%",
+      "64.7%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Active filters: October 1, 2028 · All four qualifying states · All settlement types · vs September 1, 202864 county summaries in each snapshot",
+    "settlement": "",
+    "state": "",
+    "title": "Senate 2028 · State by state",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude"
+  },
+  {
+    "label": "After: Back restores before reset",
+    "kpis": [
+      "45.3%",
+      "12.0%",
+      "68.5%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Active filters: October 1, 2028 · Michigan · suburban · vs September 1, 20285 county summaries in each snapshot",
+    "settlement": "suburban",
+    "state": "MI",
+    "title": "Senate 2028 · State by state",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI&settlement=suburban"
+  },
+  {
+    "label": "Proof: Back restores initial headline",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Active filters: October 1, 2028 · Michigan · All settlement types · vs September 1, 202816 county summaries in each snapshot",
+    "settlement": "",
+    "state": "MI",
+    "title": "Senate 2028 · State by state",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI"
+  },
+  {
+    "label": "After: explicit unknown empty",
+    "kpis": [],
+    "period": "2028-10-01",
+    "scope": "Active filters: October 1, 2028 · Michigan · Unknown / unclassified · vs September 1, 20280 matching county summaries",
+    "settlement": "unknown",
+    "state": "MI",
+    "title": "Senate 2028 · State by state",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI&settlement=unknown"
+  },
+  {
+    "label": "After: Back restores from unknown",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Active filters: October 1, 2028 · Michigan · All settlement types · vs September 1, 202816 county summaries in each snapshot",
+    "settlement": "",
+    "state": "MI",
+    "title": "Senate 2028 · State by state",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI"
+  },
+  {
+    "label": "After: unsupported period empty",
+    "kpis": [],
+    "period": "2028-11-01",
+    "scope": "Active filters: November 1, 2028 · Michigan · All settlement types · No data for selected snapshot0 matching county summaries",
+    "settlement": "",
+    "state": "MI",
+    "title": "Senate 2028 · State by state",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-11-01&psort=a_delta&tsort=magnitude&state=MI"
+  },
+  {
+    "label": "After: empty recovery October",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Active filters: October 1, 2028 · Michigan · All settlement types · vs September 1, 202816 county summaries in each snapshot",
+    "settlement": "",
+    "state": "MI",
+    "title": "Senate 2028 · State by state",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI"
+  },
+  {
+    "label": "After: Back returns unsupported period",
+    "kpis": [],
+    "period": "2028-11-01",
+    "scope": "Active filters: November 1, 2028 · Michigan · All settlement types · No data for selected snapshot0 matching county summaries",
+    "settlement": "",
+    "state": "MI",
+    "title": "Senate 2028 · State by state",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-11-01&psort=a_delta&tsort=magnitude&state=MI"
+  },
+  {
+    "label": "After: Forward restores recovered October",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Active filters: October 1, 2028 · Michigan · All settlement types · vs September 1, 202816 county summaries in each snapshot",
+    "settlement": "",
+    "state": "MI",
+    "title": "Senate 2028 · State by state",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI"
+  },
+  {
+    "label": "Regression: Preferences detail inherits restored scope",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Global filters: Michigan · Oct 1, 2028 · All settlement types · vs Sep 1, 2028",
+    "settlement": "",
+    "state": "MI",
+    "title": "County records · Senate 2028",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI&inspect=suburban&returnView=preferences"
+  },
+  {
+    "label": "Regression: Preferences components",
+    "count": "Showing 1–5 of 5 local matches · 5 counties before search · 16 global counties",
+    "summary": "Matching records A support: 45.33% = 261,793.634963 / 577,550.853243 × 100. Undecided: 12.01%; turnout: 68.52%. Summaries use all 5 matches, not just this page. A-eligible counties: 5; excluded: 0."
+  },
+  {
+    "label": "Regression: Preferences return",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Global filters: Michigan · Oct 1, 2028 · All settlement types · vs Sep 1, 2028",
+    "settlement": "",
+    "state": "MI",
+    "title": "Where did preferences shift? · Senate 2028",
+    "url": "https://dashboard-semantic-model.vercel.app/preferences.html?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI#segment-suburban"
+  },
+  {
+    "label": "Regression: Turnout detail inherits scope",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Global filters: Michigan · Oct 1, 2028 · All settlement types · vs Sep 1, 2028",
+    "settlement": "",
+    "state": "MI",
+    "title": "County records · Senate 2028",
+    "url": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI&inspect=suburban&returnView=turnout&county=MI-SYN-02"
+  },
+  {
+    "label": "Regression: Turnout components",
+    "count": "Showing 1–5 of 5 local matches · 5 counties before search · 16 global counties",
+    "summary": "Matching records contribution: -0.204200 pp · Global eligible denominator: 2,245,040. Local selection never changes these contribution weights."
+  },
+  {
+    "label": "Regression: Turnout return",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Global filters: Michigan · Oct 1, 2028 · All settlement types · vs Sep 1, 2028",
+    "settlement": "",
+    "state": "MI",
+    "title": "Turnout drivers · Senate 2028",
+    "url": "https://dashboard-semantic-model.vercel.app/turnout.html?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI&inspect=suburban#county-MI-SYN-02"
+  },
+  {
+    "label": "Final: overview retained",
+    "kpis": [
+      "45.1%",
+      "10.5%",
+      "66.6%"
+    ],
+    "period": "2028-10-01",
+    "scope": "Active filters: October 1, 2028 · Michigan · All settlement types · vs September 1, 202816 county summaries in each snapshot",
+    "settlement": "",
+    "state": "MI",
+    "title": "Senate 2028 · State by state",
+    "url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01&psort=a_delta&tsort=magnitude&state=MI"
+  }
+]

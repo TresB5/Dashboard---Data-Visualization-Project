@@ -1,0 +1,17 @@
+{
+  "result": "passed",
+  "live_url": "https://dashboard-semantic-model.vercel.app/",
+  "checks": [
+    "three approved KPI cards and three state charts render",
+    "default 64 county summaries each period",
+    "MI/suburban selects 5 counties and 45.3% support",
+    "all cards and chart rows update with state and settlement filters",
+    "reset restores all four states",
+    "chart state button focuses chosen state",
+    "model link opens preserved evidence page; browser back retains state",
+    "metric definitions and freshness details expand",
+    "3 charts; 24 plotted points; no horizontal overflow at desktop viewport"
+  ],
+  "console": "No application-origin errors observed; browser extension metadata errors excluded",
+  "data_binding": "120 values and components reconciled independently against approved synthetic source"
+}

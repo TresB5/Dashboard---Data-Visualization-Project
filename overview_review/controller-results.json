@@ -1,0 +1,14 @@
+{
+  "ui_revision": "1.1.1",
+  "semantic_contract": "1.1.0",
+  "kind": "Node VM controller tests with minimal DOM; not browser rendering",
+  "run_at": "2026-12-01T20:15:36.911Z",
+  "passed": [
+    "Pending requests: loading visible, content busy, controls disabled, no displayed content or placeholder date",
+    "Successful load clears busy status and enables filters",
+    "Injected request failure: error visible, stale content/summary hidden, retry enabled, filters disabled",
+    "Retry after injected failure loads successfully and focuses date control",
+    "Unsupported period: truthful header and empty state; no KPI/chart content",
+    "Rebuilt shortcut and shape selection explicitly restore focus to selected control"
+  ]
+}

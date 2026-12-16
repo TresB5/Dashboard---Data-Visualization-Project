@@ -1,0 +1,26 @@
+{
+  "priority": "P1 \u2014 preserve analytical context",
+  "before_version": "1.4.2",
+  "after_version": "1.4.3",
+  "observed_gap": "On overview MI/October/all settlements, selecting global Suburban replaced the current history entry. Browser Back left the app instead of restoring the previous global scope.",
+  "change": "Add a history entry for a changed state/settlement/date, reset or empty-date recovery. Restore shared context from URL and rerender map, cards, labels and diagnostic links on popstate. Identical selections do not add duplicate filter-history entries.",
+  "before_observed": [
+    "MI / Oct / All: 45.1%, 10.5%, 66.6%",
+    "Change global settlement to Suburban: 45.3%, 12.0%, 68.5%",
+    "Browser Back: browser new-tab page; no app or KPI values"
+  ],
+  "after_observed": [
+    "Same initial scope and same Suburban selection",
+    "Back: MI / Oct / All; 45.1%, 10.5%, 66.6%",
+    "Forward: MI / Oct / Suburban; 45.3%, 12.0%, 68.5%"
+  ],
+  "additional_retests": [
+    "Date September\u2192Back October",
+    "State Nevada\u2192Back Michigan",
+    "Reset defaults\u2192Back prior MI/Suburban scope",
+    "Unknown empty\u2192Back prior valid scope",
+    "Unsupported date\u2192October recovery\u2192Back empty\u2192Forward recovered",
+    "Both diagnostic county-detail and return paths"
+  ],
+  "semantics": "No data files, KPI formulas, cohort eligibility or calculation grain changed. Both approved data export hashes match the prior validated copies."
+}

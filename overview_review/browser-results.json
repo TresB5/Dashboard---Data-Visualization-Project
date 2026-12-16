@@ -1,0 +1,53 @@
+{
+  "ui_revision": "1.1.1",
+  "semantic_contract": "1.1.0",
+  "review_date": "2026-12-01",
+  "production_url": "https://dashboard-semantic-model.vercel.app/?period=2028-10-01",
+  "deployment": "dpl_3hZR9WitycBk3xGynRFDNwQ8zBkC",
+  "vercel_ready": true,
+  "browser_viewport_css_pixels": [
+    1363,
+    936
+  ],
+  "observed_before": {
+    "map_question_top_px": 748.171875,
+    "legend_font_px": 10,
+    "scale_font_px": 9,
+    "shortcut_value_font_px": 10,
+    "shortcut_enter_focus": "BODY",
+    "unsupported_date_header": "No earlier comparable snapshot"
+  },
+  "observed_after": {
+    "map_question_top_px": 496.78125,
+    "legend_font_px": 13,
+    "scale_font_px": 12,
+    "shortcut_value_font_px": 12,
+    "horizontal_overflow": false,
+    "shortcut_enter_focus": "selected BUTTON MI",
+    "shape_enter_focus": "selected path NV",
+    "empty_recovery_focus": "period",
+    "unsupported_date_header": "Selected snapshot unavailable"
+  },
+  "browser_checks_run": [
+    "Normal load: loading message and disabled filters observed before data; loaded overview then available",
+    "Default October all-cohort values 45.8%, 10.0%, 64.7%",
+    "Michigan suburban October values 45.3%, 12.0%, 68.5%; scope 5 counties; 1 in-scope state shape",
+    "Keyboard Enter on Michigan shortcut retains focus on rebuilt selected button",
+    "Keyboard Enter on Nevada map shape retains focus on selected shape",
+    "November unsupported date: visible empty state; content hidden; 0 KPI nodes and 0 map path nodes",
+    "Use October recovery focuses date control and retains state/settlement filters",
+    "September first snapshot: all three KPI comparison changes N/A",
+    "Reset restores October/all states/all settlements and focuses date control",
+    "Final production reload: content aria-busy false, main not busy; keyboard and empty recovery rechecked"
+  ],
+  "not_run": [
+    "320px, 390px and 768px rendered viewport checks",
+    "Browser forced-network-error and retry visual checks",
+    "Screen-reader announcements",
+    "Forced-colors visual check",
+    "Formal automated accessibility audit"
+  ],
+  "controller_results": "controller-results.json",
+  "approved_export_identical_to_previous_bundle": true,
+  "limitations": "Connected browser has no viewport or network emulation capability. Preview required authentication; share-link creation rejected by automatic review for expanding access. A data-URL test harness was also disallowed by browser URL policy. No protection settings were changed. No mobile rendering or browser error-state pass is claimed."
+}

@@ -1,0 +1,16 @@
+{
+  "contract": "1.1.0",
+  "source": "senate_app/map-data.json",
+  "scope": "MI / all settlements",
+  "prior_turnout_pct": 66.17982513710223,
+  "current_turnout_pct": 66.55335023638777,
+  "settlement_contributions_pp": {
+    "urban": 0.34661650380394476,
+    "suburban": -0.2041998462833613,
+    "rural": 0.23110844176495657
+  },
+  "sum_contributions_pp": 0.37352509928554,
+  "turnout_delta_pp": 0.3735250992855441,
+  "reconciliation_difference_pp": -4.107825191113079e-15,
+  "county_ranking": "not populated; county-level export required"
+}

@@ -1,0 +1,8 @@
+{
+  "result": "pass",
+  "live_app_observations_compared_to_approved_source": 24,
+  "history_regression": "resolved; Back/Forward restore globals and KPIs for settlement/date/state/reset/recovery",
+  "both_routes": "pass",
+  "data_exports_unchanged": true,
+  "notes": "Pre-fix outside-app Back result remains in log as observed failure; no narrow or browser network-error test claimed."
+}

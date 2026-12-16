@@ -1,0 +1,18 @@
+{
+  "metric_comparisons": 160,
+  "failures": 0,
+  "max_rate_delta": "1.113702623907E-14",
+  "geography_shapes": 49,
+  "qualifying_shapes": 4,
+  "semantics": "Blue A lead, red B lead; direction is change in A-B margin; fictional candidates have no party affiliations.",
+  "contract": "1.0.0",
+  "browser_checks": [
+    "49 real projected state/DC outlines render",
+    "4 qualifying states have interactive shapes and correctly signed fills",
+    "NV shape click updates cards and state panel",
+    "suburban filter updates map and state panel while retaining fixed cohort",
+    "Reset selection restores all states and settlements",
+    "Enter activates Wisconsin shape and updates B lead / toward A change",
+    "no horizontal overflow at 1363px viewport"
+  ]
+}

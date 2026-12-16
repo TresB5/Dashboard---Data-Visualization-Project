@@ -1,0 +1,30 @@
+{
+  "2028-10-01|all": {
+    "value": 45.144216398066305,
+    "numerator": 674522.0087175884,
+    "denominator": 1494149.3341469998,
+    "source_records": 16,
+    "excluded_missing_records": 0
+  },
+  "2028-10-01|suburban": {
+    "value": 45.32823966810932,
+    "numerator": 261793.63496319737,
+    "denominator": 577550.853243,
+    "source_records": 5,
+    "excluded_missing_records": 0
+  },
+  "2028-09-01|all": {
+    "value": 43.79024323714108,
+    "numerator": 650619.4708351512,
+    "denominator": 1485763.5462579997,
+    "source_records": 16,
+    "excluded_missing_records": 0
+  },
+  "2028-09-01|suburban": {
+    "value": 44.87471352363827,
+    "numerator": 261231.5129557572,
+    "denominator": 582135.221472,
+    "source_records": 5,
+    "excluded_missing_records": 0
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source_records": 128,
+  "unique_source_keys": true,
+  "example_count": 5,
+  "prior_matches": 5,
+  "expected_ids": [
+    "MI-SYN-02",
+    "MI-SYN-05",
+    "MI-SYN-08",
+    "MI-SYN-11",
+    "MI-SYN-14"
+  ],
+  "candidate_a_support_subset": 45.328239668109326,
+  "subset_a_numerator": 261793.6349631974,
+  "subset_weight": 577550.853243,
+  "subset_contribution_pp": -0.20419984628336144,
+  "global_eligible": 2245040,
+  "status": "source-export calculations checked; proposed UI interactions not implemented"
+}

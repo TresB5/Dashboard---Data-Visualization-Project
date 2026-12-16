@@ -1,0 +1,9 @@
+{
+  "name": "senate-dashboard",
+  "private": true,
+  "dependencies": {
+    "ai": "7.0.183",
+    "zod": "^4.0.0",
+    "@vercel/blob": "^2.3.0"
+  }
+}

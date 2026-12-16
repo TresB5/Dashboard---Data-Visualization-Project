@@ -1,0 +1,173 @@
+{
+  "ui_version": "1.2.0",
+  "semantic_contract": "1.1.0",
+  "checked_at": "2026-12-14T02:00:36.385Z",
+  "exported_at": "2026-12-14T01:54:11.860651+00:00",
+  "records": 128,
+  "county_date_duplicates": 0,
+  "metrics_compared_to_supabase_function_and_existing_overview": 160,
+  "component_recompositions": 30,
+  "max_numeric_difference": 9.313225746154785e-10,
+  "unknown_records": 0,
+  "fixture_checks": [
+    "unknown segment retained",
+    "empty: null rates",
+    "zero turnout: 0 turnout but null preference denominator",
+    "metric-specific missing exclusion"
+  ],
+  "example": {
+    "scope": "MI / October / all settlements",
+    "overview": {
+      "candidate_a_support": {
+        "value": 45.144216398066305,
+        "numerator": 674522.0087175884,
+        "denominator": 1494149.3341469998,
+        "source_records": 16,
+        "excluded_missing_records": 0
+      },
+      "undecided_share": {
+        "value": 10.460925306472031,
+        "numerator": 156301.84581226687,
+        "denominator": 1494149.3341469998,
+        "source_records": 16,
+        "excluded_missing_records": 0
+      },
+      "expected_turnout": {
+        "value": 66.55335023638776,
+        "numerator": 1494149.3341469998,
+        "denominator": 2245040,
+        "source_records": 16,
+        "excluded_missing_records": 0
+      },
+      "polling_margin": {
+        "value": 0.7493581026046261,
+        "numerator": 11196.529100443611,
+        "denominator": 1494149.3341469998,
+        "source_records": 16,
+        "excluded_missing_records": 0
+      }
+    },
+    "segments": {
+      "urban": {
+        "candidate_a_support": {
+          "value": 44.95932881395433,
+          "numerator": 236228.50460051163,
+          "denominator": 525427.115645,
+          "source_records": 6,
+          "excluded_missing_records": 0
+        },
+        "undecided_share": {
+          "value": 9.394173925978208,
+          "numerator": 49359.53709794195,
+          "denominator": 525427.115645,
+          "source_records": 6,
+          "excluded_missing_records": 0
+        },
+        "expected_turnout": {
+          "value": 65.04928159103768,
+          "numerator": 525427.115645,
+          "denominator": 807737,
+          "source_records": 6,
+          "excluded_missing_records": 0
+        },
+        "polling_margin": {
+          "value": -0.6871684461131243,
+          "numerator": -3610.5693460347557,
+          "denominator": 525427.115645,
+          "source_records": 6,
+          "excluded_missing_records": 0
+        }
+      },
+      "suburban": {
+        "candidate_a_support": {
+          "value": 45.32823966810932,
+          "numerator": 261793.63496319737,
+          "denominator": 577550.853243,
+          "source_records": 5,
+          "excluded_missing_records": 0
+        },
+        "undecided_share": {
+          "value": 12.008591351148942,
+          "numerator": 69355.72181102581,
+          "denominator": 577550.853243,
+          "source_records": 5,
+          "excluded_missing_records": 0
+        },
+        "expected_turnout": {
+          "value": 68.52055533458221,
+          "numerator": 577550.853243,
+          "denominator": 842887,
+          "source_records": 5,
+          "excluded_missing_records": 0
+        },
+        "polling_margin": {
+          "value": 2.665070687367584,
+          "numerator": 15392.138494420566,
+          "denominator": 577550.853243,
+          "source_records": 5,
+          "excluded_missing_records": 0
+        }
+      },
+      "rural": {
+        "candidate_a_support": {
+          "value": 45.12085618460757,
+          "numerator": 176499.86915387935,
+          "denominator": 391171.365259,
+          "source_records": 5,
+          "excluded_missing_records": 0
+        },
+        "undecided_share": {
+          "value": 9.608726568830656,
+          "numerator": 37586.58690329914,
+          "denominator": 391171.365259,
+          "source_records": 5,
+          "excluded_missing_records": 0
+        },
+        "expected_turnout": {
+          "value": 65.80767766328631,
+          "numerator": 391171.365259,
+          "denominator": 594416,
+          "source_records": 5,
+          "excluded_missing_records": 0
+        },
+        "polling_margin": {
+          "value": -0.14956106195422403,
+          "numerator": -585.0400479421969,
+          "denominator": 391171.365259,
+          "source_records": 5,
+          "excluded_missing_records": 0
+        }
+      },
+      "unknown": {
+        "candidate_a_support": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "source_records": 0,
+          "excluded_missing_records": 0
+        },
+        "undecided_share": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "source_records": 0,
+          "excluded_missing_records": 0
+        },
+        "expected_turnout": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "source_records": 0,
+          "excluded_missing_records": 0
+        },
+        "polling_margin": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "source_records": 0,
+          "excluded_missing_records": 0
+        }
+      }
+    }
+  }
+}

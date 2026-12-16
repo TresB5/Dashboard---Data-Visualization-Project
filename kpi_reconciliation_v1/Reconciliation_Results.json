@@ -1,0 +1,74 @@
+{
+  "2028-10-01": {
+    "overview": {
+      "rows": 16,
+      "eligible_rows": 16,
+      "excluded_missing": 0,
+      "numerator": "674522.008717588385",
+      "denominator": "1494149.334147",
+      "rate_pct": "45.14421639806629843164274644755724013341"
+    },
+    "subset": {
+      "rows": 5,
+      "eligible_rows": 5,
+      "excluded_missing": 0,
+      "numerator": "261793.634963197398",
+      "denominator": "577550.853243",
+      "rate_pct": "45.32823966810932501670019007130070642052"
+    },
+    "remaining_11": {
+      "rows": 11,
+      "eligible_rows": 11,
+      "excluded_missing": 0,
+      "numerator": "412728.373754390987",
+      "denominator": "916598.480904",
+      "rate_pct": "45.02826290387645966300934784949626966876"
+    },
+    "subset_ballot_share_pct": "38.65415859337246051121570710739365162760",
+    "subset_contribution_to_overview_pp": "17.52124964889494512977003613610940758080",
+    "remaining_contribution_pp": "27.62296674917135330187271031144783255260",
+    "diagnostic_difference": {
+      "numerator": "2.8E-11",
+      "denominator": "0.000000",
+      "rate_pp": "5.01670019007130070642052E-15"
+    }
+  },
+  "2028-09-01": {
+    "overview": {
+      "rows": 16,
+      "eligible_rows": 16,
+      "excluded_missing": 0,
+      "numerator": "650619.470835151073",
+      "denominator": "1485763.546258",
+      "rate_pct": "43.79024323714106291905051610876241463791"
+    },
+    "subset": {
+      "rows": 5,
+      "eligible_rows": 5,
+      "excluded_missing": 0,
+      "numerator": "261231.512955757210",
+      "denominator": "582135.221472",
+      "rate_pct": "44.87471352363827547353080355275988484314"
+    },
+    "remaining_11": {
+      "rows": 11,
+      "eligible_rows": 11,
+      "excluded_missing": 0,
+      "numerator": "389387.957879393863",
+      "denominator": "903628.324786",
+      "rate_pct": "43.09160605070783941489602778309074136823"
+    },
+    "subset_ballot_share_pct": "39.18087928177727221293761892382712579869",
+    "subset_contribution_to_overview_pp": "17.58230733374009279124893542101871885702",
+    "remaining_contribution_pp": "26.20793590340097012780158068774369578089",
+    "diagnostic_difference": {
+      "numerator": "1.0E-11",
+      "denominator": "0.000000",
+      "rate_pp": "5.47353080355275988484314E-15"
+    }
+  },
+  "date_logic": "October 1 versus September 1 point-in-time snapshots, same fixed cohort and county filters. No month-to-date or partial-period scaling.",
+  "integrity": "128 source keys unique; 5 subset and 16 global current keys unique; same dated source inputs in CSV and approved export; five prior pairs verified; no raw fact join.",
+  "source": "Live app CSV exports compared with approved static source and overview metrics; no new live Supabase query. Export timestamp 2026-12-14T01:54:11.860651+00:00.",
+  "return_check": "PASS: identical starting/ending URL, all global KPI headlines and filter values; same diagnostic subset/rank, with focus restored to Suburban."
+}

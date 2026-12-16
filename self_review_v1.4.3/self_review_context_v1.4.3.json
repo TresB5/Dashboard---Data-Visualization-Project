@@ -1,0 +1,68 @@
+{
+  "ui_version": "1.4.3",
+  "semantic_contract": "1.1.0",
+  "deployment_id": "dpl_4Eask9G6ijuNeHQjuKj9B4ZDwtCq",
+  "product_url": "https://dashboard-semantic-model.vercel.app/",
+  "prior_context": "product_review_v1.4.2/review_context_v1.4.2.json",
+  "scores": {
+    "Data trust": 2,
+    "Analytical depth": 2,
+    "Visual design": 1,
+    "Interaction": 1,
+    "Decisions": 1
+  },
+  "score_total": 7,
+  "fix": {
+    "priority": "P1 \u2014 preserve analytical context",
+    "before_version": "1.4.2",
+    "after_version": "1.4.3",
+    "observed_gap": "On overview MI/October/all settlements, selecting global Suburban replaced the current history entry. Browser Back left the app instead of restoring the previous global scope.",
+    "change": "Add a history entry for a changed state/settlement/date, reset or empty-date recovery. Restore shared context from URL and rerender map, cards, labels and diagnostic links on popstate. Identical selections do not add duplicate filter-history entries.",
+    "before_observed": [
+      "MI / Oct / All: 45.1%, 10.5%, 66.6%",
+      "Change global settlement to Suburban: 45.3%, 12.0%, 68.5%",
+      "Browser Back: browser new-tab page; no app or KPI values"
+    ],
+    "after_observed": [
+      "Same initial scope and same Suburban selection",
+      "Back: MI / Oct / All; 45.1%, 10.5%, 66.6%",
+      "Forward: MI / Oct / Suburban; 45.3%, 12.0%, 68.5%"
+    ],
+    "additional_retests": [
+      "Date September\u2192Back October",
+      "State Nevada\u2192Back Michigan",
+      "Reset defaults\u2192Back prior MI/Suburban scope",
+      "Unknown empty\u2192Back prior valid scope",
+      "Unsupported date\u2192October recovery\u2192Back empty\u2192Forward recovered",
+      "Both diagnostic county-detail and return paths"
+    ],
+    "semantics": "No data files, KPI formulas, cohort eligibility or calculation grain changed. Both approved data export hashes match the prior validated copies."
+  },
+  "evidence": {
+    "result": "pass",
+    "live_app_observations_compared_to_approved_source": 24,
+    "history_regression": "resolved; Back/Forward restore globals and KPIs for settlement/date/state/reset/recovery",
+    "both_routes": "pass",
+    "data_exports_unchanged": true,
+    "notes": "Pre-fix outside-app Back result remains in log as observed failure; no narrow or browser network-error test claimed."
+  },
+  "remaining_priorities": [
+    {
+      "priority": "P1",
+      "gap": "Browser-level loading/error/retry coverage",
+      "next": "Block diagnostic data and overview data/geography requests in a browser with network test controls; inspect error layout, verify Retry preserves globals and restores valid values. Existing controller results do not complete this test."
+    },
+    {
+      "priority": "P1 before real-world use",
+      "gap": "Decision validation",
+      "next": "Provide permitted real historical observations plus sampling/weighting/uncertainty metadata, execute the memo evidence-readiness step, and document the result. Do not invent real 2028 outcomes or claim campaign lift."
+    },
+    {
+      "priority": "P2",
+      "gap": "Narrow visual and accessibility verification",
+      "next": "At a true 390px viewport, repeat both routes, table scroll/panel controls, keyboard focus and empty recovery; add screen-reader, touch and cross-browser checks."
+    }
+  ],
+  "browser_constraint": "Connected browser has no viewport capability; earlier data-URL narrow test was rejected. No narrow test or policy workaround attempted in this review.",
+  "future_prompt": "Read semantic contract v1.1.0, product/detail contexts and this v1.4.3 self-review context before later changes. Maintain weighted formulas and global/local scope. Keep reasoning/evidence out of product UI."
+}

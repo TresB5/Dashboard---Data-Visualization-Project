@@ -1,0 +1,140 @@
+{
+  "checks": [
+    {
+      "check": "Both diagnostic entries preserve global KPIs",
+      "expected": "45.1% / 10.5% / 66.6% at MI / Oct / global all settlements",
+      "observed": "same in both paths, including final build",
+      "result": "pass"
+    },
+    {
+      "check": "Case-insensitive search",
+      "expected": "mi-syn-02 \u2192 one county",
+      "observed": "Showing 1\u20131 of 1 local matches \u00b7 5 counties before search \u00b7 16 global counties",
+      "result": "pass"
+    },
+    {
+      "check": "A support numeric sort",
+      "expected": "05,14,08,02,11 ascending A support",
+      "observed": "MI-SYN-05,MI-SYN-14,MI-SYN-08,MI-SYN-02,MI-SYN-11",
+      "result": "pass"
+    },
+    {
+      "check": "No-match search",
+      "expected": "0 matching rows; subset N/A; global KPIs unchanged",
+      "observed": "Showing 0\u20130 of 0 local matches \u00b7 5 counties before search \u00b7 16 global counties",
+      "result": "pass"
+    },
+    {
+      "check": "Preferences return",
+      "expected": "Suburban focus / undecided rank",
+      "observed": "https://dashboard-semantic-model.vercel.app/preferences.html?period=2028-10-01&psort=undecided&tsort=change&state=MI#segment-suburban",
+      "result": "pass"
+    },
+    {
+      "check": "Detail re-entry",
+      "expected": "restored a:asc and MI-SYN-02 entity",
+      "observed": "https://dashboard-semantic-model.vercel.app/records.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban&returnView=preferences&county=MI-SYN-02&dsort=a%3Aasc&dshowb=1",
+      "result": "pass"
+    },
+    {
+      "check": "Turnout local weights",
+      "expected": "one result; global E=2,245,040; contribution -0.008738 pp",
+      "observed": "Matching records contribution: -0.008738 pp \u00b7 Global eligible denominator: 2,245,040. Local selection never changes these contribution weights.",
+      "result": "pass"
+    },
+    {
+      "check": "Keyboard entity focus",
+      "expected": "Enter focuses entity heading",
+      "observed": "entity-heading",
+      "result": "pass"
+    },
+    {
+      "check": "Turnout return",
+      "expected": "county focus + Suburban inspection + signed ranking",
+      "observed": "https://dashboard-semantic-model.vercel.app/turnout.html?period=2028-10-01&psort=undecided&tsort=change&state=MI&inspect=suburban#county-MI-SYN-02",
+      "result": "pass"
+    },
+    {
+      "check": "Bounded pagination",
+      "expected": "64 results shown 25 / 25 / 14",
+      "observed": [
+        "Showing 1\u201325 of 64 local matches \u00b7 64 counties before search \u00b7 64 global counties",
+        "Showing 26\u201350 of 64 local matches \u00b7 64 counties before search \u00b7 64 global counties",
+        "Showing 51\u201364 of 64 local matches \u00b7 64 counties before search \u00b7 64 global counties"
+      ],
+      "result": "pass"
+    },
+    {
+      "check": "Page summary stability",
+      "expected": "same full-match contribution and denominator on all pages",
+      "observed": "Matching records contribution: +0.150931 pp \u00b7 Global eligible denominator: 9,348,455. Local selection never changes these contribution weights.",
+      "result": "pass"
+    },
+    {
+      "check": "Browser Back/Forward",
+      "expected": "restore page 2 then page 3",
+      "observed": [
+        "Showing 26\u201350 of 64 local matches \u00b7 64 counties before search \u00b7 64 global counties",
+        "Showing 51\u201364 of 64 local matches \u00b7 64 counties before search \u00b7 64 global counties"
+      ],
+      "result": "pass"
+    },
+    {
+      "check": "Unknown record",
+      "expected": "clear unknown-ID message; do not alter matching set",
+      "observed": "Record unavailableUnknown county ID \u201cNOT-A-COUNTY\u201d. No record exists in the approved export.Dismiss selection",
+      "result": "pass"
+    },
+    {
+      "check": "Known out-of-scope record",
+      "expected": "clear outside-selection message without widening filters",
+      "observed": "Record unavailableCounty \u201cMI-SYN-01\u201d is outside this selection. The global/local filters have not been widened.Dismiss selection",
+      "result": "pass"
+    },
+    {
+      "check": "First snapshot",
+      "expected": "September values; contribution/prior N/A",
+      "observed": "Matching records contribution: N/A \u00b7 Global eligible denominator: 2,245,040. No earlier snapshot. Current values are shown; contributions are N/A.",
+      "result": "pass"
+    },
+    {
+      "check": "Final empty inherited scope",
+      "expected": "zero records; no stale KPI nodes or displayed values",
+      "observed": "Showing 0\u20130 of 0 local matches \u00b7 0 counties before search \u00b7 0 global counties",
+      "result": "pass"
+    },
+    {
+      "check": "Sortable headers",
+      "expected": "county header twice \u2192 descending stable IDs",
+      "observed": [
+        "MI-SYN-14",
+        "MI-SYN-11",
+        "MI-SYN-08",
+        "MI-SYN-05",
+        "MI-SYN-02"
+      ],
+      "result": "pass"
+    },
+    {
+      "check": "Export includes all pages",
+      "expected": "64 unique county rows and global E=9,348,455 scope metadata",
+      "observed": "64 verified rows; 64 unique IDs; scope retained",
+      "result": "pass"
+    },
+    {
+      "check": "Desktop width",
+      "expected": "no page horizontal overflow on observed desktop states",
+      "observed": "none observed at 1363 CSS px",
+      "result": "pass"
+    }
+  ],
+  "observations": 26,
+  "calculation_checks": 13,
+  "limitations": [
+    "No new Supabase query; approved static exports used.",
+    "Rendered narrow-screen test not run.",
+    "Error/retry markup implemented but network-error UI was not fault-injected."
+  ],
+  "fixed_observation": "During rapid navigation, a diagnostic link used its template href before fetch finished and lost MI. Route context now initializes links before async data loading; pending links are inert until context is applied. Same fast transition retested successfully.",
+  "notes": "Earlier observation 19 includes stale hidden DOM strings; final build observation 21 proves empty scope has zero KPI nodes. Screenshots are from final production build."
+}

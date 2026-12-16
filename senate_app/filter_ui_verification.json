@@ -1,0 +1,79 @@
+{
+  "normal": {
+    "cards": [
+      {
+        "delta": "+0.5 pp vs Sep 1",
+        "id": "candidate_a_support",
+        "prior": "Sep 1: 44.9%",
+        "value": "45.3%"
+      },
+      {
+        "delta": "-1.7 pp vs Sep 1",
+        "id": "undecided_share",
+        "prior": "Sep 1: 13.7%",
+        "value": "12.0%"
+      },
+      {
+        "delta": "-0.5 pp vs Sep 1",
+        "id": "expected_turnout",
+        "prior": "Sep 1: 69.1%",
+        "value": "68.5%"
+      }
+    ],
+    "comparison": "Compared with September 1, 2028",
+    "coverage": "5 county summaries in each snapshot",
+    "detail": "Michigan",
+    "inScopeShapes": 1,
+    "marginLabels": 1,
+    "otherStateValues": 3,
+    "period": "October 1, 2028",
+    "scope": "Active filters: October 1, 2028 \u00b7 Michigan \u00b7 suburban \u00b7 vs September 1, 2028"
+  },
+  "first": {
+    "basis": "First available snapshot: September 1, 2028. These are point-in-time estimates, not monthly totals. No earlier source snapshot exists, so prior values and changes are N/A. The fixed October cohort is retained for consistent coverage.",
+    "changes": [
+      "N/A \u00b7 no prior snapshot",
+      "N/A \u00b7 no prior snapshot",
+      "N/A \u00b7 no prior snapshot"
+    ],
+    "comparison": "No earlier comparable snapshot",
+    "period": "September 1, 2028",
+    "values": [
+      "44.9%",
+      "13.7%",
+      "69.1%"
+    ]
+  },
+  "empty": {
+    "contentHidden": true,
+    "coverage": "0 matching county summaries",
+    "emptyVisible": true,
+    "kpiCount": 0,
+    "message": "No records match November 1, 2028 \u00b7 Michigan \u00b7 suburban. The dataset contains only the two listed snapshots.",
+    "pathCount": 0,
+    "scope": "Active filters: November 1, 2028 \u00b7 Michigan \u00b7 suburban \u00b7 No prior snapshot"
+  },
+  "recovered": {
+    "cards": [
+      "45.3%",
+      "12.0%",
+      "68.5%"
+    ],
+    "emptyHidden": true,
+    "scope": "Active filters: October 1, 2028 \u00b7 Michigan \u00b7 suburban \u00b7 vs September 1, 2028"
+  },
+  "switched": {
+    "inScope": [
+      "NV"
+    ],
+    "scope": "Active filters: October 1, 2028 \u00b7 Nevada \u00b7 suburban \u00b7 vs September 1, 2028"
+  },
+  "reset": {
+    "date": "2028-10-01",
+    "scope": "Active filters: October 1, 2028 \u00b7 All four qualifying states \u00b7 All settlement types \u00b7 vs September 1, 2028",
+    "segment": "",
+    "shapes": 4,
+    "state": ""
+  },
+  "passed": true
+}

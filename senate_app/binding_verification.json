@@ -1,0 +1,10 @@
+{
+  "checks": 120,
+  "failed": 0,
+  "max_rate_difference": "1.113702623907E-14",
+  "value_tolerance": "1e-9",
+  "component_tolerance": "1e-7",
+  "source": "step2_data.json; deterministic approved synthetic county data",
+  "model": "senate_v1_kpis",
+  "exported_at": "2026-11-11T00:42:37.18811+00:00"
+}
