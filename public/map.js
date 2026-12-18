@@ -148,6 +148,41 @@ function attachMetricExplanations() {
   }
 }
 
+function attachSelectionAssessments() {
+  for (const form of $('kpis').querySelectorAll('[data-assessment]')) {
+    const selection = { metric: form.closest('[data-kpi]').dataset.kpi, period, state, settlement: segment };
+    const submit = form.querySelector('button');
+    const status = form.querySelector('[role="status"]');
+    const error = form.querySelector('[role="alert"]');
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      if (submit.disabled) return;
+      submit.disabled = true;
+      error.textContent = '';
+      status.textContent = 'Assessing and saving selection…';
+      try {
+        const response = await fetch('/api/assess-selection', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ ruleId: form.elements.ruleId.value, selection }),
+        });
+        const assessment = await response.json();
+        if (!response.ok) {
+          error.textContent = assessment.error || 'The assessment is unavailable.';
+          return;
+        }
+        if (typeof assessment.id !== 'string') throw Error('Missing saved result ID');
+        location.assign('/assessment-result.html?id=' + encodeURIComponent(assessment.id));
+      } catch {
+        error.textContent = 'The assessment is unavailable.';
+      } finally {
+        status.textContent = '';
+        submit.disabled = false;
+      }
+    });
+  }
+}
+
 function renderKpis(){
  const prior=previous();$('kpis').innerHTML=ids.map(id=>{
   const c=metric(id),p=metric(id,prior),d=defs[id];
@@ -155,9 +190,10 @@ function renderKpis(){
   const change = delta(c.value,p.value);
   const comparison = change === null ? (prior ? 'Comparison unavailable.' : 'First available snapshot.') : `${pp(change)} vs ${shortDate(prior)} (${pct(p.value)}).`;
   const snapshot = `${dateLabel(period)} · ${scope} · ${pct(c.value)}. ${comparison}`;
-  return `<article class="kpi" data-kpi="${id}"><h2 class="kpi-label">${d.title}</h2><div class="kpi-value">${c.value===null?'N/A':c.value.toFixed(1)+'<span>%</span>'}</div><div class="delta"><strong>${prior?pp(delta(c.value,p.value)):'N/A'}</strong> ${prior?'vs '+shortDate(prior):'· no prior snapshot'}</div><div class="previous">${prior?shortDate(prior)+': '+pct(p.value):'First available snapshot; no earlier comparison'}</div><details class="metric-help" data-explain><summary>Ask and explain with AI</summary><p>${d.text} Missing inputs are excluded from both calculation components. Current excluded rows: ${c.excluded_missing_records}. Zero denominators show N/A. Contract v1.1.0; calculations use senate_v1_kpis.</p><section class="metric-explanation" aria-label="AI explanation"><strong>AI explanation</strong>${Number.isFinite(c.value)?`<p>${snapshot}</p><p role="status"></p><button type="button" hidden>Try again</button><form class="metric-question" data-metric-question><label for="question-${id}">Ask about ${d.title.toLowerCase()}</label><div class="metric-question-row"><input id="question-${id}" name="question" type="text" maxlength="280" required autocomplete="off" placeholder="Type your question"><button type="submit">Ask</button></div><p role="status"></p></form>`:'<p role="status">An explanation is unavailable for this selection.</p>'}</section></details></article>`;
+  return `<article class="kpi" data-kpi="${id}"><h2 class="kpi-label">${d.title}</h2><div class="kpi-value">${c.value===null?'N/A':c.value.toFixed(1)+'<span>%</span>'}</div><div class="delta"><strong>${prior?pp(delta(c.value,p.value)):'N/A'}</strong> ${prior?'vs '+shortDate(prior):'· no prior snapshot'}</div><div class="previous">${prior?shortDate(prior)+': '+pct(p.value):'First available snapshot; no earlier comparison'}</div><details class="metric-help" data-explain><summary>Ask and explain with AI</summary><p>${d.text} Missing inputs are excluded from both calculation components. Current excluded rows: ${c.excluded_missing_records}. Zero denominators show N/A. Contract v1.1.0; calculations use senate_v1_kpis.</p><section class="metric-explanation" aria-label="AI explanation"><strong>AI explanation</strong>${Number.isFinite(c.value)?`<p>${snapshot}</p><p role="status"></p><button type="button" hidden>Try again</button><form class="metric-question" data-metric-question><label for="question-${id}">Ask about ${d.title.toLowerCase()}</label><div class="metric-question-row"><input id="question-${id}" name="question" type="text" maxlength="280" required autocomplete="off" placeholder="Type your question"><button type="submit">Ask</button></div><p role="status"></p></form>`:'<p role="status">An explanation is unavailable for this selection.</p>'}</section></details><details class="metric-help"><summary>Assess selection</summary><form class="metric-question" data-assessment><label for="assessment-rule-${id}">Rule for ${d.title.toLowerCase()}</label><div class="metric-question-row"><select id="assessment-rule-${id}" name="ruleId"><option value="R1">R1 · Check completeness</option><option value="R2">R2 · Find the first missing field</option></select><button type="submit">Assess</button></div><p role="status"></p><p role="alert"></p></form><a class="details-link" href="/assessment-result.html">Open a saved assessment</a></details></article>`;
  }).join('');
  attachMetricExplanations();
+ attachSelectionAssessments();
 }
 function persistFilters(){productContext={...productContext,state,settlement:segment,period};const p=ProductContext.params(productContext);history.replaceState(null,'',location.pathname+'?'+p.toString());document.dispatchEvent(new CustomEvent('dashboard:snapshot',{detail:period}));}
 function render(){

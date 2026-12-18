@@ -2,8 +2,9 @@
   "name": "senate-dashboard",
   "private": true,
   "dependencies": {
+    "@vercel/blob": "^2.3.0",
     "ai": "7.0.183",
-    "zod": "^4.0.0",
-    "@vercel/blob": "^2.3.0"
+    "pg": "8.16.3",
+    "zod": "^4.0.0"
   }
 }

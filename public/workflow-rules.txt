@@ -1,0 +1,15 @@
+Senate dashboard metric selection
+
+R1 - Complete selection
+A complete selection contains these five fields in this order for validation:
+1. metric: candidate_a_support, undecided_share, or expected_turnout.
+2. period: an available polling snapshot in YYYY-MM-DD format (2028-09-01 or 2028-10-01).
+3. state: MI, NV, PA, WI, or "" for all qualifying states.
+4. settlement: urban, suburban, rural, or "" for all settlement types.
+5. county: the selected county identifier from the records explorer.
+
+R2 - Ask for the first missing field
+Check the fields in R1 order. A field is missing if its key is absent, its value
+is null, or its value is blank. The exact empty string "" is valid for state
+and settlement. Ask only for the first missing field, using its field name.
+If all five fields are present, ask for no missing fields.

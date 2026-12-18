@@ -1,11 +1,3 @@
-# Server-function recovery pending
+# Dashboard API functions
 
-The inspected production deployment contains these server functions:
-
-- `explain-metric.mjs`
-- `kpi-alert.mjs`
-- `send-brief.js`
-
-They are NOT included yet. The Vercel source tool returns truncated base64 for these files; incomplete fragments were deliberately not committed. Recover their complete source from the existing Vercel deployment before deploying this checkout. Do not replace them with stubs, recreate their behavior from guesses, expose credentials, or invoke side-effecting endpoints merely to test the import.
-
-The existing deployment and its environment variables have not been changed by this repository import.
+The deployed baseline listed in docs/SOURCE_PROVENANCE.json was recovered from the Vercel source viewer and verified by SHA-1 before the saved assessment changes. Assessment submissions proxy to n8n using the existing webhook credential. Reads use the server-only ASSESSMENT_DATABASE_URL and a result-specific access cookie.

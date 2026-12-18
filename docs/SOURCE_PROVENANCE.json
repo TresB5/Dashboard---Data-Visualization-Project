@@ -1,25 +1,30 @@
 {
-  "source_deployment": "dpl_DgER8BimtZ1aWXBECGFNRCa5SbrV",
-  "source_deployment_url": "https://dashboard-semantic-model-gbslip3al-ienyc.vercel.app",
+  "source_deployment": "dpl_HVdYkyaTVucmKHeSD3oqtdriY5Te",
+  "source_deployment_url": "https://dashboard-semantic-model-irq8cpj72-ienyc.vercel.app",
   "vercel_project": "dashboard-semantic-model",
   "repository": "TresB5/Dashboard---Data-Visualization-Project",
   "semantic_contract": "1.1.0",
   "git_connection": "Pending browser sign-in; existing Vercel project not reconnected by this import",
   "files": [
     {
+      "repository_path": "api/assess-selection.mjs",
+      "source_sha1": "92f253b7423fde47fe7824e91bfca452acf6f832",
+      "status": "recovered"
+    },
+    {
       "repository_path": "api/explain-metric.mjs",
       "source_sha1": "50d82693ed1160f040467876e3c830a2b98e7550",
-      "status": "pending_complete_source"
+      "status": "recovered"
     },
     {
       "repository_path": "api/kpi-alert.mjs",
       "source_sha1": "79443b917050c1fe13fe9bbac3fbb3006d30162c",
-      "status": "pending_complete_source"
+      "status": "recovered"
     },
     {
       "repository_path": "api/send-brief.js",
       "source_sha1": "f369fe52c41e6028602d9c93bd37cd91acbbe235",
-      "status": "pending_complete_source"
+      "status": "recovered"
     },
     {
       "repository_path": "package.json",
@@ -128,17 +133,7 @@
     },
     {
       "repository_path": "public/index.html",
-      "source_sha1": "70fe2a164eacd2d6c877eb7cfe2d84bf716d4b97",
-      "status": "recovered"
-    },
-    {
-      "repository_path": "public/map.html",
-      "source_sha1": "70fe2a164eacd2d6c877eb7cfe2d84bf716d4b97",
-      "status": "recovered"
-    },
-    {
-      "repository_path": "public/red-blue.html",
-      "source_sha1": "70fe2a164eacd2d6c877eb7cfe2d84bf716d4b97",
+      "source_sha1": "fd09a47883ce8b38c73c6ebb9333aba14a823c44",
       "status": "recovered"
     },
     {
@@ -172,8 +167,13 @@
       "status": "recovered"
     },
     {
+      "repository_path": "public/map.html",
+      "source_sha1": "fd09a47883ce8b38c73c6ebb9333aba14a823c44",
+      "status": "recovered"
+    },
+    {
       "repository_path": "public/map.js",
-      "source_sha1": "d323b96954d7ae6796ae25425788f269dfca8709",
+      "source_sha1": "9819a5210464ca8b1fbc43b2b9b4b0f11850075a",
       "status": "recovered"
     },
     {
@@ -242,6 +242,11 @@
       "status": "recovered"
     },
     {
+      "repository_path": "public/red-blue.html",
+      "source_sha1": "fd09a47883ce8b38c73c6ebb9333aba14a823c44",
+      "status": "recovered"
+    },
+    {
       "repository_path": "public/red_blue_design_notes.txt",
       "source_sha1": "acd2d82c13a208650637630093e8300906c49988",
       "status": "recovered"
@@ -272,13 +277,17 @@
       "status": "recovered"
     },
     {
+      "repository_path": "public/workflow-rules.txt",
+      "source_sha1": "07de6e1526b98995e35bc6db0e6e32a305e01c90",
+      "status": "recovered"
+    },
+    {
       "repository_path": "vercel.json",
       "source_sha1": "ba9c21d1fb70dd74a048b0b85d9530c382abde74",
       "status": "recovered"
     }
   ],
   "limitations": [
-    "Three server-function source responses were truncated; fragments were not committed.",
     "Custom production alias returned HTTP 404 during this import; immutable deployment URLs returned source assets successfully. No domain or production configuration was changed.",
     "Historical senate_app snapshot and validation artifacts are retained separately; their past pass labels do not imply fresh browser/API tests."
   ]
